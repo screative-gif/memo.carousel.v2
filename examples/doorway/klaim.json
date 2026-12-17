@@ -1,0 +1,49 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Peserta yang baru melewati pintu lebih sering salah mengingat benda yang baru mereka bawa dibanding peserta yang menempuh jarak sama di satu ruangan.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Radvansky, Krawietz, Tamplin",
+        "tahun": 2011,
+        "judul": "Walking through doorways causes forgetting: Further explorations",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1080/17470218.2011.571267",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "kutipan": "Walking through doorways serves as an event boundary, thereby initiating the updating of one's event model",
+      "batas": "Tiga eksperimen dengan mahasiswa, di lingkungan virtual (layar komputer) dan ruangan nyata. Tugas memori sederhana tentang benda yang dibawa. Tidak membuktikan bahwa pintu selalu membuat lupa di semua kondisi sehari-hari.",
+      "replikasi": "McFadyen dkk. (2021, BMC Psychology, doi 10.1186/s40359-021-00536-3) tidak menemukan efek pintu yang signifikan di VR imersif, video, dan gerak nyata; efek baru muncul saat ada beban memori kerja. Karena itu slide memakai bahasa hati-hati: 'dalam satu studi', 'bisa aja'.",
+      "pendukung": ["https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/"]
+    },
+    {
+      "id": "K2",
+      "klaim": "Melewati pintu bertindak sebagai batas peristiwa (event boundary) sehingga otak memperbarui model peristiwanya.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Radvansky, Krawietz, Tamplin",
+        "tahun": 2011,
+        "judul": "Walking through doorways causes forgetting: Further explorations",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1080/17470218.2011.571267",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "kutipan": "Walking through doorways serves as an event boundary",
+      "batas": "Penjelasan teoretis (event model) dari penulis yang sama; bukan bukti langsung tentang mekanisme otak.",
+      "replikasi": "Lihat K1. Konsep event boundary didukung riset segmentasi peristiwa yang lebih luas, tetapi efek pintu spesifik tidak selalu muncul (McFadyen dkk., 2021)."
+    },
+    {
+      "id": "K3",
+      "klaim": "Memoris bisa membuat pengingat lewat chat.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03"]
+    }
+  ]
+}

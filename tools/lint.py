@@ -9,6 +9,7 @@ GAGAL = wajib diperbaiki. PERINGATAN = QA wajib melihat dan memutuskan, lalu men
 Setiap temuan menyebut ID aturan (lihat brand/*.md), supaya revisi bisa merujuk aturan yang sama.
 """
 import json, re, sys
+from datetime import date, datetime
 from pathlib import Path
 from PIL import Image
 
@@ -41,7 +42,7 @@ def teks_slide(s, tanpa=()):
     def jalan(x):
         if isinstance(x, dict):
             for k, v in x.items():
-                if k in tanpa or k in ('src', 'blok', 'jenis', 'rata', 'rata_v', 'ukuran', 'tema', 'peran', 'rasio', 'tinggi', 'jam', 'jam_status', 'latar', 'latar_posisi', 'dari', 'ekor'):
+                if k in tanpa or k in ('src', 'blok', 'jenis', 'rata', 'rata_v', 'ukuran', 'tema', 'peran', 'rasio', 'tinggi', 'jam', 'jam_status', 'latar', 'latar_posisi', 'dari', 'ekor', 'klaim', 'gaya', 'warna'):
                     continue
                 jalan(v)
         elif isinstance(x, list):
@@ -51,6 +52,72 @@ def teks_slide(s, tanpa=()):
             out.append(x)
     jalan(s)
     return '\n'.join(out)
+
+
+JENIS_SUMBER = {'meta-analisis', 'paper', 'lembaga', 'media', 'produk'}
+
+
+def cek_klaim(d, slides, catat):
+    """R-01..R-08: klaim.json, rujukan klaim per slide, footer sumber, fakta produk."""
+    path = d / 'klaim.json'
+    dipakai = any(s.get('klaim') or s.get('sumber') for s in slides)
+    if not path.exists():
+        if dipakai:
+            catat('GAGAL', 'R-06', None, 'Slide memakai klaim/sumber tetapi klaim.json tidak ada.')
+        return
+    try:
+        daftar = {k['id']: k for k in json.loads(path.read_text())['klaim']}
+    except (ValueError, KeyError, TypeError):
+        catat('GAGAL', 'R-06', None, 'klaim.json tidak bisa dibaca. Format: {"klaim": [{"id": "K1", ...}]}')
+        return
+    produk = (ROOT / 'brand' / 'produk.md').read_text()
+    fakta_produk = set(re.findall(r'\*\*(F-\d\d)\*\*', produk))
+    for kid, k in daftar.items():
+        sb = k.get('sumber') or {}
+        js = sb.get('jenis_sumber')
+        if js not in JENIS_SUMBER:
+            catat('GAGAL', 'R-01', kid, f'jenis_sumber "{js}" tidak dikenal. Pakai: {", ".join(sorted(JENIS_SUMBER))}.')
+            continue
+        if js == 'produk':
+            hilang = [f for f in k.get('fakta', []) if f not in fakta_produk]
+            if not k.get('fakta') or hilang:
+                catat('GAGAL', 'R-08', kid, f'Klaim produk harus merujuk ID fakta di brand/produk.md (field "fakta"). Tidak ditemukan: {hilang or "kosong"}.')
+            continue
+        if js == 'media' and k.get('jenis') == 'fakta':
+            catat('GAGAL', 'R-01', kid, 'Fakta ilmiah tidak boleh hanya bersumber media. Cari paper atau lembaga aslinya.')
+        if k.get('status') == 'terverifikasi':
+            if not sb.get('dibuka') or not str(sb.get('url', '')).startswith('https://') or not sb.get('diakses'):
+                catat('GAGAL', 'R-02', kid, 'Klaim terverifikasi wajib: sumber.url https, sumber.dibuka true, sumber.diakses tanggal.')
+            if not k.get('kutipan'):
+                catat('GAGAL', 'R-02', kid, 'Isi kutipan singkat dari sumber aslinya.')
+            if js in ('paper', 'meta-analisis') and not k.get('replikasi'):
+                catat('GAGAL', 'R-03', kid, 'Isi hasil cek replikasi/kritik (field "replikasi").')
+            if not k.get('batas'):
+                catat('GAGAL', 'R-04', kid, 'Isi batas kesimpulan (peserta, setting, apa yang tidak dibuktikan).')
+            if not sb.get('penulis') or not sb.get('tahun'):
+                catat('GAGAL', 'R-07', kid, 'sumber.penulis dan sumber.tahun wajib untuk footer.')
+    m = re.search(r'terakhir_dicek:\s*(\d{4}-\d{2}-\d{2})', produk)
+    if any(daftar.get(x, {}).get('sumber', {}).get('jenis_sumber') == 'produk' for s in slides for x in s.get('klaim', [])):
+        if not m or (date.today() - date.fromisoformat(m.group(1))).days > 30:
+            catat('PERINGATAN', 'R-08', None, 'brand/produk.md belum dicek ulang dalam 30 hari. Cek memoris.id dan perbarui.')
+    for i, s in enumerate(slides, 1):
+        ids = s.get('klaim', [])
+        for x in ids:
+            if x not in daftar:
+                catat('GAGAL', 'R-06', i, f'Klaim {x} tidak ada di klaim.json.')
+            elif daftar[x].get('status') != 'terverifikasi':
+                catat('GAGAL', 'R-06', i, f'Klaim {x} berstatus "{daftar[x].get("status")}". Hanya klaim terverifikasi yang boleh dipakai.')
+        ilmiah = [daftar[x] for x in ids if x in daftar and daftar[x].get('sumber', {}).get('jenis_sumber') != 'produk']
+        if s.get('sumber') and not ids:
+            catat('GAGAL', 'R-07', i, 'Slide punya footer sumber tetapi tidak mencantumkan "klaim".')
+        if ilmiah and not s.get('sumber'):
+            catat('GAGAL', 'R-07', i, 'Slide memakai klaim riset tetapi tidak punya footer sumber (C-08).')
+        if ilmiah and s.get('sumber'):
+            f = s['sumber'].lower()
+            cocok = any(str(k['sumber'].get('tahun')) in f and re.split(r'[ ,&]', k['sumber'].get('penulis', '').strip())[0].lower() in f
+                        for k in ilmiah)
+            if not cocok:
+                catat('GAGAL', 'R-07', i, 'Footer sumber tidak memuat penulis pertama dan tahun dari klaim yang dirujuk.')
 
 
 def lint(slides_path):
@@ -229,7 +296,19 @@ def lint(slides_path):
     for aturan in CFG['teks_terlarang_slide_dan_caption']:
         for n, t in semua:
             if re.search(aturan['pola'], t):
-                catat(aturan.get('level', 'GAGAL').upper(), aturan['id'], n, aturan['pesan'])
+                level = aturan.get('level', 'GAGAL').upper()
+                if aturan['id'] == 'C-04' and isinstance(n, int) and not slides[n - 1].get('klaim'):
+                    level, aturan = 'GAGAL', {**aturan, 'pesan': 'Ada angka/persentase tanpa "klaim" di slide ini (C-04, R-05).'}
+                catat(level, aturan['id'], n, aturan['pesan'])
+    cek_klaim(d, slides, catat)
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from riwayat import cek as cek_riwayat
+        rel = str(d.relative_to(ROOT)) if ROOT in d.parents else str(d)
+        for r in cek_riwayat((data.get('topik') or data.get('judul_kampanye', '')) if isinstance(data, dict) else '', kecuali_folder=rel):
+            catat('PERINGATAN', 'R-10', None, f'Topik mirip carousel {r["tanggal"]} "{r["judul"]}" ({r["alasan"]}).')
+    except (ValueError, KeyError, OSError):
+        pass
     for aturan in CFG['teks_terlarang_caption']:
         if re.search(aturan['pola'], caption):
             catat(aturan.get('level', 'GAGAL').upper(), aturan['id'], 'caption', aturan['pesan'])
@@ -261,6 +340,7 @@ if __name__ == '__main__':
         sys.exit(__doc__)
     h = lint(sys.argv[1])
     for t in h['temuan']:
-        print(f"{t['level']:<10} {t['aturan']:<5} slide {t['slide']}: {t['pesan']}")
+        lok = ("klaim " if str(t["slide"]).startswith("K") else "slide ") + str(t["slide"])
+        print(f"{t['level']:<10} {t['aturan']:<5} {lok}: {t['pesan']}")
     print(('LULUS' if h['lulus'] else 'GAGAL') + f" · {h['gagal']} gagal · {h['peringatan']} peringatan · detail di lint.json")
     sys.exit(0 if h['lulus'] else 1)

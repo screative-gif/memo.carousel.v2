@@ -7,8 +7,8 @@ Folder kerja: `runs/YYYY-MM-DD/<HARI>/` (tanggal Senin WIB; `HARI` = `MO`, `WE`,
 | # | Agen | Membaca | Menulis | Selesai bila |
 |---|---|---|---|---|
 | 0 | orkestrator (AGENTS.md) | permintaan, `rank.json` | `brief.md` | topik, situasi P-05, tujuan, batasan jelas |
-| 1 | `riset` | `brief.md`, `brand/identitas.md` | `riset.md` | satu sudut terpilih, setiap klaim punya URL + tanggal + kutipan pendukung |
-| 2 | `copywriter` | `brief.md`, `riset.md`, `brand/copy.md`, `brand/cta.md` | `naskah.md`, `caption.txt` | 3 calon pembuka + pilihan, teks per slide, alt text, chat CTA |
+| 1 | `riset` | `brief.md`, `brand/riset.md`, `brand/identitas.md`, `brand/produk.md`, `runs/riwayat-topik.json` | `riset.md`, `klaim.json` | satu sudut terpilih; setiap klaim ber-ID, sumber primer dibuka, replikasi dan batas terisi (R-01–R-07) |
+| 2 | `copywriter` | `brief.md`, `riset.md`, `klaim.json`, `brand/copy.md`, `brand/cta.md` | `naskah.md`, `caption.txt` | 3 calon pembuka + pilihan, teks per slide bertanda [K-ID], alt text, chat CTA |
 | 3 | `designer` (tata letak + akting) | `naskah.md`, `brand/visual.md`, `brand/sampul.md`, `brand/maskot.md`, `templates/README.md` | `maskot.md`, `slides.json` | judul sampul sudah dirender dulu; setiap kemunculan maskot punya arahan akting |
 | 4 | `ilustrator` | `maskot.md`, `brand/maskot.md`, `brand/sampul.md`, `brand/maskot/pose/` | `aset/*.png`, `aset/prompt.md` | ilustrasi baru per kemunculan, lulus `tools/cek_aset.py`, setiap tokoh cocok character sheet |
 | 5 | `designer` (render) | `slides.json`, `aset/` | `01.jpg…`, `kontak.jpg`, `render/`, `lint.json` | `tools/lint.py` LULUS dan `kontak.jpg` sudah dilihat |
@@ -21,7 +21,7 @@ Tahap 3–5 boleh berulang. Bila ilustrasi tidak bisa dibuat (alat tidak tersedi
 ## Pengembalian revisi
 QA menulis temuan per slide dengan ID aturan dan **pemilik** perbaikan:
 - teks, caption, chat → `copywriter`
-- klaim, sumber → `riset`
+- klaim, sumber, `klaim.json`, `brand/produk.md` → `riset`
 - layout, ukuran, ruang, lint → `designer`
 - maskot, ilustrasi → `ilustrator`
 
@@ -31,7 +31,9 @@ Pemilik memperbaiki, designer render + lint ulang, lalu QA memeriksa **seluruh p
 
 **brief.md**: topik, situasi kerja (P-05), tujuan pembaca, sumber dari `topics.json`/`rank.json`, larangan khusus, jenis run (`draf` | `jadwal`).
 
-**naskah.md**: tiga calon pembuka dan alasan pilihan; lalu per slide: `peran`, teks persis seperti di slide (dengan markup `==…==`/`_…_`), maksud visual dan ekspresi maskot, sumber (format C-08), alt text; chat CTA beserta pola memoris.id yang diadaptasi (A-06).
+**riset.md**: masalah pembaca, tiga sudut dan pilihan, catatan per klaim, ringkasan K-ID dengan kalimat aman untuk slide, baris footer C-08. **klaim.json**: format di `brand/riset.md` dan contoh `examples/doorway/klaim.json`.
+
+**naskah.md**: tiga calon pembuka dan alasan pilihan; lalu per slide: `peran`, teks persis seperti di slide (dengan markup `==…==`/`_…_`) dan tanda [K-ID] untuk setiap klaim, maksud visual dan ekspresi maskot, sumber (format C-08), alt text; chat CTA beserta pola memoris.id yang diadaptasi (A-06).
 
 **maskot.md** (ditulis designer sebelum layout): per kemunculan: nama file target, slide, apa yang terjadi, emosi, arah pandang, gestur tubuh dan tangan, properti, jumlah dan peran tokoh, framing (utuh/close-up/latar adegan penuh), perkiraan ukuran dan posisi tampil, area yang harus tenang untuk judul (sampul), acuan yang dilampirkan. Juga catatan pembanding dengan carousel terakhir.
 

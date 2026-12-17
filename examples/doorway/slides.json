@@ -1,5 +1,6 @@
 {
   "judul_kampanye": "Doorway Effect",
+  "topik": "Kok bisa lupa mau ambil apa pas masuk kamar?",
   "slides": [
     {
       "peran": "cover",
@@ -57,6 +58,9 @@
           "rata": "tengah",
           "teks": "Dalam satu studi, peserta yang lewat pintu lebih susah ngenalin benda yang baru mereka lihat dibanding yang tetap di satu ruangan."
         }
+      ],
+      "klaim": [
+        "K1"
       ]
     },
     {
@@ -88,7 +92,10 @@
           "teks": "Pas kamu lewat pintu, otak bisa aja nganggep adegan tadi udah selesai."
         }
       ],
-      "rata": "tengah"
+      "rata": "tengah",
+      "klaim": [
+        "K2"
+      ]
     },
     {
       "tema": "lavender",
@@ -174,6 +181,9 @@
           "lebar": 320,
           "tinggi": 370
         }
+      ],
+      "klaim": [
+        "K3"
       ]
     }
   ]

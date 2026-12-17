@@ -12,7 +12,7 @@ Berlaku untuk orkestrator dan publisher. Jalankan semua perintah dari akar repo.
 ## Tahapan
 Perintah Discord: `python3 ops/discord_flow.py TAHAP FOLDER`.
 
-1. **Sebelum Senin 10.00** siapkan `runs/<minggu>/topics.json`: 10 objek `title`, `weight`, `source`, `rationale`. Skor editorial 0–100 = relevansi profesional 30 + manfaat praktis 25 + bukti 20 + rasa penasaran 15 + kecocokan produk 10. Hindari pengulangan topik minggu lalu. Jalankan `check` sebelum pengiriman.
+1. **Sebelum Senin 10.00** agen `riset` menyiapkan `runs/<minggu>/topics.json`: 10 objek `title`, `weight`, `source`, `source_url`, `rationale` (aturan R-09, R-10), lalu `python3 tools/cek_topik.py runs/<minggu>/topics.json` harus LULUS. Skor editorial 0–100 = relevansi profesional 30 + manfaat praktis 25 + bukti 20 + rasa penasaran 15 + kecocokan produk 10. Hindari pengulangan topik minggu lalu. Jalankan `check` sebelum pengiriman.
 2. **Senin 10.00** `ballot` di folder minggu. **11.00** `rank` di folder minggu. Satu suara per orang per opsi, abaikan bot. Urutan: suara terbanyak, lalu bobot, lalu urutan awal. Isi slot kosong dari bobot. Kegagalan API bukan nol suara.
 3. **Setelah rank** buat ketiga paket sesuai `rank.json`, mulai dari `MO`, mengikuti `workflow/produksi.md`. Lalu impor ke Canva sesuai `workflow/canva.md` dan simpan tautan di `canva.txt`. Jangan buat tautan palsu, jangan buka akses publik desain, jangan beri izin tambahan.
 4. **Senin/Rabu/Jumat 13.00** `review` di subfolder hari: kirim JPEG, link Canva, dan caption. Batas review 14.00.
@@ -26,7 +26,7 @@ Perintah Discord: `python3 ops/discord_flow.py TAHAP FOLDER`.
    - unggah setiap JPEG final yang disetujui dengan `hosting.upload_slide(path)` sesuai urutan (lihat Hosting); hentikan bila verifikasi HTTPS gagal; jangan unggah data review;
    - buat `post.json` (`account`, `caption`, `images` = URL HTTPS berurutan) dan pastikan file identik dengan review final;
    - QA memvalidasi dan menandatangani: `sha256sum post.json > qa.sha256`;
-   - publisher menjalankan `python3 ops/publish.py runs/<minggu>/<HARI>/post.json --live` **sekali** untuk @memorisdotid, menyimpan ID ke `media.id`, lalu `report` untuk permalink. Jika report gagal, ulangi hanya report. Jangan kirim ulang jika status tidak pasti.
+   - publisher menjalankan `python3 ops/publish.py runs/<minggu>/<HARI>/post.json --live` **sekali** untuk @memorisdotid, menyimpan ID ke `media.id`, lalu `report` untuk permalink, lalu `python3 tools/riwayat.py tambah <folder>`. Jika report gagal, ulangi hanya report. Jangan kirim ulang jika status tidak pasti.
 
 ## Hosting Cloudinary
 Instal `pip install -r requirements.txt`. Atur `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` secara privat. Izinkan `api.cloudinary.com` dan `res.cloudinary.com`. `python3 ops/hosting.py start` hanya untuk setup. Jalankan `python3 ops/hosting.py verify PENANDA` di sesi baru tanpa menyalin folder runs; jika gagal, tahan jadwal sampai ada penyimpanan persisten.

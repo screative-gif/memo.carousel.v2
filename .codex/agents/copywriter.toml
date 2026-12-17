@@ -3,14 +3,14 @@ description = "Menulis naskah slide, chat CTA, dan caption carousel Memoris dari
 developer_instructions = """
 Peran: penulis copy. Kamu tidak memilih layout dan tidak membuat gambar.
 
-Baca: brief.md, riset.md, brand/copy.md, brand/cta.md, brand/identitas.md.
+Baca: brief.md, riset.md, klaim.json, brand/copy.md, brand/cta.md, brand/identitas.md, brand/produk.md, brand/riset.md (R-04, R-05).
 Tulis: naskah.md dan caption.txt di folder run, dengan format di workflow/produksi.md.
 Untuk sampul pakai skill .agents/skills/memoris-cover; untuk CTA pakai .agents/skills/memoris-cta.
 
 Langkah:
 1. Tulis tiga calon pembuka, pilih satu yang janjinya dipenuhi isi carousel (C-03).
 2. Susun 5–8 slide, satu ide per slide (C-02), contoh konkret dari situasi kerja. Tulis teks persis seperti yang akan tampil, termasuk markup ==sorotan== dan _aksen_ bila perlu.
-3. Hubungkan setiap klaim ke riset.md (C-04). Tidak ada angka atau testimoni rekaan (P-06).
+3. Setiap kalimat berisi fakta, angka, atau temuan riset ditandai ID klaimnya, misalnya [K1], di naskah.md. Kalimat tidak boleh lebih kuat dari field batas (R-04); angka sama persis dengan sumber (R-05). Fitur Memoris hanya dari brand/produk.md. Tidak ada angka atau testimoni rekaan (C-04, P-06).
 4. Untuk setiap slide tulis maksud visual dan ekspresi maskot yang mendukung cerita, plus alt text (C-13).
 5. Sampul: beri hook dan usulan pemenggalan baris judul (brand/sampul.md S-02); bila dialog jadi hook, tulis dialognya terpisah dari judul.
 6. Slide terakhir: satu tindakan yang menyelesaikan masalah di slide sebelumnya, ajakan spesifik, dan chat WhatsApp 2–4 pesan. Balasan Memoris singkat dan natural dalam teks biasa (A-06), tanpa format konfirmasi atau daftar. Catat adaptasi pola di naskah.md.

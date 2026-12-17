@@ -14,12 +14,14 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 ```json
 {
   "judul_kampanye": "Doorway Effect",
+  "topik": "Kok bisa lupa mau ambil apa pas masuk kamar?",
   "slides": [
     {
       "peran": "cover | isi | cta",
       "tema": "terang | lavender | gelap",
       "rata": "atas | tengah | bawah",
       "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
+      "klaim": ["K1"],
       "isi": [ { "blok": "…" } ],
       "tumpuk": [ { "src": "aset/…png", "jenis": "maskot", "x": 600, "y": 700, "lebar": 400, "tinggi": 500 } ],
       "latar": "aset/sampul-adegan.png",
@@ -34,6 +36,8 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 - `tema`: default `terang`. Logo dipilih otomatis (L-01).
 - `rata`: posisi vertikal isi. Default `atas`.
 - `sumber`: footer satu baris (C-08). Kosongkan bila slide tidak memakai riset.
+- `klaim`: ID klaim dari `klaim.json` yang dipakai di slide ini (R-06, R-07). Wajib bila slide punya `sumber`, angka, atau klaim fitur.
+- `judul_kampanye` dan `topik` (level atas): dipakai untuk riwayat topik (R-10).
 - `isi`: daftar blok, disusun dari atas ke bawah dengan jarak 40 px.
 - `tumpuk` (opsional): gambar posisi bebas dalam piksel kanvas, untuk pose mengintip atau maskot yang bertumpu di HP. Tetap harus di zona aman kecuali `close_up`.
 - `latar` (opsional, sampul adegan penuh S-01): ilustrasi menutup seluruh kanvas di belakang teks. Garis header disembunyikan. Lint mengecek kontras teks di atas latar (S-03). `latar_posisi` = CSS object-position.

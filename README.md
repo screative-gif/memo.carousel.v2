@@ -15,6 +15,8 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 | Yang ingin diubah | File |
 |---|---|
 | Gaya bahasa slide atau caption | `brand/copy.md` |
+| Aturan riset, standar sumber, topik mingguan | `brand/riset.md` |
+| Fitur dan paket Memoris yang boleh diklaim | `brand/produk.md` |
 | Kata/frasa terlarang, kata pengisi, batas angka lint | `brand/cek-otomatis.json` |
 | Warna, ukuran huruf, margin, tampilan ponsel | `templates/slide.css` |
 | Aturan layout, ruang kosong, coretan | `brand/visual.md` |

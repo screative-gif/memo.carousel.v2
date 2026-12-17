@@ -11,6 +11,13 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · R-01–R-11, F-01–F-11 · Aturan riset dan fakta produk
+- Baru: `brand/riset.md` (hierarki sumber, wajib paper asli, cek replikasi, batas kesimpulan, klaim ber-ID di `klaim.json`, topik mingguan oleh agen riset, riwayat topik 8 minggu, aturan tanpa akses web) dan `brand/produk.md` (fakta memoris.id per 2026-12-17).
+- Lint: klaim per slide, status terverifikasi, footer cocok dengan penulis+tahun, replikasi/batas/kutipan terisi, fakta produk, angka tanpa klaim jadi GAGAL. Alat baru: `tools/cek_topik.py`, `tools/riwayat.py`.
+- Temuan: beranda memoris.id menyebut Telegram; P-04 tetap berlaku sampai pemilik memutuskan.
+- Alasan / feedback: pemilik menyetujui usulan perbaikan riset, 17 Des 2026.
+- Dicek otomatis: ya.
+
 ## 2026-12-17 · V-06, V-11, V-22, M-10 · Keputusan dari contoh sampul
 - V-06: font dekoratif (Caveat Brush, OFL) boleh untuk judul sampul; lint menolak di slide selain sampul.
 - V-11: tanda seru ("!!") termasuk coretan seru yang dilarang.

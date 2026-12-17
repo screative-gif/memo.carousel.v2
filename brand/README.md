@@ -4,7 +4,9 @@ Semua aturan konten dan desain hanya ditulis **di folder ini**. File agen di `.c
 
 | File | Prefiks ID | Isi |
 |---|---|---|
-| [identitas.md](identitas.md) | P- | audiens, produk, fakta Memoris, rotasi situasi |
+| [identitas.md](identitas.md) | P- | audiens, produk, rotasi situasi |
+| [produk.md](produk.md) | F- | fakta fitur Memoris yang sudah diverifikasi (+ tanggal cek) |
+| [riset.md](riset.md) | R- | hierarki sumber, replikasi, klaim ber-ID, topik mingguan |
 | [copy.md](copy.md) | C- | gaya bahasa slide, sumber, caption |
 | [visual.md](visual.md) | V- | layout, tipografi, warna, ruang, ukuran ekspor |
 | [maskot.md](maskot.md) | M- | character sheet maskot, pemakaian, prompt generate |
@@ -22,7 +24,7 @@ Semua aturan konten dan desain hanya ditulis **di folder ini**. File agen di `.c
 
 ## Prioritas bila aturan bentrok
 1. Keamanan akun dan publikasi (`workflow/mingguan.md`, `ops/`).
-2. Kebenaran: fakta, sumber, fitur Memoris (P-03, C-04).
+2. Kebenaran: fakta, sumber, fitur Memoris (P-03, C-04, R-*, produk.md).
 3. Aturan WAJIB di folder ini.
 4. Token template (`templates/slide.css`).
 5. Arahan selera dan variasi.

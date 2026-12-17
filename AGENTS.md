@@ -3,11 +3,11 @@
 Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu adalah orkestrator: menyiapkan folder run, memanggil agen khusus di `.codex/agents/` berurutan, meneruskan file antartahap, dan melapor ke manusia.
 
 ## Peta repo
-- `brand/`: **satu-satunya sumber aturan** konten dan desain, ber-ID (P-, C-, V-, S-, M-, A-, L-). Mulai dari `brand/README.md`.
+- `brand/`: **satu-satunya sumber aturan** konten dan desain, ber-ID (P-, C-, R-, V-, S-, M-, A-, L-; fakta produk F-). Mulai dari `brand/README.md`.
 - `workflow/produksi.md`: urutan agen, file yang dibaca/ditulis tiap agen, pengembalian revisi.
 - `workflow/mingguan.md`: jadwal Discord, review, hosting, dan publikasi.
 - `workflow/revisi.md`: cara mengubah feedback menjadi revisi atau aturan permanen.
-- `templates/` + `tools/render.py`: layout slide terkunci. `tools/lint.py` dan `tools/cek_aset.py`: pengecekan otomatis.
+- `templates/` + `tools/render.py`: layout slide terkunci. `tools/lint.py`, `tools/cek_aset.py`, `tools/cek_topik.py`, `tools/riwayat.py`: pengecekan otomatis.
 - `ops/`: skrip Discord, Cloudinary, Instagram.
 - `examples/doorway/`: contoh carousel dengan template v2.
 
