@@ -26,7 +26,7 @@ Properti boleh berubah sesuai cerita (ponsel, clipboard, kacamata, VR), tapi cir
 - **M-07** Lihat V-11: tanpa coretan seru atau garis gerak di sekitar maskot.
 - **M-08 Arahan [lint: peringatan]** Maskot sebagai pendamping minimal sekitar 7% luas kanvas; lebih kecil harus disengaja. Variasikan skala dari close-up besar sampai pendamping kecil.
 - **M-09 WAJIB [lint]** Resolusi konten minimal 900 px di sisi terpanjang (latar adegan minimal 1080 × 1350).
-- **M-10 WAJIB** Tanpa teks, logo lain, watermark, atau QR di dalam ilustrasi. Huruf yang boleh hanya **M** di topi.
+- **M-10 WAJIB** Tanpa teks, logo lain, watermark, atau QR di dalam ilustrasi. Huruf yang boleh hanya **M** di topi. Tanpa foto, nama, atau karya orang nyata (misalnya foto musisi atau sampul album).
 - **M-11 WAJIB [lint]** Gambar di `maskot/pose/` hanya acuan identitas. Dilarang memakainya langsung sebagai maskot final.
 
 ## Akting maskot per adegan (M-05 WAJIB)
@@ -58,7 +58,7 @@ with purple accents.
 Scene: {apa yang terjadi}. Acting: {emosi}, eyes looking at {arah pandang}, body and hands {gestur}. Props: {properti atau "none"}.
 Framing: {full body, whole character visible with generous empty margin on all sides | close-up bust}.
 Background: {transparent background, no floor, no shadow plate | full-bleed 4:5 scene 1080x1350 that continues to every edge, keep {area judul} calm and empty for the title}.
-No text, no logo, no watermark, no QR code, no motion lines, no action/emphasis strokes or sparkle marks around the characters.
+No text, no logo, no watermark, no QR code, no exclamation marks, no motion lines, no action/emphasis strokes around the characters. Thematic accents that support the story (e.g. music notes) are allowed: {aksen atau "none"}.
 ```
 
 Untuk sampul adegan penuh, tambahkan posisi subjek dan area tenang tiap baris judul (dari `maskot.md` run). Untuk objek/latar non-maskot (misalnya kamar mini 3D), pakai gaya render yang sama, palet ungu-lavender Memoris, dan referensi `maskot/pose/latar-kamar.png`.

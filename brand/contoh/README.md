@@ -12,4 +12,4 @@ Nama file: `<ID aturan>-<benar|salah>-<ringkas>.jpg`. Tambahkan contoh setiap ad
 | A-benar-cta-proposal.png | A-04, A-10, A-11 | Acuan CTA yang disetujui pemilik: iPhone perak, header kontak Memoris.id, doodle krem, centang biru. Avatar di gambar ini hanya acuan tata letak (A-07). |
 | ../../examples/doorway/*.jpg | semua | Contoh benar yang lulus lint dengan template v2. |
 
-Catatan contoh S-01: yang dicontoh adalah komposisinya. Header di contoh ini masih memakai teks `www.memoris.id` tanpa kapsul; header tetap mengikuti V-03 dan L-03.
+Catatan contoh S-01 (keputusan pemilik 17 Des 2026): ikuti komposisi dan font dekoratif judul sampul. **Jangan** ikuti: header `www.memoris.id` tanpa kapsul (tetap V-03, L-03), sorotan lavender berhuruf hitam (tetap V-04/V-21), tanda "!!" kuning (V-11), foto/nama musisi asli (M-10). Not balok boleh (V-22).

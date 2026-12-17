@@ -17,11 +17,12 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 - **V-05 WAJIB [lint: font termuat]** Judul: Poppins Bold, hitam (putih di tema gelap), rapat. Deskripsi: Inter dengan spasi huruf 0,005em.
 - **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
 - **V-21 WAJIB** Semua label sorotan kata, di slide mana pun, berbentuk persegi panjang bersudut siku-siku. **Tidak boleh membulat** (template: `border-radius: 0`). Yang membulat hanya kapsul memoris.id di header.
-- **V-06 Arahan** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Lettering dekoratif hanya untuk judul dengan sorotan khusus seperti MemoDeals.
+- **V-06 Arahan [lint]** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Font dekoratif (tulisan tangan Caveat Brush, `"dekoratif": true`, warna biru/ungu/hitam) boleh untuk judul **sampul**, dan untuk judul sorotan khusus seperti MemoDeals. Slide isi tetap Poppins Bold.
 - **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
 
 ## Ilustrasi dan ruang
-- **V-11 WAJIB** Dilarang coretan seru: garis pendek menyebar di dekat objek atau maskot, termasuk tiga guratan, dalam warna apa pun. Berlaku untuk ilustrasi yang digenerate maupun dekorasi. QA wajib menolak.
+- **V-11 WAJIB** Dilarang coretan seru: tanda seru (termasuk "!!"), garis pendek menyebar, atau tiga guratan di dekat objek atau maskot, dalam warna apa pun. Berlaku untuk ilustrasi yang digenerate maupun dekorasi. QA wajib menolak.
+- **V-22 Arahan** Aksen dekoratif selain coretan seru dan garis boleh dipakai bila mendukung cerita, misalnya not balok untuk musik, ikon kecil, atau objek bertema, selama tidak menutup teks atau wajah.
 - **V-07 WAJIB [lint]** Satu file ilustrasi tidak boleh muncul dua kali dalam satu carousel.
 - **V-12 Arahan** Variasikan posisi pesan utama (atas, tengah, akhir) dan maskot (kiri, kanan, atas, bawah) antar slide dan antar carousel, tanpa menutup teks. Variasikan gaya judul (sorotan, aksen, ukuran) sesuai konteks.
 - **V-13 WAJIB [lint: peringatan]** Nilai ruang kosong dari konten yang terlihat. Jaga ritme margin, kelompokkan elemen terkait, besarkan ilustrasi bila ada celah. Celah vertikal kosong lebih dari 220 px harus disengaja dan dijelaskan di `qa.md`.

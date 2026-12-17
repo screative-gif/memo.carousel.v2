@@ -11,6 +11,15 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · V-06, V-11, V-22, M-10 · Keputusan dari contoh sampul
+- V-06: font dekoratif (Caveat Brush, OFL) boleh untuk judul sampul; lint menolak di slide selain sampul.
+- V-11: tanda seru ("!!") termasuk coretan seru yang dilarang.
+- V-22 (baru): aksen dekoratif lain seperti not balok boleh bila mendukung cerita.
+- M-10: tanpa foto, nama, atau karya orang nyata di ilustrasi.
+- Header tetap kapsul memoris.id tanpa www; sorotan lavender berhuruf hitam tidak ditambahkan.
+- Alasan / feedback: pemilik, 17 Des 2026.
+- Dicek otomatis: V-06 ya (lint); lainnya QA.
+
 ## 2026-12-17 · V-21, S-01, S-04 · Sorotan tidak membulat; sampul format ilustrasi penuh
 - Sebelumnya: sorotan siku-siku hanya disebut untuk sampul (S-04) dan sebagai arahan di V-04.
 - Sekarang: V-21 WAJIB, semua sorotan kata siku-siku, tidak membulat (CSS `border-radius: 0`). S-01 menyebut dua format sampul: kertas + judul + maskot, atau ilustrasi penuh dengan judul menyesuaikan ilustrasi. Template: garis header tetap tampil di atas ilustrasi; `balon` punya gaya `papan`.

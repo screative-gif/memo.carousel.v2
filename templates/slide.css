@@ -2,6 +2,7 @@
    Setiap angka di bawah berkaitan dengan aturan di brand/visual.md (ID aturan di komentar). */
 @font-face { font-family: "Poppins"; font-weight: 700; src: url("{{FONT}}/Poppins-Bold.ttf"); }
 @font-face { font-family: "Inter"; font-weight: 100 900; src: url("{{FONT}}/Inter.ttf"); }
+@font-face { font-family: "Dekoratif"; src: url("{{FONT}}/CaveatBrush.woff2"); }   /* V-06: hanya judul sampul */
 @font-face { font-family: "Playfair"; font-style: italic; src: url("{{FONT}}/PlayfairDisplay-Italic.ttf"); }
 
 :root {
@@ -61,6 +62,9 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .aksen { font-family: "Playfair"; font-style: italic; font-weight: 400; color: var(--ungu); letter-spacing: -0.01em; }
 .tema-gelap .aksen { color: var(--lime); }
 .judul .aksen { font-size: 1.06em; }
+.judul.dekoratif { font-family: "Dekoratif"; font-weight: 400; letter-spacing: 0; line-height: 1.0; font-size: 1.3em; }
+.judul.xl.dekoratif { font-size: 168px; } .judul.l.dekoratif { font-size: 128px; } .judul.m.dekoratif { font-size: 100px; } .judul.s.dekoratif { font-size: 76px; }
+.judul.warna-biru { color: #1F6FEB; } .judul.warna-ungu { color: var(--ungu); } .judul.warna-hitam { color: var(--hitam); }
 
 /* Gambar dan ilustrasi (M-*, V-07) */
 .gambar { display: flex; min-height: 0; }

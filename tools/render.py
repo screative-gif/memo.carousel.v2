@@ -89,7 +89,13 @@ class Slide:
         if uk not in ('xl', 'l', 'm', 's'):
             raise SalahFormat(f'slide {self.nomor}: ukuran judul xl/l/m/s')
         rata = ' tengah' if b.get('rata') == 'tengah' else ''
-        return f'<h1 class="judul {uk}{rata}" data-peran="judul">{fmt(b["teks"])}</h1>'
+        dek = ''
+        if b.get('dekoratif'):
+            warna = b.get('warna', 'biru')
+            if warna not in ('biru', 'ungu', 'hitam'):
+                raise SalahFormat(f'slide {self.nomor}: warna judul dekoratif biru/ungu/hitam')
+            dek = f' dekoratif warna-{warna}'
+        return f'<h1 class="judul {uk}{rata}{dek}" data-peran="judul" data-dekoratif="{1 if dek else 0}">{fmt(b["teks"])}</h1>'
 
     def b_teks(self, b):
         uk = b.get('ukuran', '')
@@ -223,7 +229,7 @@ class Slide:
 
 
 UKUR = """async () => {
-  await Promise.all(['700 40px Poppins', '400 40px Inter', 'italic 40px Playfair'].map(f => document.fonts.load(f)));
+  await Promise.all(['700 40px Poppins', '400 40px Inter', 'italic 40px Playfair', '40px Dekoratif'].map(f => document.fonts.load(f)));
   await document.fonts.ready;
   await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
   const out = [];

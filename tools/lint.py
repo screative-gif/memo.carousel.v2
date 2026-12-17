@@ -97,6 +97,8 @@ def lint(slides_path):
                 catat('GAGAL', 'V-10', n, f'{p} terpotong/luber: "{e["teks"][:50]}"')
             if p == 'sumber' and e['luber_h'] > 0:
                 catat('GAGAL', 'C-08', n, 'Baris sumber lebih dari satu baris atau terpotong. Singkat judul penelitian.')
+            if p == 'judul' and e['data'].get('dekoratif') == '1' and s.get('peran') != 'cover':
+                catat('GAGAL', 'V-06', n, 'Font dekoratif hanya untuk judul sampul.')
             if p == 'logo' and r['logo'] != {'terang': 'ungu.svg', 'lavender': 'abu.svg', 'gelap': 'putih.svg'}[r['tema']]:
                 catat('GAGAL', 'L-01', n, 'Varian logo tidak sesuai tema.')
 

@@ -46,7 +46,7 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 
 | blok | field | catatan |
 |---|---|---|
-| `judul` | `teks`, `ukuran` (`xl` 132 px, `l` 96, `m` 76, `s` 58), `rata` (`tengah`) | Poppins Bold |
+| `judul` | `teks`, `ukuran` (`xl` 132 px, `l` 96, `m` 76, `s` 58), `rata` (`tengah`), `dekoratif` (true, hanya sampul), `warna` (`biru`, `ungu`, `hitam`, untuk dekoratif) | Poppins Bold; dekoratif = Caveat Brush |
 | `teks` | `teks`, `ukuran` (`besar`, `kecil`), `rata` | Inter 34 px |
 | `gambar` | `src`, `jenis` (`maskot`, `ilustrasi`, `latar`), `tinggi` (`"sisa"` atau px), `rata` (`kiri`, `tengah`, `kanan`), `rata_v` (`atas`, `tengah`, `bawah`), `cermin`, `close_up`, `boleh_tumpuk` | `"sisa"` = mengisi ruang tersisa. `src` relatif ke folder run, atau `brand/maskot/pose/…` |
 | `dua_kartu` | `kiri` dan `kanan`: `{label, isi}` | kartu sama besar, panah di tengah (V-08) |
