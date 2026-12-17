@@ -26,6 +26,22 @@ PANAH = '<svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7" stroke="#fff" 
 CEK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 
+_G = 'fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
+IKON = {
+    'centang': '<svg viewBox="0 0 22 14"><path d="M1 7.5l4 4L13 2.5M8 11.5L17 2.5" fill="none" stroke="#3FA9F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'kembali': f'<svg viewBox="0 0 14 24"><path d="M12 2L2 12l10 10" {_G} stroke-width="2.4"/></svg>',
+    'telepon': f'<svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z" {_G}/></svg>',
+    'panah_bawah': f'<svg viewBox="0 0 12 8" style="height:9px"><path d="M1 1l5 5 5-5" {_G}/></svg>',
+    'tambah': f'<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" {_G} stroke-width="2"/></svg>',
+    'stiker': f'<svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-8-8h8v8zM20 12c-5 0-8 3-8 8" {_G}/></svg>',
+    'kamera': f'<svg viewBox="0 0 26 22"><path d="M3 6h5l2-3h6l2 3h5v13H3z" {_G}/><circle cx="13" cy="12" r="4" {_G}/></svg>',
+    'mic': f'<svg viewBox="0 0 20 26"><rect x="6" y="2" width="8" height="14" rx="4" {_G}/><path d="M2 12a8 8 0 0016 0M10 20v4" {_G}/></svg>',
+    'sinyal': '<svg viewBox="0 0 22 14"><rect x="0" y="9" width="4" height="5" rx="1"/><rect x="6" y="6" width="4" height="8" rx="1"/><rect x="12" y="3" width="4" height="11" rx="1"/><rect x="18" y="0" width="4" height="14" rx="1"/></svg>',
+    'wifi': '<svg viewBox="0 0 20 14"><path d="M10 13l3-3.5a4.5 4.5 0 00-6 0zM3.5 6.5a9 9 0 0113 0l-2 2a6 6 0 00-9 0zM0.5 3.5a13.5 13.5 0 0119 0l-1.6 1.7a11 11 0 00-15.8 0z"/></svg>',
+    'baterai': '<svg viewBox="0 0 30 14"><rect x="0.8" y="0.8" width="25" height="12.4" rx="3.5" fill="none" stroke="#111" stroke-width="1.3"/><rect x="3" y="3" width="20.5" height="8" rx="2"/><rect x="27.3" y="4.5" width="2" height="5" rx="1"/></svg>',
+}
+
+
 class SalahFormat(ValueError):
     pass
 
@@ -121,24 +137,36 @@ class Slide:
         return f'<div class="daftar">{rows}</div>'
 
     def b_ponsel(self, b):
-        kls, gaya = self.tinggi(b)
-        ikon = (BRAND / 'aset' / 'logo' / 'putih.svg').read_text()
-        ikon = re.sub(r'width="[^"]*" height="[^"]*" viewBox="[^"]*"', 'width="22" height="29" viewBox="0 0 22 29"', ikon, count=1)
-        ikon_uri = 'data:image/svg+xml;charset=utf-8,' + re.sub(r'[\n#"<>]', lambda m: '%%%02X' % ord(m.group()), ikon)
+        """Mockup iPhone + WhatsApp iOS. potong=true: hanya bagian atas HP, sisanya melewati tepi bawah (A-08)."""
+        potong = bool(b.get('potong'))
+        kls, gaya = ('', '') if potong else self.tinggi(b)
+        if potong:
+            kls = ' isi-sisa potong'
+            th = int(b.get('tinggi_ponsel', 1180))
+            gaya = f'--tinggi-ponsel:{th}px;'
+        avatar = next((p for p in (BRAND / 'aset' / 'logo').glob('avatar.*')), None)
+        av = (f'<div class="avatar" data-peran="avatar" data-avatar="asli"><img src="{uri(avatar)}"></div>' if avatar
+              else '<div class="avatar hilang" data-peran="avatar" data-avatar="hilang"></div>')
+        if not 1 <= len(b['chat']) <= 4:
+            raise SalahFormat(f'slide {self.nomor}: chat 1-4 gelembung (A-04)')
         chat = ''
         for c in b['chat']:
             dari = c.get('dari')
             if dari not in ('user', 'memoris'):
                 raise SalahFormat(f'slide {self.nomor}: chat.dari harus user/memoris')
-            chat += f'<div class="gelembung {dari}" data-peran="gelembung">{fmt(c["teks"])}<span class="jam">{html.escape(c.get("jam", ""))}</span></div>'
-        return (f'<div class="ponsel-wrap{kls}" style="{gaya}justify-content:{ {"kiri": "flex-start", "kanan": "flex-end"}.get(b.get("rata"), "center") }">'
-                f'<div class="ponsel" data-peran="ponsel"><div class="layar">'
-                f'<div class="status"><span>{html.escape(b.get("jam_status", "09.41"))}</span><span class="pulau"></span><span>5G ▮</span></div>'
-                f'<div class="wa-head"><span class="kembali">‹</span><div class="avatar"><img src="{ikon_uri}"></div>'
-                f'<div><div class="nama">Memoris</div><div class="online">online</div></div></div>'
+            centang = IKON['centang'] if dari == 'user' else ''
+            chat += (f'<div class="gelembung {dari}" data-peran="gelembung" data-dari="{dari}">{fmt(c["teks"])}'
+                     f'<span class="meta" data-peran="meta" data-centang="{1 if centang else 0}">{html.escape(c.get("jam", ""))}{centang}</span></div>')
+        rata = {"kiri": "flex-start", "kanan": "flex-end"}.get(b.get("rata"), "center")
+        return (f'<div class="ponsel-wrap{kls}" data-peran="ponsel-wrap" style="{gaya}justify-content:{rata}">'
+                f'<div class="ponsel" data-peran="ponsel" data-potong="{1 if potong else 0}"><div class="bezel"><div class="layar">'
+                f'<div class="status"><span>{html.escape(b.get("jam_status", "12.43"))}</span><span class="pulau"></span>'
+                f'<span class="ikon">{IKON["sinyal"]}{IKON["wifi"]}{IKON["baterai"]}</span></div>'
+                f'<div class="wa-head" data-peran="wa-head"><span class="kembali">{IKON["kembali"]}{html.escape(str(b.get("belum_dibaca", 76)))}</span>'
+                f'{av}<div class="nama">Memoris.id</div><div class="telp">{IKON["telepon"]}{IKON["panah_bawah"]}</div></div>'
                 f'<div class="obrolan" data-peran="obrolan">{chat}</div>'
-                f'<div class="ketik" data-peran="ketik"><div class="kolom-ketik">Ketik pesan</div><div class="mic"></div></div>'
-                f'<div class="indikator"><span></span></div></div></div></div>')
+                f'<div class="ketik" data-peran="ketik">{IKON["tambah"]}<div class="kolom-ketik">{IKON["stiker"]}</div>{IKON["kamera"]}{IKON["mic"]}</div>'
+                f'<div class="indikator"><span></span></div></div></div></div></div>')
 
     def b_baris(self, b):
         kolom = b['kolom']
@@ -155,6 +183,13 @@ class Slide:
         x, y, w, h = (int(t[k]) for k in ('x', 'y', 'lebar', 'tinggi'))
         return f'<div class="tumpuk" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px">{self.img_attrs(t)}</div>'
 
+    def balon(self, t):
+        x, y, w = (int(t[k]) for k in ('x', 'y', 'lebar'))
+        ekor = t.get('ekor', 'bawah-kiri')
+        if ekor not in ('bawah-kiri', 'bawah-kanan', 'kiri', 'kanan'):
+            raise SalahFormat(f'slide {self.nomor}: ekor balon bawah-kiri/bawah-kanan/kiri/kanan')
+        return f'<div class="balon ekor-{ekor}" data-peran="balon" style="left:{x}px;top:{y}px;width:{w}px">{fmt(t["teks"])}</div>'
+
     def html(self, css):
         d = self.d
         tema = d.get('tema', 'terang')
@@ -168,9 +203,16 @@ class Slide:
         logo = uri(BRAND / 'aset' / 'logo' / LOGO[tema])
         isi = ''.join(self.blok(b) for b in d.get('isi', []))
         lapis = ''.join(self.tumpuk(t) for t in d.get('tumpuk', []))
+        lapis += ''.join(self.balon(t) for t in d.get('balon', []))
+        latar = ''
+        if d.get('latar'):
+            kls.append('ada-latar')
+            p = self.src(d['latar'])
+            latar = (f'<div class="latar-penuh"><img src="{uri(p)}" data-peran="latar" data-src="{html.escape(d["latar"])}" '
+                     f'style="object-position:{d.get("latar_posisi", "50% 50%")}"></div>')
         sumber = f'<div class="sumber" data-peran="sumber">{html.escape(d["sumber"])}</div>' if d.get('sumber') else ''
         return (f'<!doctype html><html lang="id"><head><meta charset="utf-8"><style>{css}</style></head><body>'
-                f'<div class="{" ".join(kls)}" data-tema="{tema}" data-logo="{LOGO[tema]}">'
+                f'<div class="{" ".join(kls)}" data-tema="{tema}" data-logo="{LOGO[tema]}">{latar}'
                 f'<div class="header" data-peran="header"><img class="logo" src="{logo}" data-peran="logo">'
                 f'<span class="kapsul" data-peran="kapsul">memoris.id</span></div><div class="garis"></div>'
                 f'<div class="isi" data-peran="isi">{isi}</div>{lapis}{sumber}</div></body></html>')
@@ -185,10 +227,13 @@ UKUR = """async () => {
     const r = el.getBoundingClientRect();
     const o = { peran: el.dataset.peran, x: r.left, y: r.top, w: r.width, h: r.height,
                 luber_v: el.scrollHeight - el.clientHeight, luber_h: el.scrollWidth - el.clientWidth,
-                teks: (el.innerText || '').slice(0, 400) };
+                teks: (el.innerText || '').slice(0, 400), warna: getComputedStyle(el).color,
+                font_px: parseFloat(getComputedStyle(el).fontSize), font_fam: getComputedStyle(el).fontFamily,
+                font_berat: getComputedStyle(el).fontWeight, tinggi_baris: getComputedStyle(el).lineHeight,
+                data: Object.assign({}, el.dataset) };
     if (el.dataset.peran === 'isi') {   // luber diukur dari kotak elemen, bukan tinta huruf
       let b = r.bottom, ka = r.right;
-      for (const c of el.querySelectorAll('*')) { if (getComputedStyle(c).display === 'inline' || c.tagName === 'BR') continue; const q = c.getBoundingClientRect(); b = Math.max(b, q.bottom); ka = Math.max(ka, q.right); }
+      for (const c of el.querySelectorAll('*')) { if (getComputedStyle(c).display === 'inline' || c.tagName === 'BR' || c.closest('.potong')) continue; const q = c.getBoundingClientRect(); b = Math.max(b, q.bottom); ka = Math.max(ka, q.right); }
       o.luber_v = Math.round(b - r.bottom); o.luber_h = Math.round(ka - r.right);
     }
     if (el.tagName === 'IMG') Object.assign(o, { src: el.dataset.src, jenis: el.dataset.jenis, pos: el.dataset.pos,
@@ -229,7 +274,8 @@ def render(slides_path):
     if not 2 <= len(slides) <= 10:
         raise SalahFormat('Carousel harus 2-10 slide')
     css = (CSS.read_text().replace('{{FONT}}', (BRAND / 'aset' / 'font').resolve().as_uri())
-           .replace('{{TEKSTUR}}', uri(BRAND / 'aset' / 'tekstur' / 'kertas.png')))
+           .replace('{{TEKSTUR}}', uri(BRAND / 'aset' / 'tekstur' / 'kertas.png'))
+           .replace('{{DOODLE}}', uri(BRAND / 'aset' / 'tekstur' / 'wa-doodle.png')))
     out = folder / 'render'
     out.mkdir(exist_ok=True)
     for old in folder.glob('[0-9][0-9].jpg'):
@@ -249,6 +295,9 @@ def render(slides_path):
             jpg = folder / f'{i:02}.jpg'
             page.screenshot(path=str(out / 'tmp.png'), clip={'x': 0, 'y': 0, 'width': W, 'height': H})
             Image.open(out / 'tmp.png').convert('RGB').save(jpg, 'JPEG', quality=95, subsampling=0)
+            if s.get('latar'):   # latar tanpa teks, untuk cek kontras V-19 di lint
+                page.add_style_tag(content='.judul,.teks,.angka,.kartu,.butir,.sumber{visibility:hidden!important}')
+                page.screenshot(path=str(out / f'{i:02}-latar.png'), clip={'x': 0, 'y': 0, 'width': W, 'height': H})
             for e in info['elemen']:
                 if e['peran'] == 'gambar':
                     e['terlihat'], e['punya_alpha'] = kotak_terlihat(e, folder)

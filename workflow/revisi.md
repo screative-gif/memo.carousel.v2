@@ -24,5 +24,5 @@ Catat di `revisi.md` di folder run: kutipan feedback, slide, ID aturan terkait, 
 7. Commit terpisah: `aturan: <ID> <ringkas>` lalu push ke GitHub.
 8. **Jangan** menyalin aturan ke `.codex/agents/*.toml` atau `AGENTS.md`.
 
-## 4. Pose maskot baru yang disetujui
-Bila manusia menyetujui ilustrasi baru di review dan ingin dipakai lagi: salin PNG ke `brand/maskot/pose/`, tambah entri di `index.json`, commit `maskot: tambah pose <nama>`.
+## 4. Acuan maskot baru
+Bila manusia menyetujui ilustrasi baru di review dan ingin menjadikannya acuan identitas: salin PNG ke `brand/maskot/pose/`, tambah entri di `index.json`, commit `maskot: tambah acuan <nama>`. Acuan tetap tidak boleh dipakai langsung sebagai maskot final (M-11).

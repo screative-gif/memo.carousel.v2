@@ -12,7 +12,7 @@
         },
         {
           "blok": "gambar",
-          "src": "brand/maskot/pose/pose-pintu-bingung.png",
+          "src": "aset/pose-pintu-bingung.png",
           "jenis": "maskot"
         }
       ]
@@ -22,7 +22,7 @@
       "isi": [
         {
           "blok": "gambar",
-          "src": "brand/maskot/pose/latar-kamar.png",
+          "src": "aset/latar-kamar.png",
           "jenis": "ilustrasi"
         },
         {
@@ -109,7 +109,7 @@
             [
               {
                 "blok": "gambar",
-                "src": "brand/maskot/pose/pose-clipboard.png",
+                "src": "aset/pose-clipboard.png",
                 "jenis": "maskot",
                 "rata": "kanan"
               }
@@ -146,38 +146,33 @@
         },
         {
           "blok": "teks",
-          "teks": "Minta Memoris ingetin lewat WhatsApp.\nMulai di **memoris.id**"
+          "teks": "Titip pengingat ke Memoris lewat WhatsApp.\nMulai di **memoris.id**"
         },
         {
-          "blok": "baris",
-          "rasio": "1.15fr 1fr",
-          "kolom": [
-            [
-              {
-                "blok": "ponsel",
-                "chat": [
-                  {
-                    "dari": "user",
-                    "teks": "Besok jam 9 pagi ingetin aku kirim proposal, ya.",
-                    "jam": "08.42"
-                  },
-                  {
-                    "dari": "memoris",
-                    "teks": "Siap, besok jam 9 pagi aku ingetin kamu kirim proposal.",
-                    "jam": "08.42"
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "blok": "gambar",
-                "src": "brand/maskot/pose/pose-hp-lonceng-wink.png",
-                "jenis": "maskot",
-                "rata_v": "bawah"
-              }
-            ]
+          "blok": "ponsel",
+          "potong": true,
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Ingetin aku besok jam 9 pagi kirim proposal ke Bu Rina.",
+              "jam": "08.42"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, besok jam 9 pagi aku ingetin kamu kirim proposalnya, ya.",
+              "jam": "08.42"
+            }
           ]
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/pose-hp-lonceng-wink.png",
+          "jenis": "maskot",
+          "x": 680,
+          "y": 900,
+          "lebar": 320,
+          "tinggi": 370
         }
       ]
     }

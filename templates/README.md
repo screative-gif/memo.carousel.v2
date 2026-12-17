@@ -21,7 +21,10 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
       "rata": "atas | tengah | bawah",
       "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
       "isi": [ { "blok": "…" } ],
-      "tumpuk": [ { "src": "aset/…png", "jenis": "maskot", "x": 600, "y": 700, "lebar": 400, "tinggi": 500 } ]
+      "tumpuk": [ { "src": "aset/…png", "jenis": "maskot", "x": 600, "y": 700, "lebar": 400, "tinggi": 500 } ],
+      "latar": "aset/sampul-adegan.png",
+      "latar_posisi": "50% 50%",
+      "balon": [ { "teks": "Eh, tadi mau ambil apa?", "x": 560, "y": 820, "lebar": 380, "ekor": "bawah-kiri" } ]
     }
   ]
 }
@@ -32,7 +35,9 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 - `rata`: posisi vertikal isi. Default `atas`.
 - `sumber`: footer satu baris (C-08). Kosongkan bila slide tidak memakai riset.
 - `isi`: daftar blok, disusun dari atas ke bawah dengan jarak 40 px.
-- `tumpuk` (opsional): gambar posisi bebas dalam piksel kanvas, untuk pose mengintip. Tetap harus di zona aman kecuali `close_up`.
+- `tumpuk` (opsional): gambar posisi bebas dalam piksel kanvas, untuk pose mengintip atau maskot yang bertumpu di HP. Tetap harus di zona aman kecuali `close_up`.
+- `latar` (opsional, sampul adegan penuh S-01): ilustrasi menutup seluruh kanvas di belakang teks. Garis header disembunyikan. Lint mengecek kontras teks di atas latar (S-03). `latar_posisi` = CSS object-position.
+- `balon` (opsional): balon dialog bisa diedit, posisi piksel kanvas. `ekor`: `bawah-kiri`, `bawah-kanan`, `kiri`, `kanan`.
 
 ## Markup teks
 `==frasa==` sorotan blok ungu · `_frasa_` aksen Playfair italic · `**frasa**` tebal · `\n` baris baru.
@@ -47,7 +52,7 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 | `dua_kartu` | `kiri` dan `kanan`: `{label, isi}` | kartu sama besar, panah di tengah (V-08) |
 | `angka_judul` | `angka`, `judul`, `ukuran` | angka besar ungu + judul di sampingnya |
 | `daftar` | `butir`: `[{judul, isi}]` | checklist hijau |
-| `ponsel` | `chat`: `[{dari: user|memoris, teks, jam}]`, `tinggi`, `rata`, `jam_status` | mockup WhatsApp; kolom ketik selalu di dasar (A-03) |
+| `ponsel` | `chat`: `[{dari: user|memoris, teks, jam}]` (1–4), `potong`, `tinggi_ponsel`, `tinggi`, `rata`, `jam_status`, `belum_dibaca` | iPhone + WhatsApp iOS (brand/cta.md). `potong: true` = HP parsial, bagian bawah melewati kanvas (A-08), `tinggi_ponsel` default 1180. Avatar diambil dari `brand/aset/logo/avatar.*` |
 | `baris` | `kolom`: `[[blok…], [blok…]]`, `rasio` (mis. `"1.15fr 1fr"`), `tinggi` | dua kolom berdampingan |
 | `dorong` | – | pendorong: blok setelahnya turun ke bawah |
 

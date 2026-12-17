@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / 'brand' / 'cek-otomatis.json').read_text())
 B = CFG['batas']
 W, H = 1080, 1350
-TEKS = {'judul', 'teks', 'kartu', 'butir', 'sumber', 'ponsel', 'dua-kartu'}
+TEKS = {'judul', 'teks', 'kartu', 'butir', 'sumber', 'dua-kartu', 'balon', 'wa-head', 'avatar'}
+BAGIAN_HP = {'ponsel', 'ponsel-wrap', 'obrolan', 'ketik'}
 
 
 def kotak(e):
@@ -27,12 +28,20 @@ def iris(a, b, toleransi=4):
     return min(a[2], b[2]) - max(a[0], b[0]) > toleransi and min(a[3], b[3]) - max(a[1], b[1]) > toleransi
 
 
+def luminans(rgb):
+    def ch(c):
+        c = c / 255
+        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (ch(x) for x in rgb[:3])
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
 def teks_slide(s, tanpa=()):
     out = []
     def jalan(x):
         if isinstance(x, dict):
             for k, v in x.items():
-                if k in tanpa or k in ('src', 'blok', 'jenis', 'rata', 'rata_v', 'ukuran', 'tema', 'peran', 'rasio', 'tinggi', 'jam', 'jam_status'):
+                if k in tanpa or k in ('src', 'blok', 'jenis', 'rata', 'rata_v', 'ukuran', 'tema', 'peran', 'rasio', 'tinggi', 'jam', 'jam_status', 'latar', 'latar_posisi', 'dari', 'ekor'):
                     continue
                 jalan(v)
         elif isinstance(x, list):
@@ -84,7 +93,7 @@ def lint(slides_path):
             catat('GAGAL', 'V-10', n, f'Konten lebih tinggi {isi["luber_v"]} px dari area aman. Kurangi teks atau kecilkan blok.')
         for e in el:
             p = e['peran']
-            if (p in ('judul', 'teks', 'kartu', 'butir', 'gelembung') and e['luber_h'] > 2) or (p in ('obrolan', 'kartu', 'butir') and e['luber_v'] > 2):
+            if (p in ('judul', 'teks', 'kartu', 'butir') and e['luber_h'] > 2) or (p in ('obrolan', 'kartu', 'butir') and e['luber_v'] > 2):
                 catat('GAGAL', 'V-10', n, f'{p} terpotong/luber: "{e["teks"][:50]}"')
             if p == 'sumber' and e['luber_h'] > 0:
                 catat('GAGAL', 'C-08', n, 'Baris sumber lebih dari satu baris atau terpotong. Singkat judul penelitian.')
@@ -92,9 +101,10 @@ def lint(slides_path):
                 catat('GAGAL', 'L-01', n, 'Varian logo tidak sesuai tema.')
 
         # V-01 zona aman (berdasarkan konten terlihat, padding transparan diabaikan)
+        potong = any(e['peran'] == 'ponsel' and e['data'].get('potong') == '1' for e in el)
         konten = []
         for e in el:
-            if e['peran'] in ('header', 'logo', 'kapsul', 'isi'):
+            if e['peran'] in ('header', 'logo', 'kapsul', 'isi', 'latar', 'meta'):
                 continue
             k = e.get('terlihat') if e['peran'] == 'gambar' else kotak(e)
             if not k:
@@ -103,9 +113,29 @@ def lint(slides_path):
                 continue
             konten.append((e, k))
             t = B['tepi_px'] - 1
-            if k[0] < t or k[2] > W - t or k[3] > H - t or k[1] < B['atas_isi_px']:
+            bawah_bebas = potong and e['peran'] in BAGIAN_HP   # A-08: HP parsial boleh melewati tepi bawah
+            if k[0] < t or k[2] > W - t or (k[3] > H - t and not bawah_bebas) or (k[1] < B['atas_isi_px'] and e['peran'] != 'balon'):
                 if not (e['peran'] == 'gambar' and e.get('close_up')):
                     catat('GAGAL', 'V-01', n, f'{e["peran"]} keluar zona aman ({[round(v) for v in k]}). Tepi 80 px, di bawah garis header.')
+
+        # V-19 kontras teks di atas latar adegan penuh (pakai render/NN-latar.png)
+        latar_png = d / 'render' / f'{n:02}-latar.png'
+        if s.get('latar') and latar_png.exists():
+            bg = Image.open(latar_png).convert('RGB')
+            for e in el:
+                if e['peran'] not in ('judul', 'teks', 'sumber') or e['w'] < 4:
+                    continue
+                kot = tuple(int(max(0, min(v, lim))) for v, lim in zip(kotak(e), (W, H, W, H)))
+                area = bg.crop(kot).convert('L')
+                from PIL import ImageStat
+                st = ImageStat.Stat(bg.crop(kot))
+                lum_bg = luminans(st.mean)
+                lum_tx = luminans([int(x) for x in re.findall(r'\d+', e['warna'])[:3]])
+                rasio = (max(lum_bg, lum_tx) + 0.05) / (min(lum_bg, lum_tx) + 0.05)
+                if rasio < 4.5:
+                    catat('GAGAL', 'V-19', n, f'Kontras {e["peran"]} {rasio:.1f}:1 di atas latar (minimal 4,5:1): "{e["teks"][:40]}"')
+                if ImageStat.Stat(area).stddev[0] > 38:
+                    catat('PERINGATAN', 'S-03', n, f'Latar di belakang {e["peran"]} ramai detail. Pindahkan judul ke bidang tenang.')
 
         # Tabrakan teks dengan ilustrasi
         gambar = [(e, k) for e, k in konten if e['peran'] == 'gambar']
@@ -120,6 +150,8 @@ def lint(slides_path):
             sumber_gambar.setdefault(g['src'], []).append(n)
             if g['jenis'] == 'maskot':
                 ada_maskot = True
+                if g['src'].startswith('brand/maskot/'):
+                    catat('GAGAL', 'M-11', n, f'Gambar referensi dipakai langsung sebagai maskot final: {g["src"]}. Generate adegan baru (M-05).')
                 if not g['punya_alpha']:
                     catat('GAGAL', 'M-03', n, f'Maskot harus PNG transparan: {g["src"]}')
                 luas = (gk[2] - gk[0]) * (gk[3] - gk[1]) / (W * H) * 100
@@ -135,7 +167,7 @@ def lint(slides_path):
                             catat('GAGAL', 'M-04', n, f'Maskot terpotong di tepi file {g["src"]}. Generate ulang utuh, atau tandai "close_up": true bila memang close-up/mengintip.')
 
         # V-13 celah kosong vertikal di area isi
-        if s.get('rata') not in ('tengah',):
+        if s.get('rata') not in ('tengah',) and not s.get('latar'):
             ys = sorted([k[1], k[3]] for e, k in konten if e['peran'] not in ('sumber',) and k[1] >= isi['y'] - 2)
             atas = isi['y']
             for y0, y1 in ys:
@@ -162,11 +194,24 @@ def lint(slides_path):
     if not ponsel:
         catat('GAGAL', 'A-02', len(slides), 'CTA wajib memuat ponsel dengan percakapan WhatsApp Memoris.')
     else:
-        ketik = next(e for e in lap_akhir['elemen'] if e['peran'] == 'ketik')
+        el_akhir = lap_akhir['elemen']
+        ketik = next(e for e in el_akhir if e['peran'] == 'ketik')
         pk = kotak(ponsel[0])
-        if pk[3] - (ketik['y'] + ketik['h']) > 70:
-            catat('GAGAL', 'A-03', len(slides), 'Kolom Ketik pesan tidak di dasar layar.')
-        if ponsel[0]['h'] < 560:
+        hp_potong = ponsel[0]['data'].get('potong') == '1'
+        if not hp_potong and pk[3] - (ketik['y'] + ketik['h']) > 70:
+            catat('GAGAL', 'A-03', len(slides), 'Kolom ketik tidak di dasar layar HP.')
+        gel = [e for e in el_akhir if e['peran'] == 'gelembung']
+        for e in gel + [x for x in el_akhir if x['peran'] in ('wa-head', 'avatar')]:
+            if e['y'] + e['h'] > H - B['tepi_px'] or e['luber_v'] > 2:
+                catat('GAGAL', 'A-08', len(slides), f'{e["peran"]} terpotong atau terlalu dekat tepi bawah: "{e["teks"][:40]}"')
+        if len({round(e['font_px'], 1) for e in gel} | set()) > 1 or len({(e['font_fam'], e['font_berat'], e['tinggi_baris']) for e in gel}) > 1:
+            catat('GAGAL', 'A-09', len(slides), 'Gaya teks pesan pengguna dan balasan Memoris harus sama.')
+        if any(e['data'].get('dari') == 'user' for e in gel) is False or not any(e['data'].get('dari') == 'memoris' for e in gel):
+            catat('GAGAL', 'A-02', len(slides), 'Chat butuh minimal satu pesan pengguna dan satu balasan Memoris.')
+        av = next((e for e in el_akhir if e['peran'] == 'avatar'), None)
+        if av and av['data'].get('avatar') != 'asli':
+            catat('GAGAL', 'A-07', len(slides), 'Avatar Memoris.id asli belum ada. Simpan file dari pemilik sebagai brand/aset/logo/avatar.png atau .svg. Tahan finalisasi.')
+        if not hp_potong and ponsel[0]['h'] < 560:
             catat('PERINGATAN', 'A-04', len(slides), f'Ponsel hanya {round(ponsel[0]["h"])} px tinggi. Chat mungkin sulit dibaca di HP.')
         if not any(e['peran'] == 'gelembung' for e in lap_akhir['elemen']):
             catat('GAGAL', 'A-02', len(slides), 'Ponsel tanpa percakapan.')

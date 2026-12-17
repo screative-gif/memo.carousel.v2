@@ -11,6 +11,14 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · A-02–A-12, S-01–S-05, M-05, M-11, M-12, hosting · Port 10 commit terakhir dari memo.carousel (sampai 6ba35b4)
+- CTA: mockup iPhone perak + WhatsApp iOS sesuai `contoh/A-benar-cta-proposal.png`, mode HP parsial (A-08), avatar asli wajib (A-07), gaya teks dua sisi sama (A-09), centang biru, jarak chat, balasan natural (A-06, A-10, A-11). Template `ponsel` ditulis ulang.
+- Sampul: file baru `sampul.md` (komposisi adegan penuh/interaksi/judul dalam adegan/potret, judul dirancang bersama gambar, sorotan siku-siku, latar boleh melewati tepi). Template mendukung `latar` penuh dan `balon` dialog.
+- Maskot: setiap kemunculan adalah ilustrasi baru yang berakting sesuai naskah (M-05); designer menulis `maskot.md` di folder run; gambar acuan tidak boleh dipakai langsung (M-11); setiap tokoh termasuk figuran wajib identitas lengkap (M-12).
+- Hosting: Cloudinary tipe `raw` `.jpg`, unduhan harus identik byte, dukungan proxy dengan CA sistem.
+- Skill `.agents/skills/memoris-cta` dan `memoris-cover` dibuat sebagai pembagian tugas per peran yang menunjuk ke `brand/`.
+- Dicek otomatis: ya (lint A-03, A-07, A-08, A-09, A-12, M-11, S-03 kontras, S-05; cek_aset --latar).
+
 ## 2026-12-17 · semua · Migrasi ke v2
 - Sebelumnya: aturan tersebar dan disalin di profil.md, AGENTS.md, FLOW.md, dan kelima file agen.
 - Sekarang: aturan hanya di `brand/`, masing-masing ber-ID. Layout memakai template `templates/` + `tools/render.py`, dicek `tools/lint.py`. Agen ilustrator ditambahkan. Library pose maskot di `brand/maskot/pose/`.

@@ -9,7 +9,7 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 | Aturan baru ditambal di akhir paragraf | Aturan diubah di tempat + dicatat di `brand/changelog.md` |
 | Layout dibuat ulang tiap run | Template terkunci: `slides.json` → `tools/render.py` → JPEG |
 | QA menilai semua dengan mata | `tools/lint.py` mengecek margin, luber, logo, CTA, larangan teks, duplikat, maskot terpotong |
-| Designer juga menggambar maskot | Agen `ilustrator` dengan character sheet, prompt dasar, library pose |
+| Designer juga menggambar maskot | Agen `ilustrator`: ilustrasi baru per adegan dari arahan akting `maskot.md`, character sheet, prompt dasar |
 
 ## Mau mengubah sesuatu? Edit di sini
 | Yang ingin diubah | File |
@@ -19,8 +19,9 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 | Warna, ukuran huruf, margin, tampilan ponsel | `templates/slide.css` |
 | Aturan layout, ruang kosong, coretan | `brand/visual.md` |
 | Ciri maskot, prompt generate, aturan pemakaian | `brand/maskot.md` |
-| Pose maskot yang boleh dipakai ulang | `brand/maskot/pose/` + `index.json` |
-| CTA dan isi chat WhatsApp | `brand/cta.md` |
+| Gambar acuan identitas maskot | `brand/maskot/pose/` + `index.json` |
+| Sampul | `brand/sampul.md` |
+| CTA, mockup iPhone, isi chat WhatsApp | `brand/cta.md` |
 | Urutan agen dan file antartahap | `workflow/produksi.md` |
 | Jadwal, Discord, publikasi | `workflow/mingguan.md` |
 
@@ -31,6 +32,8 @@ Atau cukup bilang ke Codex: *"jadikan aturan permanen: …"*. Codex akan mengiku
 pip install -r requirements.txt
 python3 -m playwright install chromium     # atau pakai Chrome yang sudah ada di mesin
 ```
+Avatar asli Memoris.id untuk mockup WhatsApp disimpan di `brand/aset/logo/avatar.png` (atau `.svg`); tanpa file ini lint CTA gagal (A-07).
+
 Untuk emoji di chat CTA, mesin perlu font emoji (mis. `fonts-noto-color-emoji` di Linux).
 
 Coba render contoh:
@@ -47,12 +50,13 @@ Jadwal Senin, Rabu, Jumat memakai Asia/Jakarta. Penjadwal eksternal harus memaka
 ## Struktur
 ```
 AGENTS.md              orkestrator untuk Codex
+.agents/skills/        memoris-cover, memoris-cta (pembagian tugas per peran, menunjuk ke brand/)
 .codex/agents/         riset, copywriter, designer, ilustrator, qa, publisher
 brand/                 aturan ber-ID, aset (logo, font, tekstur), maskot, contoh benar/salah, changelog
 templates/             slide.css + dokumentasi format slides.json
 tools/                 render.py, lint.py, cek_aset.py
 workflow/              produksi, mingguan, revisi, canva
 ops/                   discord_flow, hosting, publish, check_instagram, simulasi, send_preview
-examples/              doorway (v2, lulus lint) dan doorway-v8-asli (hasil v1)
+examples/              doorway (template v2) dan doorway-v8-asli (hasil v1)
 runs/                  folder kerja (tidak di-commit)
 ```

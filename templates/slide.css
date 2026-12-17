@@ -95,28 +95,58 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .tema-gelap .butir .j { color: #fff; }
 .tema-gelap .butir { border-color: rgba(255,255,255,.18); }
 
-/* Ponsel WhatsApp (A-03, A-04): kolom Ketik pesan selalu di dasar layar */
+/* Ponsel WhatsApp iOS (brand/cta.md). Acuan: brand/contoh/A-benar-cta-proposal.png */
 .ponsel-wrap { display: flex; min-height: 0; }
-.ponsel { flex: none; aspect-ratio: 9 / 18.6; height: 100%; max-width: 100%; border-radius: 58px; background: #16161a; padding: 14px;
-          box-shadow: 0 24px 60px rgba(20,0,60,.35); }
-.layar { width: 100%; height: 100%; border-radius: 46px; overflow: hidden; display: flex; flex-direction: column; background: #EFE7DE; }
-.status { height: 50px; flex: none; background: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 34px 0 40px;
-          font: 600 19px/1 "Inter"; color: #111; }
-.status .pulau { width: 110px; height: 30px; border-radius: 20px; background: #16161a; }
-.wa-head { flex: none; height: 78px; background: #fff; display: flex; align-items: center; gap: 14px; padding: 0 22px; border-bottom: 1px solid #e4e4e4; }
-.wa-head .kembali { font: 400 34px/1 "Inter"; color: #111; }
-.wa-head .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--ungu); display: flex; align-items: center; justify-content: center; }
-.wa-head .avatar img { width: 30px; }
-.wa-head .nama { font: 600 24px/1.1 "Inter"; color: #111; }
-.wa-head .online { font: 400 17px/1.2 "Inter"; color: #667; }
-.obrolan { flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 22px 18px; }
-.gelembung { max-width: 84%; padding: 14px 18px 10px; border-radius: 18px; font: 400 26px/1.36 "Inter"; color: #111;
-             box-shadow: 0 1px 1px rgba(0,0,0,.08); }
-.gelembung.user { align-self: flex-end; background: #D9FDD3; border-top-right-radius: 4px; }
-.gelembung.memoris { align-self: flex-start; background: #fff; border-top-left-radius: 4px; }
-.gelembung .jam { display: block; text-align: right; font-size: 15px; color: #667; margin-top: 4px; }
-.ketik { flex: none; display: flex; align-items: center; gap: 12px; padding: 12px 16px 10px; background: #EFE7DE; }
-.ketik .kolom-ketik { flex: 1; height: 56px; border-radius: 28px; background: #fff; font: 400 22px/56px "Inter"; color: #8a8a8a; padding-left: 24px; }
-.ketik .mic { width: 56px; height: 56px; border-radius: 50%; background: #1DAA61; }
-.indikator { flex: none; height: 34px; background: #EFE7DE; display: flex; justify-content: center; align-items: center; }
-.indikator span { width: 150px; height: 6px; border-radius: 3px; background: #111; }
+.ponsel-wrap.potong { overflow: visible; align-items: flex-start; }
+.ponsel { flex: none; aspect-ratio: 9 / 19; height: 100%; max-width: 100%; border-radius: 76px; padding: 9px;
+          background: linear-gradient(135deg, #f7f7f9 0%, #b9b9bf 22%, #ececef 48%, #a9a9b0 78%, #e6e6ea 100%);
+          box-shadow: 0 26px 60px rgba(20,0,60,.32); }
+.potong .ponsel { height: var(--tinggi-ponsel, 1180px); }
+.bezel { width: 100%; height: 100%; border-radius: 67px; background: #0d0d0f; padding: 12px; }
+.layar { width: 100%; height: 100%; border-radius: 56px; overflow: hidden; display: flex; flex-direction: column; background: #F4F1EC; position: relative; }
+.status { height: 66px; flex: none; background: #F7F6F4; display: flex; align-items: center; justify-content: space-between; padding: 6px 40px 0 52px;
+          font: 600 25px/1 "Inter"; color: #111; }
+.status .pulau { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); width: 128px; height: 38px; border-radius: 20px; background: #0d0d0f; }
+.status .ikon { display: flex; gap: 8px; align-items: center; }
+.status svg { height: 20px; }
+.wa-head { flex: none; height: 86px; background: #F7F6F4; display: flex; align-items: center; gap: 12px; padding: 0 20px 4px 16px; border-bottom: 1px solid #e2e0dc; }
+.wa-head .kembali { display: flex; align-items: center; gap: 2px; font: 400 25px/1 "Inter"; color: #111; }
+.wa-head .kembali svg { height: 30px; }
+.wa-head .avatar { width: 58px; height: 58px; border-radius: 50%; background: #fff; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; overflow: hidden; flex: none; }
+.wa-head .avatar img { width: 74%; height: 74%; object-fit: contain; }
+.wa-head .avatar.hilang { background: #E2D1FE; border: 2px dashed #AA42F9; }
+.wa-head .nama { font: 600 27px/1.1 "Inter"; color: #111; flex: 1; }
+.wa-head .telp { width: 78px; height: 50px; border-radius: 25px; border: 1.5px solid #cfcdc8; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.wa-head .telp svg { height: 24px; }
+.obrolan { flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;
+           gap: 26px;                 /* ±0,75 tinggi baris antarpesan */
+           padding: 46px 22px 22px;   /* pesan pertama ±1,25 baris di bawah header */
+           background: url("{{DOODLE}}") center top / cover, #F4F1EC; }
+.gelembung { position: relative; max-width: 80%; padding: 12px 18px 10px; border-radius: 20px; font: 400 26px/1.36 "Inter"; color: #111;
+             box-shadow: 0 1px 1.5px rgba(0,0,0,.10); }
+.gelembung.user { align-self: flex-end; background: #D9FDD3; border-bottom-right-radius: 6px; }
+.gelembung.memoris { align-self: flex-start; background: #fff; border-bottom-left-radius: 6px; }
+.gelembung.user::after, .gelembung.memoris::after { content: ""; position: absolute; bottom: 0; width: 14px; height: 16px; }
+.gelembung.user::after { right: -7px; background: radial-gradient(circle at 100% 0, transparent 13px, #D9FDD3 14px); }
+.gelembung.memoris::after { left: -7px; background: radial-gradient(circle at 0 0, transparent 13px, #fff 14px); }
+.gelembung .meta { float: right; margin: 10px 0 -4px 14px; display: inline-flex; align-items: center; gap: 4px; font-size: 18px; color: #7a7a7a; line-height: 1; }
+.gelembung .meta svg { height: 15px; }
+.ketik { flex: none; display: flex; align-items: center; gap: 18px; padding: 14px 22px 8px; background: #F7F6F4; }
+.ketik svg { height: 34px; flex: none; }
+.ketik .kolom-ketik { flex: 1; height: 50px; border-radius: 25px; background: #fff; border: 1.5px solid #dcdad6; display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; }
+.ketik .kolom-ketik svg { height: 28px; }
+.indikator { flex: none; height: 36px; background: #F7F6F4; display: flex; justify-content: center; align-items: center; }
+.indikator span { width: 160px; height: 6px; border-radius: 3px; background: #111; }
+
+/* Sampul adegan penuh dan balon dialog (brand/sampul.md) */
+.latar-penuh { position: absolute; inset: 0; z-index: 0; }
+.latar-penuh img { width: 100%; height: 100%; object-fit: cover; }
+.slide > .header, .slide > .garis, .slide > .isi, .slide > .sumber, .slide > .tumpuk, .slide > .balon { z-index: 1; }
+.ada-latar .garis { display: none; }
+.balon { position: absolute; background: #fff; color: var(--hitam); border-radius: 30px; padding: 22px 28px; font: 700 34px/1.25 "Poppins";
+         letter-spacing: -0.01em; box-shadow: 0 8px 24px rgba(30,0,60,.18); }
+.balon::after { content: ""; position: absolute; width: 0; height: 0; border: 18px solid transparent; }
+.balon.ekor-bawah-kiri::after { left: 48px; bottom: -32px; border-top-color: #fff; border-left-color: #fff; }
+.balon.ekor-bawah-kanan::after { right: 48px; bottom: -32px; border-top-color: #fff; border-right-color: #fff; }
+.balon.ekor-kiri::after { left: -32px; top: 30px; border-right-color: #fff; border-top-color: #fff; }
+.balon.ekor-kanan::after { right: -32px; top: 30px; border-left-color: #fff; border-top-color: #fff; }

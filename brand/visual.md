@@ -4,7 +4,7 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 
 ## Kanvas dan ekspor
 - **V-15 WAJIB [lint]** JPEG RGB sRGB 1080 × 1350, bernama `01.jpg`, `02.jpg`, … berurutan. 2–10 slide. Selalu hasil `tools/render.py`, bukan ekspor manual.
-- **V-01 WAJIB [lint]** Zona aman: semua konten (teks, ilustrasi terlihat, ponsel, sumber) minimal 80 px dari tepi kiri, kanan, bawah, dan di bawah garis header. Pengecualian hanya ilustrasi bertanda `close_up` (pose close-up/mengintip).
+- **V-01 WAJIB [lint]** Zona aman: semua konten (teks, ilustrasi terlihat, ponsel, sumber) minimal 80 px dari tepi kiri, kanan, bawah, dan di bawah garis header. Pengecualian: ilustrasi bertanda `close_up` (pose close-up/mengintip), latar dan properti sekunder sampul (S-05), dan bagian bawah HP parsial di CTA (A-08).
 - **V-10 WAJIB [lint]** Tidak ada teks yang luber, terpotong, atau keluar dari kartu, sorotan, atau area isi.
 
 ## Latar dan header
@@ -15,7 +15,7 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 
 ## Tipografi dan warna
 - **V-05 WAJIB [lint: font termuat]** Judul: Poppins Bold, hitam (putih di tema gelap), rapat. Deskripsi: Inter dengan spasi huruf 0,005em.
-- **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
+- **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`). Sorotan berbentuk persegi panjang bersudut siku-siku (S-04).
 - **V-06 Arahan** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Lettering dekoratif hanya untuk judul dengan sorotan khusus seperti MemoDeals.
 - **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
 

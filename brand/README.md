@@ -8,7 +8,8 @@ Semua aturan konten dan desain hanya ditulis **di folder ini**. File agen di `.c
 | [copy.md](copy.md) | C- | gaya bahasa slide, sumber, caption |
 | [visual.md](visual.md) | V- | layout, tipografi, warna, ruang, ukuran ekspor |
 | [maskot.md](maskot.md) | M- | character sheet maskot, pemakaian, prompt generate |
-| [cta.md](cta.md) | A- | slide terakhir dan mockup WhatsApp |
+| [sampul.md](sampul.md) | S- | komposisi sampul, adegan penuh, judul dalam adegan |
+| [cta.md](cta.md) | A- | slide terakhir, mockup iPhone dan WhatsApp |
 | [logo.md](logo.md) | L- | varian logo dan label memoris.id |
 | [cek-otomatis.json](cek-otomatis.json) | (pakai ID di atas) | pola yang dicek `tools/lint.py` |
 | [changelog.md](changelog.md) | – | riwayat perubahan aturan |
@@ -29,8 +30,8 @@ Semua aturan konten dan desain hanya ditulis **di folder ini**. File agen di `.c
 Jika dua aturan dengan tingkat sama bentrok, jangan memilih diam-diam: tahan, tulis bentroknya di `qa.md`, dan tanyakan ke manusia. Setelah dijawab, perbaiki aturannya (lihat `workflow/revisi.md`).
 
 ## Referensi visual
-- `maskot/pose/` dan `maskot/pose/index.json`: library pose maskot yang sudah disetujui, sekaligus gambar referensi untuk generate.
+- `maskot/pose/` dan `maskot/pose/index.json`: gambar acuan identitas maskot untuk dilampirkan saat generate (bukan aset final).
 - `referensi-ui/`: kartu persona chat dari memoris.id (gaya pacar, bos, asisten).
-- `contoh/`: contoh benar dan salah per ID aturan. Tambahkan gambar setiap kali ada feedback visual baru.
-- `../examples/doorway/`: carousel contoh yang lulus lint, dibuat dengan template v2.
+- `contoh/`: contoh benar dan salah per ID aturan, termasuk `A-benar-cta-proposal.png` (acuan CTA). Tambahkan gambar setiap kali ada feedback visual baru.
+- `../examples/doorway/`: carousel contoh dengan template v2 (lulus lint kecuali A-07 sampai avatar asli ditambahkan).
 - `../examples/doorway-v8-asli/`: hasil v1 yang pernah dipakai, untuk perbandingan.

@@ -14,9 +14,13 @@ from pathlib import Path
 from PIL import Image
 
 
-def cek(p, close_up=False):
+def cek(p, close_up=False, latar=False):
     masalah = []
     im = Image.open(p)
+    if latar:   # ilustrasi adegan penuh untuk sampul (S-02): boleh opaque dan menyentuh tepi
+        if im.width < 1080 or im.height < 1350:
+            masalah.append(f'M-09 latar adegan {im.width}x{im.height}, minimal 1080x1350.')
+        return masalah
     if im.format != 'PNG' or im.mode not in ('RGBA', 'LA'):
         return [f'M-03 bukan PNG transparan ({im.format} {im.mode}). Minta latar transparan atau hapus latar.']
     a = im.getchannel('A')
@@ -53,11 +57,12 @@ if __name__ == '__main__':
     ap.add_argument('file', nargs='+')
     ap.add_argument('--rapikan', action='store_true', help='potong padding transparan, sisakan 2%%')
     ap.add_argument('--close-up', action='store_true', help='izinkan konten menyentuh tepi (pose close-up/mengintip)')
+    ap.add_argument('--latar', action='store_true', help='ilustrasi adegan penuh sampul: boleh opaque, cek resolusi saja')
     a = ap.parse_args()
     gagal = 0
     for f in a.file:
-        m = cek(f, a.close_up)
-        if a.rapikan and not any(x.startswith('M-03') for x in m):
+        m = cek(f, a.close_up, a.latar)
+        if a.rapikan and not a.latar and not any(x.startswith('M-03') for x in m):
             rapikan(f)
         print(('OK    ' if not m else 'GAGAL ') + f)
         for x in m:

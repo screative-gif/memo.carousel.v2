@@ -31,6 +31,8 @@ Perintah Discord: `python3 ops/discord_flow.py TAHAP FOLDER`.
 ## Hosting Cloudinary
 Instal `pip install -r requirements.txt`. Atur `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` secara privat. Izinkan `api.cloudinary.com` dan `res.cloudinary.com`. `python3 ops/hosting.py start` hanya untuk setup. Jalankan `python3 ops/hosting.py verify PENANDA` di sesi baru tanpa menyalin folder runs; jika gagal, tahan jadwal sampai ada penyimpanan persisten.
 
+Cloudinary menyimpan slide sebagai tipe `raw` berekstensi `.jpg` supaya profil warna JPEG tetap utuh. `hosting.py` membandingkan seluruh byte hasil unduhan dengan file yang disetujui; jika berbeda, hentikan publikasi. Jika lingkungan memakai `HTTPS_PROXY`, gunakan sertifikat CA sistem dan tetap verifikasi TLS.
+
 ## Instagram
 Perlu `IG_VERSION` (mis. `v27.0`) dan `IG_TOKEN`. `python3 ops/check_instagram.py` memeriksa identitas dan kuota lewat GET saja; hasilnya belum membuktikan publikasi berhasil. Bukti publikasi disimpan di `runs/receipts/<sha256>.receipt`.
 
