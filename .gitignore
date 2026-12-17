@@ -1,0 +1,10 @@
+.env*
+__pycache__/
+runs/*
+!runs/.gitkeep
+*.receipt
+*.id
+*.sha256
+node_modules/
+render/tmp.png
+**/render/

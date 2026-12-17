@@ -1,0 +1,23 @@
+{
+  "_catatan": "Aturan yang bisa dicek mesin. tools/lint.py membaca file ini. Tambah pola baru di sini, bukan di kode. Setiap entri wajib punya id aturan dari brand/*.md.",
+  "teks_terlarang_slide_dan_caption": [
+    {"id": "P-04", "pola": "(?i)telegram", "pesan": "Telegram belum rilis. Hanya sebut WhatsApp."},
+    {"id": "L-03", "pola": "(?i)www\\.memoris", "pesan": "Tulis memoris.id tanpa www."},
+    {"id": "A-05", "pola": "(?i)contoh chat|simulasi", "pesan": "Jangan beri label Contoh chat atau Simulasi."},
+    {"id": "C-09", "pola": "(?i)memomind", "pesan": "Tanpa label MemoMind."},
+    {"id": "C-04", "pola": "\\d+([.,]\\d+)?\\s?%", "pesan": "Ada persentase. Pastikan ada di riset.md dengan sumber, jangan rekaan.", "level": "peringatan"}
+  ],
+  "teks_terlarang_caption": [
+    {"id": "C-11", "pola": "#[\\wÀ-ɏ]", "pesan": "Caption tanpa hashtag."},
+    {"id": "C-12", "pola": "(?i)(simpan|save)\\s+(dulu\\s+)?(slide|post|postingan|carousel)", "pesan": "Jangan tutup caption dengan ajakan menyimpan."},
+    {"id": "C-12", "pola": "(?i)\\[[^\\]]*\\]|isian template|ganti (isian|teks)", "pesan": "Ada sisa isian template."}
+  ],
+  "kata_pengisi": ["lho", "loh", "sih", "dong", "deh", "nah", "banget", "guys", "btw"],
+  "batas": {
+    "tepi_px": 80,
+    "atas_isi_px": 150,
+    "celah_kosong_maks_px": 220,
+    "maskot_min_persen_kanvas": 7,
+    "caption_maks_karakter": 2200
+  }
+}

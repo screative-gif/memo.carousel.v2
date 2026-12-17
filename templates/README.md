@@ -1,0 +1,55 @@
+# Template slide dan format `slides.json`
+
+Designer tidak menggambar layout dari nol. Designer menulis `slides.json`, lalu:
+
+```bash
+python3 tools/render.py runs/<minggu>/<hari>/slides.json   # → 01.jpg… + kontak.jpg + render/laporan.json
+python3 tools/lint.py   runs/<minggu>/<hari>/slides.json   # → lint.json, exit 1 bila gagal
+```
+
+Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px, font, dan warna sudah diatur `slide.css`. Contoh lengkap: `examples/doorway/slides.json`.
+
+## Struktur
+
+```json
+{
+  "judul_kampanye": "Doorway Effect",
+  "slides": [
+    {
+      "peran": "cover | isi | cta",
+      "tema": "terang | lavender | gelap",
+      "rata": "atas | tengah | bawah",
+      "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
+      "isi": [ { "blok": "…" } ],
+      "tumpuk": [ { "src": "aset/…png", "jenis": "maskot", "x": 600, "y": 700, "lebar": 400, "tinggi": 500 } ]
+    }
+  ]
+}
+```
+
+- `peran`: slide pertama biasanya `cover`, terakhir **wajib** `cta` (A-01).
+- `tema`: default `terang`. Logo dipilih otomatis (L-01).
+- `rata`: posisi vertikal isi. Default `atas`.
+- `sumber`: footer satu baris (C-08). Kosongkan bila slide tidak memakai riset.
+- `isi`: daftar blok, disusun dari atas ke bawah dengan jarak 40 px.
+- `tumpuk` (opsional): gambar posisi bebas dalam piksel kanvas, untuk pose mengintip. Tetap harus di zona aman kecuali `close_up`.
+
+## Markup teks
+`==frasa==` sorotan blok ungu · `_frasa_` aksen Playfair italic · `**frasa**` tebal · `\n` baris baru.
+
+## Blok
+
+| blok | field | catatan |
+|---|---|---|
+| `judul` | `teks`, `ukuran` (`xl` 132 px, `l` 96, `m` 76, `s` 58), `rata` (`tengah`) | Poppins Bold |
+| `teks` | `teks`, `ukuran` (`besar`, `kecil`), `rata` | Inter 34 px |
+| `gambar` | `src`, `jenis` (`maskot`, `ilustrasi`, `latar`), `tinggi` (`"sisa"` atau px), `rata` (`kiri`, `tengah`, `kanan`), `rata_v` (`atas`, `tengah`, `bawah`), `cermin`, `close_up`, `boleh_tumpuk` | `"sisa"` = mengisi ruang tersisa. `src` relatif ke folder run, atau `brand/maskot/pose/…` |
+| `dua_kartu` | `kiri` dan `kanan`: `{label, isi}` | kartu sama besar, panah di tengah (V-08) |
+| `angka_judul` | `angka`, `judul`, `ukuran` | angka besar ungu + judul di sampingnya |
+| `daftar` | `butir`: `[{judul, isi}]` | checklist hijau |
+| `ponsel` | `chat`: `[{dari: user|memoris, teks, jam}]`, `tinggi`, `rata`, `jam_status` | mockup WhatsApp; kolom ketik selalu di dasar (A-03) |
+| `baris` | `kolom`: `[[blok…], [blok…]]`, `rasio` (mis. `"1.15fr 1fr"`), `tinggi` | dua kolom berdampingan |
+| `dorong` | – | pendorong: blok setelahnya turun ke bawah |
+
+## Menambah atau mengubah blok
+Bila butuh tampilan baru (grafik, kutipan besar, dsb.): tambahkan metode `b_<nama>` di `tools/render.py` dan gayanya di `slide.css`, dokumentasikan di tabel ini, render ulang `examples/doorway`, pastikan lint tetap lulus, lalu commit terpisah dengan pesan `template: …`. Jangan membuat HTML lepas di folder run.

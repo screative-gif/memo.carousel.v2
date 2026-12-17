@@ -1,0 +1,185 @@
+{
+  "judul_kampanye": "Doorway Effect",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Pernah masuk kamar, terus ==lupa mau ngapain?=="
+        },
+        {
+          "blok": "gambar",
+          "src": "brand/maskot/pose/pose-pintu-bingung.png",
+          "jenis": "maskot"
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "gambar",
+          "src": "brand/maskot/pose/latar-kamar.png",
+          "jenis": "ilustrasi"
+        },
+        {
+          "blok": "teks",
+          "teks": "Tadi pas di sofa, kamu mau ambil charger. Eh, baru nyampe kamar, kok malah bengong…"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "“Eh, tadi mau ambil _apa, ya?_”"
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "rata": "tengah",
+      "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
+      "isi": [
+        {
+          "blok": "teks",
+          "rata": "tengah",
+          "teks": "Ternyata, kejadian ini punya nama."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "teks": "Doorway\n_Effect_"
+        },
+        {
+          "blok": "teks",
+          "rata": "tengah",
+          "teks": "Dalam satu studi, peserta yang lewat pintu lebih susah ngenalin benda yang baru mereka lihat dibanding yang tetap di satu ruangan."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
+      "isi": [
+        {
+          "blok": "teks",
+          "teks": "Coba bayangin hari kamu kayak film. Otak kita ngebagi kejadian jadi beberapa adegan."
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Ruang tamu",
+            "isi": "“Ambil charger.”"
+          },
+          "kanan": {
+            "label": "Kamar",
+            "isi": "“Ambil apa, ya?”"
+          }
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Ganti ruangan,\n_ganti adegan._"
+        },
+        {
+          "blok": "teks",
+          "teks": "Pas kamu lewat pintu, otak bisa aja nganggep adegan tadi udah selesai."
+        }
+      ],
+      "rata": "tengah"
+    },
+    {
+      "tema": "lavender",
+      "isi": [
+        {
+          "blok": "baris",
+          "rasio": "1.5fr 1fr",
+          "tinggi": 400,
+          "kolom": [
+            [
+              {
+                "blok": "angka_judul",
+                "angka": "3",
+                "ukuran": "s",
+                "judul": "hal yang bisa kamu _coba._"
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "brand/maskot/pose/pose-clipboard.png",
+                "jenis": "maskot",
+                "rata": "kanan"
+              }
+            ]
+          ]
+        },
+        {
+          "blok": "daftar",
+          "butir": [
+            {
+              "judul": "Bilang dulu mau ngapain.",
+              "isi": "“Aku ke kamar buat ambil charger.”"
+            },
+            {
+              "judul": "Bayangin barangnya.",
+              "isi": "Misalnya, kabel putih di meja sebelah kasur."
+            },
+            {
+              "judul": "Mau pindah tugas? Catat dulu.",
+              "isi": "“Abis rapat, lanjut edit proposal.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "gelap",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Takut lupa _deadline?_"
+        },
+        {
+          "blok": "teks",
+          "teks": "Minta Memoris ingetin lewat WhatsApp.\nMulai di **memoris.id**"
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.15fr 1fr",
+          "kolom": [
+            [
+              {
+                "blok": "ponsel",
+                "chat": [
+                  {
+                    "dari": "user",
+                    "teks": "Besok jam 9 pagi ingetin aku kirim proposal, ya.",
+                    "jam": "08.42"
+                  },
+                  {
+                    "dari": "memoris",
+                    "teks": "Siap, besok jam 9 pagi aku ingetin kamu kirim proposal.",
+                    "jam": "08.42"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "brand/maskot/pose/pose-hp-lonceng-wink.png",
+                "jenis": "maskot",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

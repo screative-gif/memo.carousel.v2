@@ -1,0 +1,30 @@
+# Visual: layout, tipografi, warna
+
+Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `templates/README.md`.
+
+## Kanvas dan ekspor
+- **V-15 WAJIB [lint]** JPEG RGB sRGB 1080 × 1350, bernama `01.jpg`, `02.jpg`, … berurutan. 2–10 slide. Selalu hasil `tools/render.py`, bukan ekspor manual.
+- **V-01 WAJIB [lint]** Zona aman: semua konten (teks, ilustrasi terlihat, ponsel, sumber) minimal 80 px dari tepi kiri, kanan, bawah, dan di bawah garis header. Pengecualian hanya ilustrasi bertanda `close_up` (pose close-up/mengintip).
+- **V-10 WAJIB [lint]** Tidak ada teks yang luber, terpotong, atau keluar dari kartu, sorotan, atau area isi.
+
+## Latar dan header
+- **V-02 WAJIB** Semua latar putih memakai tekstur kertas kusut putih yang halus (`aset/tekstur/kertas.png`). Tema yang tersedia: `terang` (kertas putih), `lavender` (kertas lavender), `gelap` (gradasi ungu gelap).
+- **V-03 WAJIB** Header di setiap slide: logo resmi kiri atas, label `memoris.id` putih dalam kapsul ungu kanan atas, garis abu tipis di bawahnya. Template mengaturnya otomatis.
+- **V-16 Arahan** Gradasi ungu gelap (tema `gelap`) dipakai untuk puncak informasi (misalnya nama fenomena) dan CTA.
+- **V-17 WAJIB** Tanpa footer nomor hari atau nomor slide.
+
+## Tipografi dan warna
+- **V-05 WAJIB [lint: font termuat]** Judul: Poppins Bold, hitam (putih di tema gelap), rapat. Deskripsi: Inter dengan spasi huruf 0,005em.
+- **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
+- **V-06 Arahan** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Lettering dekoratif hanya untuk judul dengan sorotan khusus seperti MemoDeals.
+- **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
+
+## Ilustrasi dan ruang
+- **V-11 WAJIB** Dilarang coretan seru: garis pendek menyebar di dekat objek atau maskot, termasuk tiga guratan, dalam warna apa pun. Berlaku untuk ilustrasi yang digenerate maupun dekorasi. QA wajib menolak.
+- **V-07 WAJIB [lint]** Satu file ilustrasi tidak boleh muncul dua kali dalam satu carousel.
+- **V-12 Arahan** Variasikan posisi pesan utama (atas, tengah, akhir) dan maskot (kiri, kanan, atas, bawah) antar slide dan antar carousel, tanpa menutup teks. Variasikan gaya judul (sorotan, aksen, ukuran) sesuai konteks.
+- **V-13 WAJIB [lint: peringatan]** Nilai ruang kosong dari konten yang terlihat. Jaga ritme margin, kelompokkan elemen terkait, besarkan ilustrasi bila ada celah. Celah vertikal kosong lebih dari 220 px harus disengaja dan dijelaskan di `qa.md`.
+- **V-08 WAJIB** Diagram dua kartu: kartu sama besar, panah tepat di tengah kedua sumbu (blok `dua_kartu` menjamin ini).
+- **V-14 WAJIB** Visualisasi data hanya dengan data bersumber, jenis grafik sesuai jenis data.
+- **V-18 WAJIB** Jangan menggambar kode QR fiktif.
+- **V-20 WAJIB** Periksa `kontak.jpg` (lebar 360 px = ukuran HP) sebagai satu set: teks terbaca, maskot dan chat jelas.

@@ -1,0 +1,11 @@
+{
+  "_catatan": "Library pose yang sudah disetujui. Tambah entri hanya setelah disetujui manusia. 'terakhir_dipakai' diisi agen ilustrator saat pose dipakai, untuk rotasi (M-05).",
+  "pose": [
+    {"file": "pose-pintu-bingung.png", "jenis": "maskot", "deskripsi": "berdiri di ambang pintu kamar ungu, garuk kepala, tangan kanan terbuka", "ekspresi": "bingung", "close_up": false, "cocok": ["lupa", "pindah ruangan", "cover masalah"], "terakhir_dipakai": "doorway-v8"},
+    {"file": "pose-hp-lonceng-wink.png", "jenis": "maskot", "deskripsi": "memegang ponsel ungu dengan ikon lonceng, jempol ke atas", "ekspresi": "ceria, mengedip", "close_up": false, "cocok": ["pengingat", "CTA"], "terakhir_dipakai": "doorway-v8"},
+    {"file": "pose-clipboard.png", "jenis": "maskot", "deskripsi": "berkacamata, menunjuk clipboard bercentang hijau", "ekspresi": "yakin, tersenyum", "close_up": false, "cocok": ["daftar tugas", "checklist", "tips"], "terakhir_dipakai": null},
+    {"file": "pose-bingung-hp.png", "jenis": "maskot", "deskripsi": "setengah badan, memegang ponsel, garuk kepala", "ekspresi": "bingung, cemas", "close_up": true, "cocok": ["notifikasi", "chat belum dibalas", "masalah"], "terakhir_dipakai": null},
+    {"file": "pose-vr.png", "jenis": "maskot", "deskripsi": "memakai headset VR, menunjuk portal neon", "ekspresi": "takjub", "close_up": false, "cocok": ["teknologi", "fokus", "imajinasi"], "terakhir_dipakai": null},
+    {"file": "latar-kamar.png", "jenis": "ilustrasi", "deskripsi": "kamar tidur mini 3D bernuansa ungu dengan charger di meja", "ekspresi": null, "close_up": false, "cocok": ["rumah", "kamar"], "terakhir_dipakai": "doorway-v8"}
+  ]
+}

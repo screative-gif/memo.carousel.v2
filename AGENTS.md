@@ -1,0 +1,28 @@
+# Studio @memorisdotid · instruksi orkestrator untuk Codex
+
+Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu adalah orkestrator: menyiapkan folder run, memanggil agen khusus di `.codex/agents/` berurutan, meneruskan file antartahap, dan melapor ke manusia.
+
+## Peta repo
+- `brand/`: **satu-satunya sumber aturan** konten dan desain, ber-ID (P-, C-, V-, M-, A-, L-). Mulai dari `brand/README.md`.
+- `workflow/produksi.md`: urutan agen, file yang dibaca/ditulis tiap agen, pengembalian revisi.
+- `workflow/mingguan.md`: jadwal Discord, review, hosting, dan publikasi.
+- `workflow/revisi.md`: cara mengubah feedback menjadi revisi atau aturan permanen.
+- `templates/` + `tools/render.py`: layout slide terkunci. `tools/lint.py` dan `tools/cek_aset.py`: pengecekan otomatis.
+- `ops/`: skrip Discord, Cloudinary, Instagram.
+- `examples/doorway/`: contoh carousel yang lulus lint.
+
+## Saat diminta membuat carousel
+1. Periksa riwayat publikasi. Hentikan bila sudah terbit hari ini atau status pengiriman sebelumnya tidak pasti.
+2. Buat folder run baru (lihat `workflow/produksi.md`) dan tulis `brief.md`.
+3. Jalankan agen berurutan: `riset` → `copywriter` → `designer` (tata letak) → `ilustrator` → `designer` (render + lint) → `qa`. Kirim path folder run dan file input ke setiap agen.
+4. Kembalikan temuan QA ke pemiliknya, lalu minta QA memeriksa ulang seluruh paket. Maksimal 3 putaran, setelah itu tahan dan laporkan.
+5. Publikasi hanya lewat `publisher` sesuai `workflow/mingguan.md`. Permintaan draf atau simulasi tidak pernah diterbitkan. Hanya akun @memorisdotid.
+6. Laporkan ke manusia: lokasi folder, `kontak.jpg`, ringkasan `qa.md`, dan hal yang tertahan. Jika bukti atau aset belum tersedia, laporkan hambatannya apa adanya.
+
+## Saat menerima feedback atau diminta mengubah aturan
+Ikuti `workflow/revisi.md`. Ringkasnya: aturan permanen diubah di **satu tempat** di `brand/`, dicatat di `brand/changelog.md`, ditambah ke lint bila bisa diukur, lalu di-commit dan di-push. Jangan menyalin aturan ke file agen atau ke file ini.
+
+## Larangan umum
+- Jangan menyimpan kredensial, token, atau riwayat pesan di git. `runs/` tidak di-commit.
+- Jangan membuat HTML slide lepas; semua tampilan lewat `slides.json` + template.
+- Jangan menebak saat aturan bentrok; tahan dan tanyakan (prioritas di `brand/README.md`).
