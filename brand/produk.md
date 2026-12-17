@@ -24,9 +24,9 @@ Disebut di meta keyword tapi tidak dijelaskan di isi halaman (**jangan diklaim**
 ## Paket
 - **F-11** Memoris menyediakan paket berlangganan ("Plan Berlangganan"). Halaman tidak menyebut nama paket, harga, kuota, atau uji coba gratis. **Jangan menyebut harga, gratis, atau batas paket.**
 
-## Saluran: perlu keputusan pemilik
-- Beranda per 2026-12-17 menyebut saluran **WhatsApp dan Telegram**.
-- Aturan brand P-04 masih menyatakan Telegram belum rilis dan materi publik hanya menyebut WhatsApp. Sampai pemilik memutuskan, P-04 tetap berlaku.
+## Saluran
+- **F-12** Materi publik hanya menyebut **WhatsApp** (keputusan pemilik 2026-12-17, P-04).
+- Beranda per 2026-12-17 juga menyebut Telegram, tetapi Telegram **belum boleh disebut** di slide, chat, maupun caption sampai pemilik mengubah P-04. Agen riset tidak perlu menanyakan ini lagi.
 
 ## Contoh chat di beranda
 Lihat `cta.md` (pengingat bayar listrik, task revisi proposal, meeting dengan Andi). Beranda juga mencontohkan menyimpan nomor rekening; jangan dipakai di materi publik karena menampilkan data keuangan.

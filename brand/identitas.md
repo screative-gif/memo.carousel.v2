@@ -3,7 +3,7 @@
 - **P-01 WAJIB** Audiens: profesional usia 23–45 tahun yang ingin lebih produktif. Contoh selalu dari situasi kerja nyata.
 - **P-02 WAJIB** Bahasa Indonesia yang akrab, ringkas, langsung ke situasi kerja. Sapa pembaca dengan "kamu".
 - **P-03 WAJIB** Produk: Memoris (https://memoris.id/) adalah asisten AI pribadi lewat chat WhatsApp untuk pengingat, dokumen, tugas, dan jadwal acara. Klaim fitur dan paket hanya dari `produk.md` (R-08). Jangan mengarang kemampuan atau balasan aplikasi; pakai pola chat di `cta.md`.
-- **P-04 WAJIB [lint]** Materi publik hanya menyebut WhatsApp. Telegram belum rilis, jangan disebut.
+- **P-04 WAJIB [lint]** Materi publik hanya menyebut WhatsApp. Telegram belum boleh disebut, walaupun sudah muncul di beranda memoris.id (keputusan pemilik 2026-12-17).
 - **P-05 Arahan** Satu carousel per hari tayang. Rotasi situasi berikut, dan cek `runs/` minggu sebelumnya supaya contoh selalu baru:
   1. Setelah rapat, siapa yang akan mengirim revisi? Contoh pengingat tindak lanjut.
   2. Tugas masuk saat fokus bekerja. Catat lewat chat.

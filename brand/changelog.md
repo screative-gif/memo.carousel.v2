@@ -11,6 +11,10 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · P-04, F-12 · Telegram tetap tidak disebut
+- Beranda memoris.id menyebut Telegram; pemilik memutuskan materi publik tetap hanya menyebut WhatsApp.
+- Dicek otomatis: ya (pola "telegram" di cek-otomatis.json).
+
 ## 2026-12-17 · R-01–R-11, F-01–F-11 · Aturan riset dan fakta produk
 - Baru: `brand/riset.md` (hierarki sumber, wajib paper asli, cek replikasi, batas kesimpulan, klaim ber-ID di `klaim.json`, topik mingguan oleh agen riset, riwayat topik 8 minggu, aturan tanpa akses web) dan `brand/produk.md` (fakta memoris.id per 2026-12-17).
 - Lint: klaim per slide, status terverifikasi, footer cocok dengan penulis+tahun, replikasi/batas/kutipan terisi, fakta produk, angka tanpa klaim jadi GAGAL. Alat baru: `tools/cek_topik.py`, `tools/riwayat.py`.
