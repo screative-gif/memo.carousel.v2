@@ -33,5 +33,5 @@ Jika dua aturan dengan tingkat sama bentrok, jangan memilih diam-diam: tahan, tu
 - `maskot/pose/` dan `maskot/pose/index.json`: gambar acuan identitas maskot untuk dilampirkan saat generate (bukan aset final).
 - `referensi-ui/`: kartu persona chat dari memoris.id (gaya pacar, bos, asisten).
 - `contoh/`: contoh benar dan salah per ID aturan, termasuk `A-benar-cta-proposal.png` (acuan CTA). Tambahkan gambar setiap kali ada feedback visual baru.
-- `../examples/doorway/`: carousel contoh dengan template v2 (lulus lint kecuali A-07 sampai avatar asli ditambahkan).
+- `../examples/doorway/`: carousel contoh dengan template v2 yang lulus lint.
 - `../examples/doorway-v8-asli/`: hasil v1 yang pernah dipakai, untuk perbandingan.

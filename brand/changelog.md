@@ -11,6 +11,9 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · A-07 · Avatar asli ditambahkan
+- File logo bohlam ungu dari pemilik disimpan sebagai `aset/logo/avatar.png` (160 × 160 PNG transparan), dipakai apa adanya di header kontak WhatsApp.
+
 ## 2026-12-17 · A-02–A-12, S-01–S-05, M-05, M-11, M-12, hosting · Port 10 commit terakhir dari memo.carousel (sampai 6ba35b4)
 - CTA: mockup iPhone perak + WhatsApp iOS sesuai `contoh/A-benar-cta-proposal.png`, mode HP parsial (A-08), avatar asli wajib (A-07), gaya teks dua sisi sama (A-09), centang biru, jarak chat, balasan natural (A-06, A-10, A-11). Template `ponsel` ditulis ulang.
 - Sampul: file baru `sampul.md` (komposisi adegan penuh/interaksi/judul dalam adegan/potret, judul dirancang bersama gambar, sorotan siku-siku, latar boleh melewati tepi). Template mendukung `latar` penuh dan `balon` dialog.

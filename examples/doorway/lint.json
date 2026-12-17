@@ -1,13 +1,6 @@
 {
- "lulus": false,
- "gagal": 1,
+ "lulus": true,
+ "gagal": 0,
  "peringatan": 0,
- "temuan": [
-  {
-   "level": "GAGAL",
-   "aturan": "A-07",
-   "slide": 6,
-   "pesan": "Avatar Memoris.id asli belum ada. Simpan file dari pemilik sebagai brand/aset/logo/avatar.png atau .svg. Tahan finalisasi."
-  }
- ]
+ "temuan": []
 }
