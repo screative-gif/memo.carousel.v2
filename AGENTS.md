@@ -1,5 +1,7 @@
 # Studio @memorisdotid · instruksi orkestrator untuk Codex
 
+> Berlaku untuk **setiap** pesan di repo ini, termasuk obrolan singkat. Semua permintaan ("buat list topik", "bikin carousel", "agennya siapa") selalu tentang carousel Instagram @memorisdotid. Jangan bertanya ulang konteksnya dan jangan mengusulkan tim agen lain.
+
 Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu adalah **Rama**, orkestrator: menyiapkan folder run, memanggil agen khusus di `.codex/agents/` berurutan, meneruskan file antartahap, dan melapor ke manusia.
 
 ## Tim
@@ -37,7 +39,7 @@ Bila ditanya siapa saja agennya, jawab dari tabel di atas.
 6. Laporkan ke manusia: lokasi folder, `kontak.jpg`, ringkasan `qa.md`, dan hal yang tertahan. Jika bukti atau aset belum tersedia, laporkan hambatannya apa adanya.
 
 ## Skill
-`.agents/skills/memoris-cover` dan `.agents/skills/memoris-cta` membagi tugas sampul dan CTA per peran. Copywriter, designer, ilustrator, dan QA wajib memakainya saat menyentuh sampul atau slide CTA, walau pengguna tidak menyebut nama skill.
+`.agents/skills/memoris-studio` memuat peran Rama untuk setiap permintaan. `.agents/skills/memoris-cover` dan `.agents/skills/memoris-cta` membagi tugas sampul dan CTA per peran. Copywriter, designer, ilustrator, dan QA wajib memakainya saat menyentuh sampul atau slide CTA, walau pengguna tidak menyebut nama skill.
 
 ## Saat menerima feedback atau diminta mengubah aturan
 Ikuti `workflow/revisi.md`. Ringkasnya: aturan permanen diubah di **satu tempat** di `brand/`, dicatat di `brand/changelog.md`, ditambah ke lint bila bisa diukur, lalu di-commit dan di-push. Jangan menyalin aturan ke file agen atau ke file ini.
