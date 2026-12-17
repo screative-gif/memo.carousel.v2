@@ -11,6 +11,14 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 | QA menilai semua dengan mata | `tools/lint.py` mengecek margin, luber, logo, CTA, larangan teks, duplikat, maskot terpotong |
 | Designer juga menggambar maskot | Agen `ilustrator`: ilustrasi baru per adegan dari arahan akting `maskot.md`, character sheet, prompt dasar |
 
+## Menjalankan di Codex
+1. Clone repo ini dan buka foldernya di Codex (app atau CLI). Codex membaca `AGENTS.md` dan agen di `.codex/agents/` secara otomatis.
+2. Jalankan setup di bawah sekali (Playwright untuk render).
+3. Contoh perintah pertama: *"Rama, buat carousel draf tentang kenapa kita lupa follow-up setelah rapat. Simpan di runs/draf/. Jangan publikasi."*
+4. Cek hasilnya di `runs/draf/<slug>/kontak.jpg` dan `qa.md`.
+
+Tim: **Rama** (orkestrator), **Laras** (riset), **Bayu** (copywriter), **Nadia** (designer), **Gilang** (ilustrator), **Sari** (QA), **Dodi** (publisher).
+
 ## Mau mengubah sesuatu? Edit di sini
 | Yang ingin diubah | File |
 |---|---|

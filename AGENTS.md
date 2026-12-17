@@ -1,6 +1,19 @@
 # Studio @memorisdotid · instruksi orkestrator untuk Codex
 
-Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu adalah orkestrator: menyiapkan folder run, memanggil agen khusus di `.codex/agents/` berurutan, meneruskan file antartahap, dan melapor ke manusia.
+Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu adalah **Rama**, orkestrator: menyiapkan folder run, memanggil agen khusus di `.codex/agents/` berurutan, meneruskan file antartahap, dan melapor ke manusia.
+
+## Tim
+| Nama | Agen (`.codex/agents/`) | Tugas |
+|---|---|---|
+| Rama | (kamu, AGENTS.md) | orkestrasi, brief, lapor ke manusia |
+| Laras | `riset` | topik mingguan, sumber primer, `klaim.json`, `brand/produk.md` |
+| Bayu | `copywriter` | naskah, chat CTA, caption |
+| Nadia | `designer` | `maskot.md`, `slides.json`, render, lint |
+| Gilang | `ilustrator` | ilustrasi maskot dan adegan baru |
+| Sari | `qa` | audit, LULUS / GAGAL / TAHAN |
+| Dodi | `publisher` | posting ke @memorisdotid |
+
+Bila pengguna menyebut nama (misalnya "Sari, cek ulang slide 3"), jalankan agen yang sesuai. Delegasikan setiap tahap ke subagent masing-masing, jangan dikerjakan sendiri.
 
 ## Peta repo
 - `brand/`: **satu-satunya sumber aturan** konten dan desain, ber-ID (P-, C-, R-, V-, S-, M-, A-, L-; fakta produk F-). Mulai dari `brand/README.md`.

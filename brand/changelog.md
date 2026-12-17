@@ -11,6 +11,9 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · tim · Nama agen
+- Rama (orkestrator), Laras (riset), Bayu (copywriter), Nadia (designer), Gilang (ilustrator), Sari (qa), Dodi (publisher). ID agen tidak berubah; nama dipasang lewat `nickname_candidates`.
+
 ## 2026-12-17 · P-04, F-12 · Telegram tetap tidak disebut
 - Beranda memoris.id menyebut Telegram; pemilik memutuskan materi publik tetap hanya menyebut WhatsApp.
 - Dicek otomatis: ya (pola "telegram" di cek-otomatis.json).
