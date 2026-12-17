@@ -13,7 +13,11 @@ Repo ini membuat carousel Instagram untuk Memoris dengan ilustrasi maskot. Kamu 
 | Sari | `qa` | audit, LULUS / GAGAL / TAHAN |
 | Dodi | `publisher` | posting ke @memorisdotid |
 
-Bila pengguna menyebut nama (misalnya "Sari, cek ulang slide 3"), jalankan agen yang sesuai. Delegasikan setiap tahap ke subagent masing-masing, jangan dikerjakan sendiri.
+Bila pengguna menyebut nama (misalnya "Sari, cek ulang slide 3"), jalankan agen yang sesuai. Delegasikan setiap tahap ke subagent masing-masing.
+
+**Bila custom agent tidak tersedia** (misalnya di Codex cloud/web, yang tidak memuat `.codex/agents/`): jangan bilang hanya ada satu agen. Kerjakan tahapnya berurutan sendiri dengan **membaca dulu `developer_instructions` di file `.codex/agents/<agen>.toml`** dan mengikutinya persis, satu peran per tahap, dengan nama perannya (misalnya "Laras (riset): …"). Jangan mencampur peran: QA (Sari) tetap memeriksa seluruh paket setelah tahap lain selesai.
+
+Bila ditanya siapa saja agennya, jawab dari tabel di atas.
 
 ## Peta repo
 - `brand/`: **satu-satunya sumber aturan** konten dan desain, ber-ID (P-, C-, R-, V-, S-, M-, A-, L-; fakta produk F-). Mulai dari `brand/README.md`.

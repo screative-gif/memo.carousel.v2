@@ -12,8 +12,8 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 | Designer juga menggambar maskot | Agen `ilustrator`: ilustrasi baru per adegan dari arahan akting `maskot.md`, character sheet, prompt dasar |
 
 ## Menjalankan di Codex
-1. Clone repo ini dan buka foldernya di Codex (app atau CLI). Codex membaca `AGENTS.md` dan agen di `.codex/agents/` secara otomatis.
-2. Jalankan setup di bawah sekali (Playwright untuk render).
+1. Paling lengkap di **Codex app (desktop), CLI, atau IDE**: buka folder repo ini, Codex membaca `AGENTS.md` dan custom agent di `.codex/agents/`. Di **Codex cloud/web**, custom agent tidak dimuat; Rama menjalankan peran-peran itu sendiri berurutan sesuai `AGENTS.md`.
+2. Setup: `bash scripts/setup.sh` (di Codex cloud isi sebagai **Install script**). Environment perlu akses internet untuk riset (Laras) dan untuk mengunduh browser Playwright.
 3. Contoh perintah pertama: *"Rama, buat carousel draf tentang kenapa kita lupa follow-up setelah rapat. Simpan di runs/draf/. Jangan publikasi."*
 4. Cek hasilnya di `runs/draf/<slug>/kontak.jpg` dan `qa.md`.
 
