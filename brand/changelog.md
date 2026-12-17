@@ -11,6 +11,13 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-17 · V-21, S-01, S-04 · Sorotan tidak membulat; sampul format ilustrasi penuh
+- Sebelumnya: sorotan siku-siku hanya disebut untuk sampul (S-04) dan sebagai arahan di V-04.
+- Sekarang: V-21 WAJIB, semua sorotan kata siku-siku, tidak membulat (CSS `border-radius: 0`). S-01 menyebut dua format sampul: kertas + judul + maskot, atau ilustrasi penuh dengan judul menyesuaikan ilustrasi. Template: garis header tetap tampil di atas ilustrasi; `balon` punya gaya `papan`.
+- Alasan / feedback: pemilik, 17 Des 2026, dengan tiga contoh sampul ilustrasi penuh.
+- Contoh: brand/contoh/S-01-benar-adegan-penuh-*.jpg
+- Dicek otomatis: sorotan dijamin template; kontras judul di atas ilustrasi dicek lint (S-03).
+
 ## 2026-12-17 · A-07 · Avatar asli ditambahkan
 - File logo bohlam ungu dari pemilik disimpan sebagai `aset/logo/avatar.png` (160 × 160 PNG transparan), dipakai apa adanya di header kontak WhatsApp.
 

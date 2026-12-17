@@ -15,7 +15,8 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 
 ## Tipografi dan warna
 - **V-05 WAJIB [lint: font termuat]** Judul: Poppins Bold, hitam (putih di tema gelap), rapat. Deskripsi: Inter dengan spasi huruf 0,005em.
-- **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`). Sorotan berbentuk persegi panjang bersudut siku-siku (S-04).
+- **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
+- **V-21 WAJIB** Semua label sorotan kata, di slide mana pun, berbentuk persegi panjang bersudut siku-siku. **Tidak boleh membulat** (template: `border-radius: 0`). Yang membulat hanya kapsul memoris.id di header.
 - **V-06 Arahan** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Lettering dekoratif hanya untuk judul dengan sorotan khusus seperti MemoDeals.
 - **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
 

@@ -54,7 +54,8 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .teks.besar { font-size: 40px; } .teks.kecil { font-size: 30px; }
 .teks.tengah, .judul.tengah { text-align: center; }
 .teks b, .teks strong { font-weight: 700; }
-.sorot { color: #fff; padding: 0 .14em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+.sorot { color: #fff; padding: 0 .14em; border-radius: 0;   /* V-04: siku-siku, tidak membulat */
+         -webkit-box-decoration-break: clone; box-decoration-break: clone;
          /* blok hanya setinggi huruf supaya tidak menimpa baris di atasnya */
          background: linear-gradient(var(--ungu), var(--ungu)) 0 62% / 100% 1.02em no-repeat; }
 .aksen { font-family: "Playfair"; font-style: italic; font-weight: 400; color: var(--ungu); letter-spacing: -0.01em; }
@@ -142,7 +143,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .latar-penuh { position: absolute; inset: 0; z-index: 0; }
 .latar-penuh img { width: 100%; height: 100%; object-fit: cover; }
 .slide > .header, .slide > .garis, .slide > .isi, .slide > .sumber, .slide > .tumpuk, .slide > .balon { z-index: 1; }
-.ada-latar .garis { display: none; }
+.ada-latar .garis { background: rgba(0,0,0,.14); }
 .balon { position: absolute; background: #fff; color: var(--hitam); border-radius: 30px; padding: 22px 28px; font: 700 34px/1.25 "Poppins";
          letter-spacing: -0.01em; box-shadow: 0 8px 24px rgba(30,0,60,.18); }
 .balon::after { content: ""; position: absolute; width: 0; height: 0; border: 18px solid transparent; }
@@ -150,3 +151,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .balon.ekor-bawah-kanan::after { right: 48px; bottom: -32px; border-top-color: #fff; border-right-color: #fff; }
 .balon.ekor-kiri::after { left: -32px; top: 30px; border-right-color: #fff; border-top-color: #fff; }
 .balon.ekor-kanan::after { right: -32px; top: 30px; border-left-color: #fff; border-top-color: #fff; }
+/* Papan yang dipegang maskot (judul dalam adegan): putih, garis ungu, teks ungu tebal, boleh sedikit miring */
+.balon.papan { border-radius: 26px; border: 5px solid var(--ungu); color: var(--ungu); font-size: 64px; line-height: 1.08; text-align: center; padding: 36px 40px; box-shadow: 0 10px 26px rgba(30,0,60,.16); }
+.balon.papan::after { display: none; }

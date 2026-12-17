@@ -37,10 +37,10 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 - `isi`: daftar blok, disusun dari atas ke bawah dengan jarak 40 px.
 - `tumpuk` (opsional): gambar posisi bebas dalam piksel kanvas, untuk pose mengintip atau maskot yang bertumpu di HP. Tetap harus di zona aman kecuali `close_up`.
 - `latar` (opsional, sampul adegan penuh S-01): ilustrasi menutup seluruh kanvas di belakang teks. Garis header disembunyikan. Lint mengecek kontras teks di atas latar (S-03). `latar_posisi` = CSS object-position.
-- `balon` (opsional): balon dialog bisa diedit, posisi piksel kanvas. `ekor`: `bawah-kiri`, `bawah-kanan`, `kiri`, `kanan`.
+- `balon` (opsional): teks yang bisa diedit di atas ilustrasi, posisi piksel kanvas. `gaya`: `dialog` (balon putih berekor; `ekor`: `bawah-kiri`, `bawah-kanan`, `kiri`, `kanan`) atau `papan` (papan putih bergaris ungu, teks ungu tebal, untuk papan yang dipegang maskot). `miring`: rotasi -8 sampai 8 derajat.
 
 ## Markup teks
-`==frasa==` sorotan blok ungu · `_frasa_` aksen Playfair italic · `**frasa**` tebal · `\n` baris baru.
+`==frasa==` sorotan blok ungu siku-siku · `_frasa_` aksen Playfair italic · `**frasa**` tebal · `\n` baris baru.
 
 ## Blok
 

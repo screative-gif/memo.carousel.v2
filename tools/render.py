@@ -185,10 +185,14 @@ class Slide:
 
     def balon(self, t):
         x, y, w = (int(t[k]) for k in ('x', 'y', 'lebar'))
+        gaya = t.get('gaya', 'dialog')
         ekor = t.get('ekor', 'bawah-kiri')
-        if ekor not in ('bawah-kiri', 'bawah-kanan', 'kiri', 'kanan'):
-            raise SalahFormat(f'slide {self.nomor}: ekor balon bawah-kiri/bawah-kanan/kiri/kanan')
-        return f'<div class="balon ekor-{ekor}" data-peran="balon" style="left:{x}px;top:{y}px;width:{w}px">{fmt(t["teks"])}</div>'
+        if gaya not in ('dialog', 'papan') or ekor not in ('bawah-kiri', 'bawah-kanan', 'kiri', 'kanan'):
+            raise SalahFormat(f'slide {self.nomor}: balon gaya dialog/papan, ekor bawah-kiri/bawah-kanan/kiri/kanan')
+        miring = max(-8.0, min(8.0, float(t.get('miring', 0))))
+        kls = 'papan' if gaya == 'papan' else f'ekor-{ekor}'
+        return (f'<div class="balon {kls}" data-peran="balon" style="left:{x}px;top:{y}px;width:{w}px;'
+                f'transform:rotate({miring}deg)">{fmt(t["teks"])}</div>')
 
     def html(self, css):
         d = self.d
