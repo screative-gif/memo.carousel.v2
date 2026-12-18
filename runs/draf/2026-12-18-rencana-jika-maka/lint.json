@@ -1,31 +1,6 @@
 {
  "lulus": true,
  "gagal": 0,
- "peringatan": 4,
- "temuan": [
-  {
-   "level": "PERINGATAN",
-   "aturan": "M-13",
-   "slide": 1,
-   "pesan": "Slot ilustrasi belum terisi: aset/s1-janji-nanti.png (920x666 px)."
-  },
-  {
-   "level": "PERINGATAN",
-   "aturan": "M-13",
-   "slide": 2,
-   "pesan": "Slot ilustrasi belum terisi: aset/s2-fokus-notif.png (920x560 px)."
-  },
-  {
-   "level": "PERINGATAN",
-   "aturan": "M-13",
-   "slide": 5,
-   "pesan": "Slot ilustrasi belum terisi: aset/s5-tunjuk-daftar.png (360x380 px)."
-  },
-  {
-   "level": "PERINGATAN",
-   "aturan": "M-13",
-   "slide": 6,
-   "pesan": "Slot ilustrasi belum terisi: aset/s6-lega-tunjuk-chat.png (280x500 px)."
-  }
- ]
+ "peringatan": 0,
+ "temuan": []
 }

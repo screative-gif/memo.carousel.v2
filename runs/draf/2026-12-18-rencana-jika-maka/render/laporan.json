@@ -67,7 +67,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "“Nanti aku cek.”\nTerus lupa.\nSLOT MASKOT\naset/s1-janji-nanti.png",
+     "teks": "“Nanti aku cek.”\nTerus lupa.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -104,7 +104,7 @@
      "h": 665.921875,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s1-janji-nanti.png",
+     "teks": "",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -112,7 +112,6 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
-      "slot": "1",
       "jenis": "maskot",
       "src": "aset/s1-janji-nanti.png",
       "pos": "50% 50%",
@@ -126,13 +125,13 @@
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": null,
-     "nh": null,
+     "nw": 1802,
+     "nh": 1304,
      "terlihat": [
-      80,
-      604.078125,
-      1000,
-      1270.0
+      127.99112097669257,
+      634.2865652746948,
+      950.9877913429523,
+      1236.72829668424
      ],
      "punya_alpha": true
     }
@@ -212,7 +211,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s2-fokus-notif.png\n\nLagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”\n\nSore harinya…\nlupa total.",
+     "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”\n\nSore harinya…\nlupa total.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -230,7 +229,7 @@
      "h": 560,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s2-fokus-notif.png",
+     "teks": "",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -238,27 +237,26 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
-      "slot": "1",
       "jenis": "maskot",
       "src": "aset/s2-fokus-notif.png",
-      "pos": "50% 50%",
+      "pos": "0% 50%",
       "cermin": "0",
       "bolehTumpuk": "0",
       "closeUp": "0"
      },
      "src": "aset/s2-fokus-notif.png",
      "jenis": "maskot",
-     "pos": "50% 50%",
+     "pos": "0% 50%",
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": null,
-     "nh": null,
+     "nw": 1840,
+     "nh": 1120,
      "terlihat": [
-      80,
-      176,
-      1000,
-      736
+      127.5,
+      202.5,
+      953.0,
+      709.0
      ],
      "punya_alpha": true
     },
@@ -765,7 +763,7 @@
      "h": 1024,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "3\ncara bikin rencanamu.\nSLOT MASKOT\naset/s5-tunjuk-daftar.png\nPilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.\nTulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.\nUcapin ulang sekali.\nRencana yang diulang lebih nempel.",
+     "teks": "3\ncara bikin rencanamu.\nPilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.\nTulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.\nUcapin ulang sekali.\nRencana yang diulang lebih nempel.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -819,7 +817,7 @@
      "h": 380,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s5-tunjuk-daftar.png",
+     "teks": "",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -827,27 +825,26 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
-      "slot": "1",
       "jenis": "maskot",
       "src": "aset/s5-tunjuk-daftar.png",
-      "pos": "50% 50%",
+      "pos": "100% 50%",
       "cermin": "0",
       "bolehTumpuk": "0",
       "closeUp": "0"
      },
      "src": "aset/s5-tunjuk-daftar.png",
      "jenis": "maskot",
-     "pos": "50% 50%",
+     "pos": "100% 50%",
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": null,
-     "nh": null,
+     "nw": 1703,
+     "nh": 1800,
      "terlihat": [
-      640.421875,
-      176,
-      999.984375,
-      556
+      658.4065972222222,
+      194.7888888888889,
+      981.4065972222222,
+      537.2111111111111
      ],
      "punya_alpha": true
     },
@@ -1240,7 +1237,7 @@
      "h": 500,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s6-lega-tunjuk-chat.png",
+     "teks": "",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1248,7 +1245,6 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
-      "slot": "1",
       "jenis": "maskot",
       "src": "aset/s6-lega-tunjuk-chat.png",
       "pos": "50% 50%",
@@ -1262,13 +1258,13 @@
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": null,
-     "nh": null,
+     "nw": 1008,
+     "nh": 1800,
      "terlihat": [
-      720,
-      760,
-      1000,
-      1260
+      735.2777777777778,
+      781.1111111111111,
+      984.7222222222222,
+      1238.611111111111
      ],
      "punya_alpha": true
     }
@@ -1283,42 +1279,5 @@
    "peran_slide": "cta"
   }
  ],
- "slot": [
-  {
-   "slide": 1,
-   "file": "aset/s1-janji-nanti.png",
-   "jenis": "maskot",
-   "lebar_px": 920,
-   "tinggi_px": 666,
-   "rasio": 1.382,
-   "close_up": false
-  },
-  {
-   "slide": 2,
-   "file": "aset/s2-fokus-notif.png",
-   "jenis": "maskot",
-   "lebar_px": 920,
-   "tinggi_px": 560,
-   "rasio": 1.643,
-   "close_up": false
-  },
-  {
-   "slide": 5,
-   "file": "aset/s5-tunjuk-daftar.png",
-   "jenis": "maskot",
-   "lebar_px": 360,
-   "tinggi_px": 380,
-   "rasio": 0.946,
-   "close_up": false
-  },
-  {
-   "slide": 6,
-   "file": "aset/s6-lega-tunjuk-chat.png",
-   "jenis": "maskot",
-   "lebar_px": 280,
-   "tinggi_px": 500,
-   "rasio": 0.56,
-   "close_up": false
-  }
- ]
+ "slot": []
 }
