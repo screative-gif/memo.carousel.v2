@@ -67,7 +67,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "“Nanti aku cek.”\nTerus lupa.",
+     "teks": "“Nanti aku cek.”\nTerus lupa.\n\nPadahal tadi udah janji sama tim.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -82,26 +82,46 @@
      "x": 80,
      "y": 176,
      "w": 920,
-     "h": 388.078125,
-     "luber_v": 28,
+     "h": 199.65625,
+     "luber_v": 17,
      "luber_h": 0,
      "teks": "“Nanti aku cek.”\nTerus lupa.",
      "warna": "rgb(17, 17, 17)",
-     "font_px": 132,
+     "font_px": 96,
      "font_fam": "Poppins",
      "font_berat": "700",
-     "tinggi_baris": "129.36px",
+     "tinggi_baris": "99.84px",
      "data": {
       "peran": "judul",
-      "dekoratif": "0"
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 415.65625,
+     "w": 920,
+     "h": 64.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Padahal tadi udah janji sama tim.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
      }
     },
     {
      "peran": "gambar",
      "x": 80,
-     "y": 604.078125,
+     "y": 520.046875,
      "w": 920,
-     "h": 665.921875,
+     "h": 749.953125,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "",
@@ -114,14 +134,14 @@
       "peran": "gambar",
       "jenis": "maskot",
       "src": "aset/s1-janji-nanti.png",
-      "pos": "50% 50%",
+      "pos": "50% 100%",
       "cermin": "0",
       "bolehTumpuk": "0",
       "closeUp": "0"
      },
      "src": "aset/s1-janji-nanti.png",
      "jenis": "maskot",
-     "pos": "50% 50%",
+     "pos": "50% 100%",
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
@@ -129,9 +149,9 @@
      "nh": 1304,
      "terlihat": [
       127.99112097669257,
-      634.2865652746948,
+      634.3729189789123,
       950.9877913429523,
-      1236.72829668424
+      1236.8146503884573
      ],
      "punya_alpha": true
     }
@@ -211,7 +231,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”\n\nSore harinya…\nlupa total.",
+     "teks": "Lagi asyik beresin slide, masuk chat minta tolong cek kontrak klien. Kamu bales “siap, nanti aku cek” sambil tetap ngetik.\n\nSore harinya…\nlupa total.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -226,7 +246,7 @@
      "x": 80,
      "y": 176,
      "w": 920,
-     "h": 560,
+     "h": 470,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "",
@@ -253,27 +273,27 @@
      "nw": 1840,
      "nh": 1120,
      "terlihat": [
-      127.5,
-      202.5,
-      953.0,
-      709.0
+      119.86607142857143,
+      198.24107142857144,
+      812.6964285714286,
+      623.3392857142858
      ],
      "punya_alpha": true
     },
     {
      "peran": "teks",
      "x": 80,
-     "y": 776,
+     "y": 686,
      "w": 920,
-     "h": 96.53125,
+     "h": 168,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”",
+     "teks": "Lagi asyik beresin slide, masuk chat minta tolong cek kontrak klien. Kamu bales “siap, nanti aku cek” sambil tetap ngetik.",
      "warna": "rgb(34, 34, 34)",
-     "font_px": 34,
+     "font_px": 40,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "48.28px",
+     "tinggi_baris": "56px",
      "data": {
       "peran": "teks"
      }
@@ -281,7 +301,7 @@
     {
      "peran": "judul",
      "x": 80,
-     "y": 912.53125,
+     "y": 894,
      "w": 920,
      "h": 210.65625,
      "luber_v": 9,
@@ -294,7 +314,9 @@
      "tinggi_baris": "99.84px",
      "data": {
       "peran": "judul",
-      "dekoratif": "0"
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
      }
     }
    ],
@@ -373,7 +395,7 @@
      "h": 1024,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Ternyata ada cara yang terbukti.\n\nRencana\njika–maka\n\nRangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat.",
+     "teks": "Untungnya, ada cara sederhana buat ngakalinnya.\n\nRencana\njika–maka\n\nPeneliti merangkum 94 studi dan menemukan bahwa orang yang bikin rencana jika–maka lebih sering beneran ngerjain tujuannya, dibanding yang cuma berniat.",
      "warna": "rgb(237, 230, 255)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -386,17 +408,17 @@
     {
      "peran": "teks",
      "x": 80,
-     "y": 414.609375,
+     "y": 176,
      "w": 920,
-     "h": 48.265625,
+     "h": 128.78125,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Ternyata ada cara yang terbukti.",
+     "teks": "Untungnya, ada cara sederhana buat ngakalinnya.",
      "warna": "rgb(237, 230, 255)",
-     "font_px": 34,
+     "font_px": 46,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "48.28px",
+     "tinggi_baris": "64.4px",
      "data": {
       "peran": "teks"
      }
@@ -404,36 +426,38 @@
     {
      "peran": "judul",
      "x": 80,
-     "y": 502.875,
+     "y": 472.390625,
      "w": 920,
-     "h": 273.71875,
-     "luber_v": 16,
+     "h": 336,
+     "luber_v": 21,
      "luber_h": 0,
      "teks": "Rencana\njika–maka",
-     "warna": "rgb(255, 255, 255)",
-     "font_px": 132,
-     "font_fam": "Poppins",
-     "font_berat": "700",
-     "tinggi_baris": "129.36px",
+     "warna": "rgb(218, 255, 149)",
+     "font_px": 168,
+     "font_fam": "Dekoratif",
+     "font_berat": "400",
+     "tinggi_baris": "168px",
      "data": {
       "peran": "judul",
-      "dekoratif": "0"
+      "dekoratif": "1",
+      "skala": "1.00",
+      "yatim": ""
      }
     },
     {
      "peran": "teks",
      "x": 80,
-     "y": 816.59375,
+     "y": 976,
      "w": 920,
-     "h": 144.796875,
+     "h": 224,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Rangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat.",
+     "teks": "Peneliti merangkum 94 studi dan menemukan bahwa orang yang bikin rencana jika–maka lebih sering beneran ngerjain tujuannya, dibanding yang cuma berniat.",
      "warna": "rgb(237, 230, 255)",
-     "font_px": 34,
+     "font_px": 40,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "48.28px",
+     "tinggi_baris": "56px",
      "data": {
       "peran": "teks"
      }
@@ -532,7 +556,7 @@
      "h": 1024,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Bedanya cuma satu kalimat.\n\nNiat biasa\n“Nanti aku cek kontraknya.”\nJika–maka\n“Abis meeting jam 3, aku cek kontraknya.”\nKasih kapan\ndan di mana.\n\nMomen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi.",
+     "teks": "Bedanya cuma di satu kalimat:\n\nNiat biasa\n“Nanti aku cek kontraknya.”\nJika–maka\n“Abis meeting jam 3, aku cek kontraknya.”\nKasih kapan\ndan di mana.\n\nSoalnya pas meeting jam 3 selesai, momen itu sendiri yang ngingetin kamu buat buka kontraknya, jadi kamu nggak perlu ngandelin ingatan.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -545,17 +569,17 @@
     {
      "peran": "teks",
      "x": 80,
-     "y": 341.203125,
+     "y": 294.453125,
      "w": 920,
-     "h": 56.796875,
+     "h": 64.390625,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Bedanya cuma satu kalimat.",
+     "teks": "Bedanya cuma di satu kalimat:",
      "warna": "rgb(34, 34, 34)",
-     "font_px": 40,
+     "font_px": 46,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "56.8px",
+     "tinggi_baris": "64.4px",
      "data": {
       "peran": "teks"
      }
@@ -563,9 +587,9 @@
     {
      "peran": "dua-kartu",
      "x": 80,
-     "y": 438,
+     "y": 398.84375,
      "w": 920,
-     "h": 262.1875,
+     "h": 276.625,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "Niat biasa\n“Nanti aku cek kontraknya.”\nJika–maka\n“Abis meeting jam 3, aku cek kontraknya.”",
@@ -581,9 +605,9 @@
     {
      "peran": "kartu",
      "x": 80,
-     "y": 438,
+     "y": 398.84375,
      "w": 404,
-     "h": 262.1875,
+     "h": 276.625,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "Niat biasa\n“Nanti aku cek kontraknya.”",
@@ -599,7 +623,7 @@
     {
      "peran": "panah",
      "x": 504,
-     "y": 533.09375,
+     "y": 501.15625,
      "w": 72,
      "h": 72,
      "luber_v": 0,
@@ -617,9 +641,9 @@
     {
      "peran": "kartu",
      "x": 596,
-     "y": 438,
+     "y": 398.84375,
      "w": 404,
-     "h": 262.1875,
+     "h": 276.625,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "Jika–maka\n“Abis meeting jam 3, aku cek kontraknya.”",
@@ -635,7 +659,7 @@
     {
      "peran": "judul",
      "x": 80,
-     "y": 740.1875,
+     "y": 715.46875,
      "w": 920,
      "h": 158.0625,
      "luber_v": 14,
@@ -648,23 +672,25 @@
      "tinggi_baris": "79.04px",
      "data": {
       "peran": "judul",
-      "dekoratif": "0"
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
      }
     },
     {
      "peran": "teks",
      "x": 80,
-     "y": 938.25,
+     "y": 913.53125,
      "w": 920,
-     "h": 96.53125,
+     "h": 168,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Momen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi.",
+     "teks": "Soalnya pas meeting jam 3 selesai, momen itu sendiri yang ngingetin kamu buat buka kontraknya, jadi kamu nggak perlu ngandelin ingatan.",
      "warna": "rgb(34, 34, 34)",
-     "font_px": 34,
+     "font_px": 40,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "48.28px",
+     "tinggi_baris": "56px",
      "data": {
       "peran": "teks"
      }
@@ -763,7 +789,7 @@
      "h": 1024,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "3\ncara bikin rencanamu.\nPilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.\nTulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.\nUcapin ulang sekali.\nRencana yang diulang lebih nempel.",
+     "teks": "3\ncara bikin rencanamu.\nPilih pemicunya.\nMomen yang pasti kejadian, kayak abis meeting atau pas buka laptop.\nTulis aksinya spesifik.\nBukan cuma “urus kontrak”, tapi “cek pasal pembayaran”.\nUcapin ulang sekali.\nNgulang rencana dalam hati bikin lebih nempel.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -776,7 +802,7 @@
     {
      "peran": "judul",
      "x": 80,
-     "y": 246,
+     "y": 216,
      "w": 169.5,
      "h": 240,
      "luber_v": 90,
@@ -794,7 +820,7 @@
     {
      "peran": "judul",
      "x": 293.5,
-     "y": 302.1875,
+     "y": 272.1875,
      "w": 306.921875,
      "h": 127.625,
      "luber_v": 4,
@@ -806,15 +832,17 @@
      "font_berat": "700",
      "tinggi_baris": "60.32px",
      "data": {
-      "peran": "judul"
+      "peran": "judul",
+      "skala": "1.00",
+      "yatim": ""
      }
     },
     {
      "peran": "gambar",
      "x": 640.421875,
      "y": 176,
-     "w": 359.5625,
-     "h": 380,
+     "w": 359.578125,
+     "h": 320,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "",
@@ -841,22 +869,22 @@
      "nw": 1703,
      "nh": 1800,
      "terlihat": [
-      658.4065972222222,
-      194.7888888888889,
-      981.4065972222222,
-      537.2111111111111
+      712.3555555555555,
+      191.82222222222222,
+      984.3555555555556,
+      480.1777777777778
      ],
      "punya_alpha": true
     },
     {
      "peran": "butir",
      "x": 80,
-     "y": 596,
+     "y": 536,
      "w": 920,
-     "h": 197.28125,
+     "h": 222.875,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Pilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.",
+     "teks": "Pilih pemicunya.\nMomen yang pasti kejadian, kayak abis meeting atau pas buka laptop.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -869,12 +897,12 @@
     {
      "peran": "butir",
      "x": 80,
-     "y": 793.28125,
+     "y": 758.875,
      "w": 920,
-     "h": 153.890625,
+     "h": 222.875,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Tulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.",
+     "teks": "Tulis aksinya spesifik.\nBukan cuma “urus kontrak”, tapi “cek pasal pembayaran”.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -887,12 +915,12 @@
     {
      "peran": "butir",
      "x": 80,
-     "y": 947.171875,
+     "y": 981.75,
      "w": 920,
-     "h": 153.890625,
+     "h": 170.4375,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Ucapin ulang sekali.\nRencana yang diulang lebih nempel.",
+     "teks": "Ucapin ulang sekali.\nNgulang rencana dalam hati bikin lebih nempel.",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -996,7 +1024,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Biar pemicunya datang sendiri.\n\nTitip pengingat ke Memoris lewat WhatsApp. Mulai di memoris.id\n\n12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "teks": "Biar pengingatnya\ndatang sendiri.\n\nTitip ke Memoris lewat WhatsApp, nanti dia yang ngingetin kamu pas waktunya. Mulai di memoris.id\n\n12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1014,7 +1042,7 @@
      "h": 158.0625,
      "luber_v": 14,
      "luber_h": 0,
-     "teks": "Biar pemicunya datang sendiri.",
+     "teks": "Biar pengingatnya\ndatang sendiri.",
      "warna": "rgb(17, 17, 17)",
      "font_px": 76,
      "font_fam": "Poppins",
@@ -1022,7 +1050,9 @@
      "tinggi_baris": "79.04px",
      "data": {
       "peran": "judul",
-      "dekoratif": "0"
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
      }
     },
     {
@@ -1030,15 +1060,15 @@
      "x": 80,
      "y": 374.0625,
      "w": 920,
-     "h": 96.53125,
+     "h": 112,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Titip pengingat ke Memoris lewat WhatsApp. Mulai di memoris.id",
+     "teks": "Titip ke Memoris lewat WhatsApp, nanti dia yang ngingetin kamu pas waktunya. Mulai di memoris.id",
      "warna": "rgb(34, 34, 34)",
-     "font_px": 34,
+     "font_px": 40,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "48.28px",
+     "tinggi_baris": "56px",
      "data": {
       "peran": "teks"
      }
@@ -1046,12 +1076,12 @@
     {
      "peran": "ponsel-wrap",
      "x": 80,
-     "y": 510.59375,
+     "y": 526.0625,
      "w": 920,
-     "h": 759.40625,
-     "luber_v": 421,
+     "h": 743.9375,
+     "luber_v": 436,
      "luber_h": 0,
-     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1063,13 +1093,13 @@
     },
     {
      "peran": "ponsel",
-     "x": 80,
-     "y": 510.59375,
+     "x": 441.0625,
+     "y": 526.0625,
      "w": 558.9375,
      "h": 1180,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1082,8 +1112,8 @@
     },
     {
      "peran": "wa-head",
-     "x": 101,
-     "y": 597.59375,
+     "x": 462.0625,
+     "y": 613.0625,
      "w": 516.9375,
      "h": 86,
      "luber_v": 0,
@@ -1100,8 +1130,8 @@
     },
     {
      "peran": "avatar",
-     "x": 176.453125,
-     "y": 609.09375,
+     "x": 537.515625,
+     "y": 624.5625,
      "w": 58,
      "h": 58,
      "luber_v": 0,
@@ -1119,13 +1149,13 @@
     },
     {
      "peran": "obrolan",
-     "x": 101,
-     "y": 683.59375,
+     "x": 462.0625,
+     "y": 699.0625,
      "w": 516.9375,
      "h": 878,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1137,18 +1167,18 @@
     },
     {
      "peran": "gelembung",
-     "x": 217.59375,
-     "y": 729.59375,
+     "x": 578.65625,
+     "y": 745.0625,
      "w": 378.34375,
-     "h": 92.71875,
+     "h": 127.59375,
      "luber_v": 0,
      "luber_h": 7,
      "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.\n13.05",
      "warna": "rgb(17, 17, 17)",
-     "font_px": 26,
+     "font_px": 30,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "35.36px",
+     "tinggi_baris": "40.8px",
      "data": {
       "peran": "gelembung",
       "dari": "user"
@@ -1156,8 +1186,8 @@
     },
     {
      "peran": "meta",
-     "x": 506.234375,
-     "y": 786.953125,
+     "x": 867.296875,
+     "y": 848.65625,
      "w": 71.703125,
      "h": 18,
      "luber_v": 1,
@@ -1175,18 +1205,18 @@
     },
     {
      "peran": "gelembung",
-     "x": 123,
-     "y": 848.3125,
+     "x": 484.0625,
+     "y": 898.65625,
      "w": 378.34375,
-     "h": 116.71875,
+     "h": 144.390625,
      "luber_v": 0,
      "luber_h": 0,
      "teks": "Siap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
      "warna": "rgb(17, 17, 17)",
-     "font_px": 26,
+     "font_px": 30,
      "font_fam": "Inter",
      "font_berat": "400",
-     "tinggi_baris": "35.36px",
+     "tinggi_baris": "40.8px",
      "data": {
       "peran": "gelembung",
       "dari": "memoris"
@@ -1194,8 +1224,8 @@
     },
     {
      "peran": "meta",
-     "x": 439.203125,
-     "y": 941.03125,
+     "x": 800.265625,
+     "y": 1002.25,
      "w": 44.140625,
      "h": 18,
      "luber_v": 1,
@@ -1212,9 +1242,47 @@
      }
     },
     {
+     "peran": "gelembung",
+     "x": 484.0625,
+     "y": 1069.046875,
+     "w": 378.34375,
+     "h": 144.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Udah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 800.109375,
+     "y": 1172.640625,
+     "w": 44.296875,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "15.00",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
      "peran": "ketik",
-     "x": 101,
-     "y": 1561.59375,
+     "x": 462.0625,
+     "y": 1577.0625,
      "w": 516.9375,
      "h": 72,
      "luber_v": 0,
@@ -1231,13 +1299,13 @@
     },
     {
      "peran": "gambar",
-     "x": 720,
-     "y": 760,
-     "w": 280,
-     "h": 500,
+     "x": 80,
+     "y": 720,
+     "w": 400,
+     "h": 550,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "",
+     "teks": "SLOT MASKOT\naset/s6b-sandar-hp.png",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1245,26 +1313,27 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
+      "slot": "1",
       "jenis": "maskot",
-      "src": "aset/s6-lega-tunjuk-chat.png",
+      "src": "aset/s6b-sandar-hp.png",
       "pos": "50% 50%",
       "cermin": "0",
       "bolehTumpuk": "0",
       "closeUp": "0"
      },
-     "src": "aset/s6-lega-tunjuk-chat.png",
+     "src": "aset/s6b-sandar-hp.png",
      "jenis": "maskot",
      "pos": "50% 50%",
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": 1008,
-     "nh": 1800,
+     "nw": null,
+     "nh": null,
      "terlihat": [
-      735.2777777777778,
-      781.1111111111111,
-      984.7222222222222,
-      1238.611111111111
+      80,
+      720,
+      480,
+      1270
      ],
      "punya_alpha": true
     }
@@ -1279,5 +1348,15 @@
    "peran_slide": "cta"
   }
  ],
- "slot": []
+ "slot": [
+  {
+   "slide": 6,
+   "file": "aset/s6b-sandar-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 400,
+   "tinggi_px": 550,
+   "rasio": 0.727,
+   "close_up": false
+  }
+ ]
 }

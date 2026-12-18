@@ -1,39 +1,12 @@
 {
  "slot": [
   {
-   "slide": 1,
-   "file": "aset/s1-janji-nanti.png",
-   "jenis": "maskot",
-   "lebar_px": 920,
-   "tinggi_px": 666,
-   "rasio": 1.382,
-   "close_up": false
-  },
-  {
-   "slide": 2,
-   "file": "aset/s2-fokus-notif.png",
-   "jenis": "maskot",
-   "lebar_px": 920,
-   "tinggi_px": 560,
-   "rasio": 1.643,
-   "close_up": false
-  },
-  {
-   "slide": 5,
-   "file": "aset/s5-tunjuk-daftar.png",
-   "jenis": "maskot",
-   "lebar_px": 360,
-   "tinggi_px": 380,
-   "rasio": 0.946,
-   "close_up": false
-  },
-  {
    "slide": 6,
-   "file": "aset/s6-lega-tunjuk-chat.png",
+   "file": "aset/s6b-sandar-hp.png",
    "jenis": "maskot",
-   "lebar_px": 280,
-   "tinggi_px": 500,
-   "rasio": 0.56,
+   "lebar_px": 400,
+   "tinggi_px": 550,
+   "rasio": 0.727,
    "close_up": false
   }
  ]

@@ -8,7 +8,7 @@
 | 3 puncak | gelap, `puncak` | Puncak | teks saja (satu-satunya) | – |
 | 4 bedanya | terang | Dua kartu | dua kartu + panah | – |
 | 5 cara | lavender | Angka / daftar + baris | angka 3, daftar, maskot | s5-tunjuk-daftar, kanan atas |
-| 6 CTA | terang | CTA, HP parsial kiri | ponsel + maskot | s6-lega-tunjuk-chat, kanan bawah |
+| 6 CTA | terang | CTA, HP parsial kanan | ponsel + maskot | s6b-sandar-hp, kiri bawah, bersandar ke HP |
 
 Ilustrasi di 4 dari 6 slide. Pembanding: draf `prioritas-proyek-berubah` (map lavender/kuning, sampul gelap) dan `examples/doorway` (pintu, kamar). Adegan di sini: meja kerja, laptop, sticky note, ponsel notifikasi. Jangan memakai map atau pintu.
 
@@ -40,9 +40,10 @@ Ilustrasi di 4 dari 6 slide. Pembanding: draf `prioritas-proyek-berubah` (map la
 - **Komposisi:** badan utuh, sedikit menghadap kiri. Kecil di layar (± 360 px), jadi siluet harus jelas.
 - **Acuan:** `pose-clipboard.png` (utama), `pose-hp-lonceng-wink.png` (proporsi).
 
-## Slide 6 · `aset/s6-lega-tunjuk-chat.png` (slot 280 × 500, rasio 0,56, tegak)
-- **Kejadian:** pengingat sudah dititipkan; maskot lega.
-- **Akting:** berdiri santai, bersandar sedikit ke kiri (ke arah HP di slide), satu tangan menunjuk ke kiri atas ke gelembung chat, tangan lain di pinggang. Mata ke kiri atas, senyum lebar lega, bahu turun.
-- **Properti:** tidak ada.
-- **Komposisi:** badan utuh tegak dan ramping supaya muat rasio 0,56. Ditempatkan di kanan HP (x 720–1000, y 760–1260); chat berakhir di y 965 dan x 596, jadi pandangan dan telunjuk mengarah ke kiri atas.
-- **Acuan:** `pose-hp-lonceng-wink.png` (senyum, badan), `pose-pintu-bingung.png` (kaki, sepatu).
+## Slide 6 · `aset/s6b-sandar-hp.png` (slot 400 × 550, rasio 0,73, tegak) · revisi 18 Des
+- **Kenapa diganti:** versi sebelumnya tampak melayang di ruang kosong (feedback pemilik, A-14, M-15).
+- **Kejadian:** pengingat jam 3 baru saja masuk; maskot ikut menyambutnya.
+- **Akting:** berdiri di lantai (kaki di dasar gambar), badan menghadap kanan dan **bersandar ke sisi HP** di kanannya: tangan kanan menempel di bingkai HP (setinggi bahu), tangan kiri mengacungkan jempol. Kepala sedikit miring ke kanan, mata melirik ke kanan atas ke arah chat. Senyum lega, satu kaki menyilang santai.
+- **Properti:** tidak ada. Jangan menggambar HP di dalam gambar; HP sudah ada di template. Tangan kanan cukup menyentuh tepi kanan gambar setinggi bahu, seolah memegang bingkai HP.
+- **Komposisi:** badan utuh, sepatu di dasar gambar (tanpa ruang kosong di bawah kaki), tangan kanan boleh mendekati tepi kanan gambar tapi tidak terpotong. Ditempatkan di x 80–480, y 720–1270; bingkai HP mulai x 441, gelembung chat mulai x 484.
+- **Acuan:** `pose-hp-lonceng-wink.png` (jempol, senyum), `pose-pintu-bingung.png` (kaki, sepatu, proporsi).

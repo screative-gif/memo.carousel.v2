@@ -1,6 +1,19 @@
 {
  "lulus": true,
  "gagal": 0,
- "peringatan": 0,
- "temuan": []
+ "peringatan": 2,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-08",
+   "slide": 5,
+   "pesan": "Maskot hanya 5.4% kanvas. Pastikan memang pendamping kecil yang disengaja."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 6,
+   "pesan": "Slot ilustrasi belum terisi: aset/s6b-sandar-hp.png (400x550 px)."
+  }
+ ]
 }

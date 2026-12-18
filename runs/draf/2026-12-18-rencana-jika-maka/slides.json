@@ -8,13 +8,19 @@
       "isi": [
         {
           "blok": "judul",
-          "ukuran": "xl",
+          "ukuran": "l",
           "teks": "“Nanti aku cek.”\nTerus ==lupa.=="
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Padahal tadi udah janji sama tim."
         },
         {
           "blok": "gambar",
           "src": "aset/s1-janji-nanti.png",
-          "jenis": "maskot"
+          "jenis": "maskot",
+          "rata_v": "bawah"
         }
       ]
     },
@@ -25,12 +31,12 @@
           "blok": "gambar",
           "src": "aset/s2-fokus-notif.png",
           "jenis": "maskot",
-          "tinggi": 560,
+          "tinggi": 470,
           "rata": "kiri"
         },
         {
           "blok": "teks",
-          "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”"
+          "teks": "Lagi asyik beresin slide, masuk chat minta tolong cek kontrak klien. Kamu bales “siap, nanti aku cek” sambil tetap ngetik."
         },
         {
           "blok": "judul",
@@ -42,7 +48,6 @@
     {
       "tema": "gelap",
       "puncak": true,
-      "rata": "tengah",
       "klaim": [
         "K1"
       ],
@@ -50,19 +55,26 @@
       "isi": [
         {
           "blok": "teks",
-          "rata": "tengah",
-          "teks": "Ternyata ada cara yang terbukti."
+          "ukuran": "besar",
+          "teks": "Untungnya, ada cara sederhana buat ngakalinnya."
+        },
+        {
+          "blok": "dorong"
         },
         {
           "blok": "judul",
           "ukuran": "xl",
           "rata": "tengah",
-          "teks": "Rencana\n_jika–maka_"
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "Rencana\njika–maka"
+        },
+        {
+          "blok": "dorong"
         },
         {
           "blok": "teks",
-          "rata": "tengah",
-          "teks": "Rangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat."
+          "teks": "Peneliti merangkum 94 studi dan menemukan bahwa orang yang bikin rencana jika–maka lebih sering beneran ngerjain tujuannya, dibanding yang cuma berniat."
         }
       ]
     },
@@ -77,7 +89,7 @@
         {
           "blok": "teks",
           "ukuran": "besar",
-          "teks": "Bedanya cuma satu kalimat."
+          "teks": "Bedanya cuma di satu kalimat:"
         },
         {
           "blok": "dua_kartu",
@@ -97,7 +109,7 @@
         },
         {
           "blok": "teks",
-          "teks": "Momen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi."
+          "teks": "Soalnya pas meeting jam 3 selesai, momen itu sendiri yang ngingetin kamu buat buka kontraknya, jadi kamu nggak perlu ngandelin ingatan."
         }
       ]
     },
@@ -110,8 +122,8 @@
       "isi": [
         {
           "blok": "baris",
-          "rasio": "1.4fr 1fr",
-          "tinggi": 380,
+          "rasio": "1.25fr 1fr",
+          "tinggi": 320,
           "kolom": [
             [
               {
@@ -136,15 +148,15 @@
           "butir": [
             {
               "judul": "Pilih pemicunya.",
-              "isi": "Momen yang pasti kejadian: abis meeting, jam 3, pas buka laptop."
+              "isi": "Momen yang pasti kejadian, kayak abis meeting atau pas buka laptop."
             },
             {
               "judul": "Tulis aksinya spesifik.",
-              "isi": "Bukan “urus kontrak”, tapi “cek pasal pembayaran”."
+              "isi": "Bukan cuma “urus kontrak”, tapi “cek pasal pembayaran”."
             },
             {
               "judul": "Ucapin ulang sekali.",
-              "isi": "Rencana yang diulang lebih nempel."
+              "isi": "Ngulang rencana dalam hati bikin lebih nempel."
             }
           ]
         }
@@ -160,16 +172,16 @@
         {
           "blok": "judul",
           "ukuran": "m",
-          "teks": "Biar pemicunya ==datang sendiri.=="
+          "teks": "Biar pengingatnya\n==datang sendiri.=="
         },
         {
           "blok": "teks",
-          "teks": "Titip pengingat ke Memoris lewat WhatsApp. Mulai di **memoris.id**"
+          "teks": "Titip ke Memoris lewat WhatsApp, nanti dia yang ngingetin kamu pas waktunya. Mulai di **memoris.id**"
         },
         {
           "blok": "ponsel",
           "potong": true,
-          "rata": "kiri",
+          "rata": "kanan",
           "chat": [
             {
               "dari": "user",
@@ -180,18 +192,23 @@
               "dari": "memoris",
               "teks": "Siap, jam 3 sore nanti aku ingetin kamu cek kontraknya.",
               "jam": "13.05"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah jam 3, nih. Waktunya cek kontrak klien, ya!",
+              "jam": "15.00"
             }
           ]
         }
       ],
       "tumpuk": [
         {
-          "src": "aset/s6-lega-tunjuk-chat.png",
+          "src": "aset/s6b-sandar-hp.png",
           "jenis": "maskot",
-          "x": 720,
-          "y": 760,
-          "lebar": 280,
-          "tinggi": 500
+          "x": 80,
+          "y": 720,
+          "lebar": 400,
+          "tinggi": 550
         }
       ]
     }
