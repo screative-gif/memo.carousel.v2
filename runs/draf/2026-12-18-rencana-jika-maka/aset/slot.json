@@ -1,0 +1,13 @@
+{
+ "slot": [
+  {
+   "slide": 6,
+   "file": "aset/s6b-sandar-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 400,
+   "tinggi_px": 550,
+   "rasio": 0.727,
+   "close_up": false
+  }
+ ]
+}

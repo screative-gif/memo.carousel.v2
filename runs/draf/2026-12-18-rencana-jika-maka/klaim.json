@@ -1,0 +1,49 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam meta-analisis 94 uji independen, membuat implementation intention (rencana jika–maka) berpengaruh positif berukuran sedang-ke-besar terhadap pencapaian tujuan (d = .65).",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Gollwitzer, Sheeran",
+        "tahun": 2006,
+        "judul": "Implementation intentions and goal achievement: A meta-analysis of effects and processes",
+        "jenis_sumber": "meta-analisis",
+        "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+        "dibuka": true,
+        "diakses": "2026-12-18"
+      },
+      "kutipan": "implementation intentions had a positive effect of medium-to-large magnitude (d = .65) on goal attainment",
+      "batas": "Gabungan studi lab dan lapangan di berbagai bidang (akademik, kesehatan, relasi), lebih dari 8.000 peserta. Ukuran efek rata-rata, bukan jaminan untuk setiap orang atau setiap tugas. Efek lebih kuat bila tujuannya memang dipedulikan (Sheeran, Webb, & Gollwitzer, 2005).",
+      "replikasi": "Didukung meta-analisis yang jauh lebih besar: Sheeran, Listrom, & Gollwitzer (2025), 642 uji, efek positif .27 ≤ d ≤ .66 untuk hasil kognitif, afektif, dan perilaku. Meta-analisis turunan (MCII, Wang dkk., 2021) mencatat kemungkinan bias publikasi sehingga efek sebenarnya bisa lebih kecil. Slide memakai bahasa 'lebih sering', tanpa angka efek.",
+      "pendukung": ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f"]
+    },
+    {
+      "id": "K2",
+      "klaim": "Efek rencana lebih besar bila rencananya berformat jika–maka (kontingen), orangnya termotivasi, dan rencananya diulang (rehearsed).",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Sheeran, Listrom, Gollwitzer",
+        "tahun": 2025,
+        "judul": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+        "jenis_sumber": "meta-analisis",
+        "url": "https://doi.org/10.1080/10463283.2024.2334563",
+        "dibuka": true,
+        "diakses": "2026-12-18"
+      },
+      "kutipan": "Effect sizes were larger when plans had a contingent (if-then) format, participants were highly motivated to pursue the goal, and plans were rehearsed.",
+      "batas": "Moderator dari meta-analisis (perbandingan antarstudi), bukan eksperimen langsung tentang pengingat kerja. Tidak membuktikan besaran efek di kantor tertentu.",
+      "replikasi": "Ini sendiri meta-analisis terbaru dan terbesar (642 uji) yang memperbarui Gollwitzer & Sheeran (2006). Bias publikasi tetap mungkin, jadi slide tidak menyebut besar efek."
+    },
+    {
+      "id": "K3",
+      "klaim": "Memoris bisa membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}

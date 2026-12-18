@@ -1,0 +1,13 @@
+{
+ "lulus": true,
+ "gagal": 0,
+ "peringatan": 1,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-08",
+   "slide": 5,
+   "pesan": "Maskot hanya 5.4% kanvas. Pastikan memang pendamping kecil yang disengaja."
+  }
+ ]
+}
