@@ -1,0 +1,186 @@
+{
+  "judul_kampanye": "Prioritas proyek berubah",
+  "topik": "Prioritas proyek berubah lagi. Tugas mana yang kamu tunda?",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "gelap",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "rata": "tengah",
+          "teks": "Revisi dadakan.\nApa yang ditunda?"
+        },
+        {
+          "blok": "gambar",
+          "src": "aset/revisi-dua-map.png",
+          "jenis": "maskot"
+        }
+      ]
+    },
+    {
+      "peran": "isi",
+      "tema": "gelap",
+      "rata": "tengah",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Kamu lagi cek angka di laporan penjualan.\nTiba-tiba, tim minta kamu\nrevisi proposal buat klien."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "teks": "Dua-duanya\nditunggu"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "teks": "sore ini."
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Jempolmu udah siap ngetik “siap”?"
+        }
+      ]
+    },
+    {
+      "peran": "isi",
+      "tema": "gelap",
+      "rata": "tengah",
+      "klaim": [
+        "K1"
+      ],
+      "sumber": "DeBellis dkk., 2024, Accelerate State of DevOps",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "teks": "Kalau prioritas _sering berubah?_"
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "rata": "tengah",
+          "teks": "Dalam survei DORA di bidang teknologi, saat prioritas organisasi sering berubah, produktivitas pekerja cenderung sedikit lebih rendah."
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "rata": "tengah",
+          "teks": "Tingkat burnout juga cenderung lebih tinggi."
+        }
+      ]
+    },
+    {
+      "peran": "isi",
+      "tema": "gelap",
+      "rata": "tengah",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Balik ke proposal tadi.\nCoba tanya tim begini."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "“Kalau aku revisi\nproposal dulu hari ini,"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "boleh aku kirim\nlaporan penjualan\nbesok siang?”"
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Tunggu jawaban tim sebelum\nmenggeser jadwal laporan."
+        }
+      ]
+    },
+    {
+      "peran": "isi",
+      "tema": "gelap",
+      "rata": "tengah",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Tim setuju.\nHari ini kamu fokus revisi proposal."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Besok,\nkapan kamu\nlanjut laporannya?"
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Pagi",
+            "isi": "Cek sisa angka"
+          },
+          "kanan": {
+            "label": "Siang",
+            "isi": "Kirim laporan"
+          }
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Pasang pengingat buat **mulai lagi**."
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "gelap",
+      "klaim": [
+        "K2"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Lanjut _besok pagi._"
+        },
+        {
+          "blok": "teks",
+          "teks": "Minta Memoris ingetin kamu lewat WhatsApp di **memoris.id**."
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "tinggi_ponsel": 1710,
+          "chat": [
+            {
+              "dari": "user",
+              "jam": "16.10",
+              "teks": "Ingetin aku besok jam 9 pagi buat lanjut laporan penjualan."
+            },
+            {
+              "dari": "memoris",
+              "jam": "16.10",
+              "teks": "Siap, besok jam 9 pagi aku ingetin, ya."
+            }
+          ],
+          "jam_status": "16.11"
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/laporan-lega.png",
+          "jenis": "maskot",
+          "x": 720,
+          "y": 810,
+          "lebar": 280,
+          "tinggi": 460,
+          "cermin": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam survei DORA, prioritas organisasi yang sering berubah berkaitan dengan produktivitas yang sedikit lebih rendah dan tingkat burnout yang lebih tinggi.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "DeBellis dkk. (DORA)",
+        "tahun": 2024,
+        "judul": "2024 Accelerate State of DevOps, The perils of ever-shifting priorities, hlm. 65–66",
+        "jenis_sumber": "lembaga",
+        "url": "https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/research/2024/dora-report/2024-dora-accelerate-state-of-devops-report.pdf",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "kutipan": "Overall, our findings show small but meaningful decreases in productivity and substantial increases in burnout when organizations have unstable priorities.",
+      "batas": "Survei potong lintang internasional pada organisasi berbasis teknologi. Hampir 3.000 profesional lintas industri ikut survei secara keseluruhan, dengan tiga jalur pertanyaan (hlm. 91 dan 102). Jumlah khusus untuk analisis ini tidak disebutkan di hlm. 65–66. Survei tidak menetapkan sebab akibat (hlm. 110). Temuan tentang pola perubahan berulang tidak mengukur satu revisi mendadak, keberhasilan negosiasi tenggat, ataupun pengingat.",
+      "replikasi": "DORA 2024 hlm. 66 juga melaporkan kinerja pengiriman perangkat lunak yang lebih rendah saat prioritas stabil. Ukuran tim ini berbeda dari produktivitas individu. Koreksi penerbit untuk hlm. 66 hanya menyangkut letak penanda catatan kaki. DORA 2023 hlm. 4 membahas kaitan pekerjaan repetitif dengan burnout. Penelusuran daftar studi dan ringkasan DORA 2025 tidak menemukan uji ulang langsung dalam materi yang diperiksa. Batasi pada hubungan dalam satu survei.",
+      "pendukung": [
+        "https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/research/2024/errata.md",
+        "https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/research/2023/dora-report/2023-dora-accelerate-state-of-devops-report.pdf",
+        "https://raw.githubusercontent.com/dora-team/dora.dev/main/hugo/content/research/2025/dora-report/index.md"
+      ]
+    },
+    {
+      "id": "K2",
+      "klaim": "Kamu bisa minta Memoris mengingatkanmu lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Memoris",
+        "tahun": 2026,
+        "judul": "Fakta produk Memoris, F-01, F-03, F-12",
+        "jenis_sumber": "produk",
+        "url": "https://memoris.id/",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "fakta": ["F-01", "F-03", "F-12"],
+      "kutipan": "Pengingat, sekali atau berulang.",
+      "batas": "Kutipan dari brand/produk.md F-03. Pengguna menyebut waktu pengingat sendiri. Tidak ada klaim bahwa Memoris memilih prioritas, mengubah tenggat tim, atau mencegah burnout.",
+      "replikasi": "Fakta fitur diperiksa pada brand/produk.md dan dicocokkan dengan beranda resmi. Tidak ada klaim efektivitas yang memerlukan replikasi."
+    },
+    {
+      "id": "K3",
+      "klaim": "Kamu bisa mengelola daftar tugas di Memoris.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Memoris",
+        "tahun": 2026,
+        "judul": "Fakta produk Memoris, F-09",
+        "jenis_sumber": "produk",
+        "url": "https://memoris.id/",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "fakta": ["F-09"],
+      "kutipan": "To-do list dan manajemen tugas, termasuk membagikan tugas ke anggota tim.",
+      "batas": "Kutipan dari brand/produk.md F-09. Pemilik tugas menyepakati jadwal dengan timnya sendiri. Tidak ada klaim penjadwalan ulang otomatis.",
+      "replikasi": "Fitur daftar tugas dan manajemen tugas sesuai dengan brand/produk.md dan beranda resmi. Tidak ada klaim efektivitas yang memerlukan replikasi."
+    }
+  ]
+}
