@@ -26,7 +26,10 @@ Instruksi lengkap ada di `AGENTS.md` bagian "Mode ilustrasi". Ringkasnya: hanya 
 2. Render tanpa `--izinkan-slot`, lint harus LULUS tanpa M-13.
 3. Sari menjalankan QA penuh. Ilustrasi yang melenceng: tulis revisi di `aset/revisi-ilustrasi.md`, buat lagi `SIAP-ILUSTRASI`, panggil Codex lagi. Maksimal 2 putaran, lalu tahan.
 
-## Jadwal (bila memakai jadwal, bukan mention)
+## Jadwal
+Jadwal yang berlaku ada di `workflow/jadwal.md`. Bagian di bawah adalah rancangan awal.
+
+## Jadwal (rancangan awal)
 - 09.00 Claude menyusun draf (tahap 1).
 - Codex dijadwalkan tiap 30 menit 09.30–10.30: cari branch `draf/*` yang punya `SIAP-ILUSTRASI`. Tidak ada → berhenti tanpa mengubah apa pun.
 - 11.00 Claude menyelesaikan (tahap 3). `ILUSTRASI-SELESAI` belum ada → tahan dan lapor.

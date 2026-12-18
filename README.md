@@ -22,6 +22,8 @@ Tim: **Rama** (orkestrator), **Laras** (riset), **Bayu** (copywriter), **Nadia**
 ## Alur dua mesin (Claude + Codex)
 Claude menyusun riset, naskah, dan layout; Codex hanya menggambar ilustrasi. Lihat `workflow/dua-mesin.md`.
 
+Jadwal otomatis (topik Jumat, draf dan review Senin/Rabu/Jumat): `workflow/jadwal.md`.
+
 ## Mau mengubah sesuatu? Edit di sini
 | Yang ingin diubah | File |
 |---|---|

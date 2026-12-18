@@ -66,7 +66,8 @@ def main(cmd,folder):
     if cmd in ('ballot','rank'):
         topics=json.loads((d/'topics.json').read_text())
         select(topics,[0]*10)
-        body='Pilih topik lewat reaction sampai 11.00 WIB.\n'+'\n'.join(f"{k} {t['title']} ({t['weight']}/100)" for k,t in zip(KEYS,topics))
+        batas=os.environ.get('BATAS_VOTING','Senin 08.00 WIB')
+        body=f'Pilih topik minggu depan lewat reaction sampai {batas}. Angka dalam kurung = bobot editorial; kalau suara kurang, bobot terbesar yang dipakai.\n'+'\n'.join(f"{k} {t['title']} ({t['weight']}/100)" for k,t in zip(KEYS,topics))
         if d.name=='simulasi-01':
             body='🧪 SIMULASI MEMORIS · Tidak akan tayang di Instagram.\nPilih topik favorit lewat reaction. Voting ditutup saat rekap manual. Angka dalam kurung = skor editorial.\n'+body.split('\n',1)[1]
         if cmd=='ballot':
@@ -81,14 +82,15 @@ def main(cmd,folder):
         with (d/'rank.json').open('x') as f:json.dump(result,f)
         return result
     if cmd in ('review','final'):
-        link=(d/'canva.txt').read_text().strip()
-        assert re.fullmatch(r'https://(?:www\.)?canva\.com/(?:design/\S+|d/[A-Za-z0-9_-]+)',link)
+        link=(d/'canva.txt').read_text().strip() if (d/'canva.txt').exists() else ''
+        if link: assert re.fullmatch(r'https://(?:www\.)?canva\.com/(?:design/\S+|d/[A-Za-z0-9_-]+)',link)
         files=sorted(d.glob('[0-9][0-9].jpg'))
         assert 2<=len(files)<=10
         title='Review sampai 14.00 WIB. ✅ setuju · ✏️ revisi + reply detail · 🛑 tahan' if cmd=='review' else 'Versi final'
         if 'simulasi-01' in d.parts:
             title='🧪 SIMULASI MEMORIS · Tanpa publikasi Instagram · '+title.replace(' sampai 14.00 WIB','')
-        return send(cmd,title+'\n'+link+'\n\n'+(d/'caption.txt').read_text(),files)
+        judul=(json.loads((d/'slides.json').read_text()).get('judul_kampanye','') if (d/'slides.json').exists() else '')
+        return send(cmd,title+('\n'+judul if judul else '')+('\n'+link if link else '')+'\n\n'+(d/'caption.txt').read_text(),files)
     if cmd=='feedback':
         m=read('review')
         counts=reactions(base,m)
