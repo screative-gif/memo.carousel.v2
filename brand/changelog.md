@@ -11,6 +11,9 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-18 · S-01, S-06 · Rapikan aturan sampul
+- S-01 format kertas tidak lagi menyebut tema gelap (ikut V-23). S-06 baru merangkum font dekoratif judul sampul (V-06) dan header tetap kapsul. Dokumen template diperbaiki: garis header tetap tampil di sampul ilustrasi penuh.
+
 ## 2026-12-18 · V-23, V-24, V-19 · Tema gelap dibatasi, layout wajib variatif
 - Sebelumnya: V-16 dan V-12 hanya arahan; draf pertama (prioritas-proyek-berubah) keluar 6 slide gelap dan 4 slide teks saja, tetap lulus lint dan QA.
 - Sekarang: V-23 tema gelap maksimal 1 slide puncak (`"puncak": true`), sisanya terang/lavender. V-24 slide berurutan beda komposisi, minimal 3 komposisi di slide isi, maksimal 1 slide teks saja, ilustrasi di minimal separuh slide. Tabel pola layout di templates/README.md. Designer wajib menulis tabel layout dulu. Warna jam chat jadi #5f5f5f (temuan Sari, V-19).
