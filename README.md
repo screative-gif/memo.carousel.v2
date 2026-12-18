@@ -19,6 +19,9 @@ Pipeline agen Codex untuk carousel Instagram Memoris dengan ilustrasi maskot. Co
 
 Tim: **Rama** (orkestrator), **Laras** (riset), **Bayu** (copywriter), **Nadia** (designer), **Gilang** (ilustrator), **Sari** (QA), **Dodi** (publisher).
 
+## Alur dua mesin (Claude + Codex)
+Claude menyusun riset, naskah, dan layout; Codex hanya menggambar ilustrasi. Lihat `workflow/dua-mesin.md`.
+
 ## Mau mengubah sesuatu? Edit di sini
 | Yang ingin diubah | File |
 |---|---|

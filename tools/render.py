@@ -60,12 +60,14 @@ def uri(p):
 
 
 class Slide:
-    def __init__(self, data, folder, nomor):
-        self.d, self.folder, self.nomor = data, folder, nomor
+    def __init__(self, data, folder, nomor, izinkan_slot=False):
+        self.d, self.folder, self.nomor, self.izinkan_slot = data, folder, nomor, izinkan_slot
 
-    def src(self, path):
+    def src(self, path, boleh_slot=False):
         p = (self.folder / path) if not str(path).startswith('brand/') else ROOT / path
         if not p.is_file():
+            if boleh_slot and self.izinkan_slot and str(path).startswith('aset/'):
+                return None   # slot ilustrasi: diisi Codex (workflow/dua-mesin.md)
             raise SalahFormat(f'slide {self.nomor}: gambar tidak ditemukan: {path}')
         return p
 
@@ -108,10 +110,15 @@ class Slide:
         return '<div class="dorong"></div>'
 
     def img_attrs(self, b):
-        p = self.src(b['src'])
+        p = self.src(b['src'], boleh_slot=True)
         jenis = b.get('jenis', 'ilustrasi')
         if jenis not in ('maskot', 'ilustrasi', 'latar'):
             raise SalahFormat(f'slide {self.nomor}: jenis gambar maskot/ilustrasi/latar')
+        if p is None:
+            return (f'<div class="slot" data-peran="gambar" data-slot="1" data-jenis="{jenis}" '
+                    f'data-src="{html.escape(str(b["src"]))}" data-pos="50% 50%" data-cermin="0" '
+                    f'data-boleh-tumpuk="{1 if b.get("boleh_tumpuk") else 0}" data-close-up="{1 if b.get("close_up") else 0}">'
+                    f'<span>SLOT {html.escape(jenis.upper())}<br>{html.escape(str(b["src"]))}</span></div>')
         h = {'kiri': '0%', 'tengah': '50%', 'kanan': '100%'}[b.get('rata', 'tengah')]
         v = {'atas': '0%', 'tengah': '50%', 'bawah': '100%'}[b.get('rata_v', 'tengah')]
         flip = 'transform:scaleX(-1);' if b.get('cermin') else ''
@@ -217,9 +224,13 @@ class Slide:
         latar = ''
         if d.get('latar'):
             kls.append('ada-latar')
-            p = self.src(d['latar'])
-            latar = (f'<div class="latar-penuh"><img src="{uri(p)}" data-peran="latar" data-src="{html.escape(d["latar"])}" '
-                     f'style="object-position:{d.get("latar_posisi", "50% 50%")}"></div>')
+            p = self.src(d['latar'], boleh_slot=True)
+            if p is None:
+                latar = (f'<div class="latar-penuh"><div class="slot" data-peran="latar" data-slot="1" data-src="{html.escape(d["latar"])}">'
+                         f'<span>SLOT LATAR ADEGAN PENUH<br>{html.escape(d["latar"])}</span></div></div>')
+            else:
+                latar = (f'<div class="latar-penuh"><img src="{uri(p)}" data-peran="latar" data-src="{html.escape(d["latar"])}" '
+                         f'style="object-position:{d.get("latar_posisi", "50% 50%")}"></div>')
         sumber = f'<div class="sumber" data-peran="sumber">{html.escape(d["sumber"])}</div>' if d.get('sumber') else ''
         return (f'<!doctype html><html lang="id"><head><meta charset="utf-8"><style>{css}</style></head><body>'
                 f'<div class="{" ".join(kls)}" data-tema="{tema}" data-logo="{LOGO[tema]}">{latar}'
@@ -246,7 +257,7 @@ UKUR = """async () => {
       for (const c of el.querySelectorAll('*')) { if (getComputedStyle(c).display === 'inline' || c.tagName === 'BR' || c.closest('.potong')) continue; const q = c.getBoundingClientRect(); b = Math.max(b, q.bottom); ka = Math.max(ka, q.right); }
       o.luber_v = Math.round(b - r.bottom); o.luber_h = Math.round(ka - r.right);
     }
-    if (el.tagName === 'IMG') Object.assign(o, { src: el.dataset.src, jenis: el.dataset.jenis, pos: el.dataset.pos,
+    if (el.dataset.peran === 'gambar') Object.assign(o, { src: el.dataset.src, jenis: el.dataset.jenis, pos: el.dataset.pos,
         cermin: el.dataset.cermin === '1', boleh_tumpuk: el.dataset.bolehTumpuk === '1', close_up: el.dataset.closeUp === '1', nw: el.naturalWidth, nh: el.naturalHeight });
     out.push(o);
   }
@@ -275,7 +286,7 @@ def kotak_terlihat(e, folder):
     return [ox + bb[0] * sk, oy + bb[1] * sk, ox + bb[2] * sk, oy + bb[3] * sk], alpha is not None
 
 
-def render(slides_path):
+def render(slides_path, izinkan_slot=False):
     from playwright.sync_api import sync_playwright
     slides_path = Path(slides_path).resolve()
     folder = slides_path.parent
@@ -290,6 +301,7 @@ def render(slides_path):
     out.mkdir(exist_ok=True)
     for old in folder.glob('[0-9][0-9].jpg'):
         old.unlink()
+    slot = []
     laporan = {'slides_json': str(slides_path.relative_to(ROOT)) if ROOT in slides_path.parents else str(slides_path), 'slides': []}
     with sync_playwright() as pw:
         try:
@@ -299,7 +311,7 @@ def render(slides_path):
         page = browser.new_page(viewport={'width': W, 'height': H}, device_scale_factor=1)
         for i, s in enumerate(slides, 1):
             f = out / f'{i:02}.html'
-            f.write_text(Slide(s, folder, i).html(css))
+            f.write_text(Slide(s, folder, i, izinkan_slot).html(css))
             page.goto(f.as_uri())
             info = page.evaluate(UKUR)
             jpg = folder / f'{i:02}.jpg'
@@ -309,13 +321,23 @@ def render(slides_path):
                 page.add_style_tag(content='.judul,.teks,.angka,.kartu,.butir,.sumber{visibility:hidden!important}')
                 page.screenshot(path=str(out / f'{i:02}-latar.png'), clip={'x': 0, 'y': 0, 'width': W, 'height': H})
             for e in info['elemen']:
-                if e['peran'] == 'gambar':
+                if e['peran'] == 'gambar' and e['data'].get('slot') == '1':
+                    e['terlihat'], e['punya_alpha'] = [e['x'], e['y'], e['x'] + e['w'], e['y'] + e['h']], True
+                    slot.append({'slide': i, 'file': e['src'], 'jenis': e['jenis'], 'lebar_px': round(e['w']), 'tinggi_px': round(e['h']),
+                                 'rasio': round(e['w'] / max(e['h'], 1), 3), 'close_up': e['close_up']})
+                elif e['peran'] == 'latar' and e['data'].get('slot') == '1':
+                    slot.append({'slide': i, 'file': e['data']['src'], 'jenis': 'latar', 'lebar_px': W, 'tinggi_px': H, 'rasio': round(W / H, 3), 'close_up': False})
+                elif e['peran'] == 'gambar':
                     e['terlihat'], e['punya_alpha'] = kotak_terlihat(e, folder)
             info.update(nomor=i, file=jpg.name, peran_slide=s.get('peran', 'isi'))
             laporan['slides'].append(info)
         browser.close()
     (out / 'tmp.png').unlink(missing_ok=True)
+    laporan['slot'] = slot
     (out / 'laporan.json').write_text(json.dumps(laporan, ensure_ascii=False, indent=1))
+    if slot:   # spesifikasi untuk Codex: ukuran tampil tiap ilustrasi yang belum ada
+        (folder / 'aset').mkdir(exist_ok=True)
+        (folder / 'aset' / 'slot.json').write_text(json.dumps({'slot': slot}, ensure_ascii=False, indent=1))
     kontak(folder, len(slides))
     return laporan
 
@@ -335,9 +357,10 @@ def kontak(folder, n):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('slides_json')
+    ap.add_argument('--izinkan-slot', action='store_true', help='gambar aset/ yang belum ada dirender sebagai kotak slot (draf sebelum Codex)')
     a = ap.parse_args()
     try:
-        lap = render(a.slides_json)
+        lap = render(a.slides_json, a.izinkan_slot)
     except SalahFormat as e:
         sys.exit('slides.json salah: ' + str(e))
     print(f"Render {len(lap['slides'])} slide selesai. Lanjut: python3 tools/lint.py {a.slides_json}")

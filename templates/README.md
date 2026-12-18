@@ -61,6 +61,9 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 | `baris` | `kolom`: `[[blok…], [blok…]]`, `rasio` (mis. `"1.15fr 1fr"`), `tinggi` | dua kolom berdampingan |
 | `dorong` | – | pendorong: blok setelahnya turun ke bawah |
 
+## Slot ilustrasi
+Untuk alur dua mesin, `src` boleh menunjuk `aset/<nama>.png` yang belum ada bila render memakai `--izinkan-slot`. Slot tampil sebagai kotak ungu putus-putus dan ukurannya dicatat di `aset/slot.json` untuk Codex. Render final tanpa flag itu.
+
 ## Pola layout (pilih berbeda untuk slide berurutan, V-24)
 | Pola | Susunan blok | Cocok untuk |
 |---|---|---|

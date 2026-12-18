@@ -41,6 +41,14 @@ Bila ditanya siapa saja agennya, jawab dari tabel di atas.
 ## Skill
 `.agents/skills/memoris-studio` memuat peran Rama untuk setiap permintaan. `.agents/skills/memoris-cover` dan `.agents/skills/memoris-cta` membagi tugas sampul dan CTA per peran. Copywriter, designer, ilustrator, dan QA wajib memakainya saat menyentuh sampul atau slide CTA, walau pengguna tidak menyebut nama skill.
 
+## Mode ilustrasi (alur dua mesin, `workflow/dua-mesin.md`)
+Berlaku bila diminta mengisi ilustrasi draf, dipanggil `@codex` di PR `draf/*`, atau dijadwalkan mencari penanda `SIAP-ILUSTRASI`.
+1. Cari folder run di branch `draf/*` yang memuat file `SIAP-ILUSTRASI`. Tidak ada → berhenti, jangan mengubah apa pun.
+2. Jalankan **hanya peran Gilang** (`.codex/agents/ilustrator.toml`). Baca `maskot.md`, `aset/slot.json`, dan `aset/revisi-ilustrasi.md` bila ada.
+3. Buat setiap file di `aset/slot.json` dengan rasio sesuai `rasio` slot dan sisi terpanjang minimal 1536 px (latar: 1080×1350 atau kelipatannya). Jalankan `python3 tools/cek_aset.py --rapikan` per file.
+4. **Hanya boleh menulis** `aset/*.png` dan `aset/prompt.md`. Jangan mengubah slides.json, naskah, caption, riset, maskot.md, template, atau tools. Jangan render final, jangan QA, jangan publikasi.
+5. `python3 tools/kunci.py cek <folder>` harus UTUH. Hapus `SIAP-ILUSTRASI`, buat `ILUSTRASI-SELESAI`, commit `ilustrasi: <slug>`, push ke branch yang sama, lalu balas di PR dengan daftar file dan hal yang TERTAHAN.
+
 ## Saat menerima feedback atau diminta mengubah aturan
 Ikuti `workflow/revisi.md`. Ringkasnya: aturan permanen diubah di **satu tempat** di `brand/`, dicatat di `brand/changelog.md`, ditambah ke lint bila bisa diukur, lalu di-commit dan di-push. Jangan menyalin aturan ke file agen atau ke file ini.
 

@@ -11,6 +11,11 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-18 · M-13, M-14 · Alur dua mesin
+- Claude menyusun draf dengan slot ilustrasi, Codex hanya mengisi gambar. Render `--izinkan-slot`, `aset/slot.json`, `tools/kunci.py`, mode ilustrasi di AGENTS.md, `workflow/dua-mesin.md`.
+- Alasan: pemilik tidak puas dengan layout buatan Codex, tetapi butuh Codex untuk menggambar tanpa biaya API.
+- Dicek otomatis: ya.
+
 ## 2026-12-18 · S-01, S-06 · Rapikan aturan sampul
 - S-01 format kertas tidak lagi menyebut tema gelap (ikut V-23). S-06 baru merangkum font dekoratif judul sampul (V-06) dan header tetap kapsul. Dokumen template diperbaiki: garis header tetap tampil di sampul ilustrasi penuh.
 

@@ -120,7 +120,7 @@ def cek_klaim(d, slides, catat):
                 catat('GAGAL', 'R-07', i, 'Footer sumber tidak memuat penulis pertama dan tahun dari klaim yang dirujuk.')
 
 
-def lint(slides_path):
+def lint(slides_path, izinkan_slot=False):
     slides_path = Path(slides_path).resolve()
     d = slides_path.parent
     temuan = []
@@ -217,6 +217,11 @@ def lint(slides_path):
         # Gambar: maskot, alpha, tepi, ukuran, duplikat
         for g, gk in gambar:
             sumber_gambar.setdefault(g['src'], []).append(n)
+            if g['data'].get('slot') == '1':
+                catat('PERINGATAN' if izinkan_slot else 'GAGAL', 'M-13', n, f'Slot ilustrasi belum terisi: {g["src"]} ({round(g["w"])}x{round(g["h"])} px).')
+                if g['jenis'] == 'maskot':
+                    ada_maskot = True
+                continue
             if g['jenis'] == 'maskot':
                 ada_maskot = True
                 if g['src'].startswith('brand/maskot/'):
@@ -337,6 +342,15 @@ def lint(slides_path):
                     level, aturan = 'GAGAL', {**aturan, 'pesan': 'Ada angka/persentase tanpa "klaim" di slide ini (C-04, R-05).'}
                 catat(level, aturan['id'], n, aturan['pesan'])
     cek_klaim(d, slides, catat)
+    for r in lap:
+        for e in r['elemen']:
+            if e['peran'] == 'latar' and e['data'].get('slot') == '1':
+                catat('PERINGATAN' if izinkan_slot else 'GAGAL', 'M-13', r['nomor'], f'Slot latar adegan belum terisi: {e["data"]["src"]}.')
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from kunci import cek as cek_kunci
+    berubah = cek_kunci(d)
+    if berubah:
+        catat('GAGAL', 'M-14', None, f'File terkunci berubah setelah diserahkan ke ilustrator: {", ".join(berubah)}. Kembalikan isinya atau minta Claude membuat kunci baru.')
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from riwayat import cek as cek_riwayat
@@ -372,9 +386,10 @@ def lint(slides_path):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 2:
+    arg = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if len(arg) != 1:
         sys.exit(__doc__)
-    h = lint(sys.argv[1])
+    h = lint(arg[0], izinkan_slot='--izinkan-slot' in sys.argv)
     for t in h['temuan']:
         lok = ("klaim " if str(t["slide"]).startswith("K") else "slide ") + str(t["slide"])
         print(f"{t['level']:<10} {t['aturan']:<5} {lok}: {t['pesan']}")

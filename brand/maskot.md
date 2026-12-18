@@ -27,6 +27,8 @@ Properti boleh berubah sesuai cerita (ponsel, clipboard, kacamata, VR), tapi cir
 - **M-08 Arahan [lint: peringatan]** Maskot sebagai pendamping minimal sekitar 7% luas kanvas; lebih kecil harus disengaja. Variasikan skala dari close-up besar sampai pendamping kecil.
 - **M-09 WAJIB [lint]** Resolusi konten minimal 900 px di sisi terpanjang (latar adegan minimal 1080 × 1350).
 - **M-10 WAJIB** Tanpa teks, logo lain, watermark, atau QR di dalam ilustrasi. Huruf yang boleh hanya **M** di topi. Tanpa foto, nama, atau karya orang nyata (misalnya foto musisi atau sampul album).
+- **M-13 WAJIB [lint]** Semua slot ilustrasi (`aset/...` yang belum ada) harus terisi sebelum render final. Draf boleh memakai slot dengan `--izinkan-slot` (workflow/dua-mesin.md).
+- **M-14 WAJIB [lint]** Setelah `kunci.sha256` dibuat, ilustrator hanya boleh mengubah `aset/*.png` dan `aset/prompt.md`. Teks, layout, riset, dan caption tidak boleh berubah.
 - **M-11 WAJIB [lint]** Gambar di `maskot/pose/` hanya acuan identitas. Dilarang memakainya langsung sebagai maskot final.
 
 ## Akting maskot per adegan (M-05 WAJIB)
