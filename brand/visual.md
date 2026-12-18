@@ -11,6 +11,7 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 - **V-02 WAJIB** Semua latar putih memakai tekstur kertas kusut putih yang halus (`aset/tekstur/kertas.png`). Tema yang tersedia: `terang` (kertas putih), `lavender` (kertas lavender), `gelap` (gradasi ungu gelap).
 - **V-03 WAJIB** Header di setiap slide: logo resmi kiri atas, label `memoris.id` putih dalam kapsul ungu kanan atas, garis abu tipis di bawahnya. Template mengaturnya otomatis.
 - **V-16** (digabung ke V-23)
+- **V-27 Arahan** Slide puncak harus terasa "wow": pengantar singkat di atas, judul puncak sangat besar dan dekoratif di tengah, penjelasan di bawah, dengan ruang lega di antaranya (pola "Puncak" di templates/README.md).
 - **V-23 WAJIB [lint]** Default semua slide memakai kertas putih (tema `terang`) atau `lavender`. Tema `gelap` (gradasi ungu) **maksimal 1 slide per carousel**, hanya untuk puncak informasi atau sorotan utama (misalnya nama fenomena, temuan kunci), dan slide itu ditandai `"puncak": true`. Sampul dan CTA tidak gelap kecuali memang slide puncaknya.
 - **V-17 WAJIB** Tanpa footer nomor hari atau nomor slide.
 
@@ -18,7 +19,9 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 - **V-05 WAJIB [lint: font termuat]** Judul: Poppins Bold, hitam (putih di tema gelap), rapat. Deskripsi: Inter dengan spasi huruf 0,005em.
 - **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
 - **V-21 WAJIB** Semua label sorotan kata, di slide mana pun, berbentuk persegi panjang bersudut siku-siku. **Tidak boleh membulat** (template: `border-radius: 0`). Yang membulat hanya kapsul memoris.id di header.
-- **V-06 Arahan [lint]** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Font dekoratif (tulisan tangan Caveat Brush, `"dekoratif": true`, warna biru/ungu/hitam) boleh untuk judul **sampul**, dan untuk judul sorotan khusus seperti MemoDeals. Slide isi tetap Poppins Bold.
+- **V-06 Arahan [lint]** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Font dekoratif (tulisan tangan Caveat Brush, `"dekoratif": true`, warna biru/ungu/hitam; lime/putih di latar gelap) boleh untuk judul **sampul** dan judul **slide puncak** (V-23), juga untuk sorotan khusus seperti MemoDeals. Slide isi lain tetap Poppins Bold.
+- **V-25 WAJIB [lint]** Judul tidak boleh menyisakan satu kata pendek (≤ 7 huruf) sendirian di satu baris karena terpotong otomatis. Satu kalimat pendek ditulis dalam satu baris: pisahkan kalimat dengan `\n`, dan kecilkan ukuran judul bila perlu. Renderer otomatis mengecilkan judul sampai 20% untuk menghilangkan kata yatim; bila masih ada, lint gagal. Satu kata panjang di baris sendiri karena `\n` disengaja boleh.
+- **V-26 WAJIB [lint]** Ukuran minimal: teks deskripsi 38 px (default 40), isi daftar 38 px, teks chat di mockup 28 px (default 30). Jangan mengecilkan teks agar muat; ringkas kalimatnya.
 - **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
 
 ## Ilustrasi dan ruang

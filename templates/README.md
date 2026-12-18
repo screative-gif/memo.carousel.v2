@@ -51,7 +51,7 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 
 | blok | field | catatan |
 |---|---|---|
-| `judul` | `teks`, `ukuran` (`xl` 132 px, `l` 96, `m` 76, `s` 58), `rata` (`tengah`), `dekoratif` (true, hanya sampul), `warna` (`biru`, `ungu`, `hitam`, untuk dekoratif) | Poppins Bold; dekoratif = Caveat Brush |
+| `judul` | `teks`, `ukuran` (`xl` 132 px, `l` 96, `m` 76, `s` 58), `rata` (`tengah`), `dekoratif` (true, hanya sampul dan slide puncak), `warna` (`biru`, `ungu`, `hitam`, `lime`, `putih`, untuk dekoratif) | Poppins Bold; dekoratif = Caveat Brush |
 | `teks` | `teks`, `ukuran` (`besar`, `kecil`), `rata` | Inter 34 px |
 | `gambar` | `src`, `jenis` (`maskot`, `ilustrasi`, `latar`), `tinggi` (`"sisa"` atau px), `rata` (`kiri`, `tengah`, `kanan`), `rata_v` (`atas`, `tengah`, `bawah`), `cermin`, `close_up`, `boleh_tumpuk` | `"sisa"` = mengisi ruang tersisa. `src` relatif ke folder run, atau `brand/maskot/pose/…` |
 | `dua_kartu` | `kiri` dan `kanan`: `{label, isi}` | kartu sama besar, panah di tengah (V-08) |
@@ -74,8 +74,8 @@ Untuk alur dua mesin, `src` boleh menunjuk `aset/<nama>.png` yang belum ada bila
 | Angka / daftar | `angka_judul` → `daftar` (+ `gambar` kecil di baris) | tips, langkah |
 | Dua kartu | `teks` → `dua_kartu` → `judul` | perbandingan, sebelum–sesudah |
 | Adegan penuh | `latar` + `judul` (+ `balon`) | sampul, momen kunci |
-| Puncak (tema gelap) | `teks` → `judul` xl → `teks`, `"puncak": true` | satu temuan utama saja (V-23) |
-| CTA | `judul` → `teks` → `ponsel` (+ maskot) | slide terakhir |
+| Puncak (tema gelap) | `teks` (pengantar, di atas) → `dorong` → `judul` xl dekoratif lime/putih → `dorong` → `teks`, `"puncak": true` | satu temuan utama saja (V-23, V-27) |
+| CTA | `judul` → `teks` → `ponsel` parsial di satu sisi + maskot berpijak di dasar sisi lain, menempel/menunjuk HP | slide terakhir (A-13, A-14) |
 
 ## Menambah atau mengubah blok
 Bila butuh tampilan baru (grafik, kutipan besar, dsb.): tambahkan metode `b_<nama>` di `tools/render.py` dan gayanya di `slide.css`, dokumentasikan di tabel ini, render ulang `examples/doorway`, pastikan lint tetap lulus, lalu commit terpisah dengan pesan `template: …`. Jangan membuat HTML lepas di folder run.

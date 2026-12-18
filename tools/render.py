@@ -94,8 +94,8 @@ class Slide:
         dek = ''
         if b.get('dekoratif'):
             warna = b.get('warna', 'biru')
-            if warna not in ('biru', 'ungu', 'hitam'):
-                raise SalahFormat(f'slide {self.nomor}: warna judul dekoratif biru/ungu/hitam')
+            if warna not in ('biru', 'ungu', 'hitam', 'lime', 'putih'):
+                raise SalahFormat(f'slide {self.nomor}: warna judul dekoratif biru/ungu/hitam/lime/putih')
             dek = f' dekoratif warna-{warna}'
         return f'<h1 class="judul {uk}{rata}{dek}" data-peran="judul" data-dekoratif="{1 if dek else 0}">{fmt(b["teks"])}</h1>'
 
@@ -239,10 +239,43 @@ class Slide:
                 f'<div class="isi" data-peran="isi">{isi}</div>{lapis}{sumber}</div></body></html>')
 
 
-UKUR = """async () => {
+UKUR = r"""async () => {
   await Promise.all(['700 40px Poppins', '400 40px Inter', 'italic 40px Playfair', '40px Dekoratif'].map(f => document.fonts.load(f)));
   await document.fonts.ready;
   await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+  // V-25: baris judul berisi satu kata pendek akibat wrap otomatis ("kata yatim") -> kecilkan judul bertahap, maks 20%
+  const baris = el => {
+    const kata = [];
+    const jalan = n => {
+      if (n.nodeType === 3) {
+        for (const m of n.textContent.matchAll(/\S+/g)) {
+          const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+          const k = r.getClientRects()[0]; if (k) kata.push({ t: m[0], y: k.top, h: k.height });
+        }
+      } else if (n.nodeName === 'BR') kata.push({ br: true });
+      else n.childNodes.forEach(jalan);
+    };
+    jalan(el);
+    const segmen = []; let s = [];
+    for (const k of kata) { if (k.br) { segmen.push(s); s = []; } else s.push(k); }
+    segmen.push(s);
+    const yatim = [];
+    for (const sg of segmen) {
+      if (sg.length < 2) continue;
+      const grup = [];
+      for (const k of sg) { const g = grup.find(x => Math.abs(x.y - k.y) < k.h * 0.5); if (g) g.k.push(k.t); else grup.push({ y: k.y, k: [k.t] }); }
+      for (const g of grup) if (g.k.length === 1 && g.k[0].replace(/[^\p{L}\p{N}]/gu, '').length <= 7) yatim.push(g.k[0]);
+    }
+    return yatim;
+  };
+  for (const el of document.querySelectorAll('.judul')) {
+    const awal = parseFloat(getComputedStyle(el).fontSize);
+    let skala = 1;
+    while (baris(el).length && skala > 0.8) { skala -= 0.03; el.style.fontSize = (awal * skala) + 'px'; }
+    if (baris(el).length) el.style.fontSize = awal + 'px';
+    el.dataset.skala = skala.toFixed(2);
+    el.dataset.yatim = baris(el).join(' ');
+  }
   const out = [];
   for (const el of document.querySelectorAll('[data-peran]')) {
     const r = el.getBoundingClientRect();

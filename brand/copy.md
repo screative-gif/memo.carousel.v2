@@ -1,7 +1,8 @@
 # Copy: slide dan caption
 
 ## Teks slide
-- **C-01 WAJIB** Di semua slide, pakai bahasa santai seperti teman yang lagi cerita. Kalimat pendek, satu napas.
+- **C-01 WAJIB** Di semua slide, pakai bahasa santai seperti teman yang lagi cerita dan menjelaskan.
+- **C-15 WAJIB** Hindari gaya "AI": rentetan kalimat pendek yang patah-patah, frasa slogan ("Momen itu jadi tanda buat mulai."), dan kalimat yang terdengar seperti poster motivasi. Tulis kalimat utuh yang mengalir dengan kata sambung (karena, jadi, soalnya, makanya), seolah menjelaskan langsung ke teman. Contoh salah: "Momen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi." Contoh benar: "Soalnya waktu meetingnya selesai, otakmu udah otomatis inget harus ngapain, jadi nggak perlu ngandelin ingatan lagi."
 - **C-02 WAJIB** Satu ide per slide. Setiap slide harus punya fungsi baru (pembuka, masalah, penjelasan, bukti, cara, ajakan).
 - **C-03 WAJIB** Tulis tiga calon pembuka di `naskah.md`, lalu pilih yang janjinya benar-benar dipenuhi isi carousel. QA mencocokkan janji pembuka dengan isi.
 - **C-04 WAJIB [lint: peringatan angka]** Setiap klaim terhubung ke `riset.md`. Dilarang persentase atau angka rekaan. Data ditampilkan sebagai diagram atau grafik hanya bila datanya ada di sumber.
