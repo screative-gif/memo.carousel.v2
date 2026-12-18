@@ -54,3 +54,48 @@ Background: transparent background, no floor, no shadow plate.
 No text, no logo, no watermark, no QR code, no exclamation marks, no motion lines, no action/emphasis strokes around the characters. Thematic accents that support the story (e.g. music notes) are allowed: none.
 Portrait composition about 4:5, full-body transparent isolated cutout. For a later placement on the lower right of a slide, look up to the viewer’s left. Do not draw the slide or any UI. Maximum resolution, 1536px long side or larger. Fill 92% of long side with the subject, leave about 4% clear transparent margin all around. Preserve the character geometry and material from the examples. Exactly two slim arms with one four-fingered cartoon glove each, two legs, no other limbs, no torso, one bulb. Only permitted lettering is the single white M in the dark blue oval. True RGBA PNG. No checkerboard or border.
 ```
+
+## Revisi visual · 18 Desember 2026 WIB
+
+Gilang mempertahankan kedua PNG asli di sampul dan penutup. Dua ilustrasi tambahan berikut dibuat terpisah dengan OpenAI Image Generation dan `transparent_background=true`. Keduanya lolos `tools/cek_aset.py --rapikan` lalu `tools/cek_aset.py` (M-03, M-04, M-09). Referensi dari folder pose hanya dipakai untuk identitas, palet dan material.
+
+### Slide 2 · jam-dua-map.png
+
+- **Acuan terlampir** — `brand/maskot/pose/latar-kamar.png`, `brand/maskot/pose/pose-pintu-bingung.png`, dan `aset/revisi-dua-map.png` dari draf ini untuk warna dan bentuk map.
+- **Percobaan** — 1. PNG RGBA 1682 × 832 px, area terlihat 1629 × 768 px pada ambang alfa di atas 24.
+- **Tokoh** — 0. Jam meja ungu menunjukkan pukul empat. Di kiri tampak map lavender terbuka, di kanan map kuning tertutup. Kedua jarum dan dua belas titik di muka jam terlihat jelas. Seluruh objek utuh, tanpa angka, huruf, wajah, logo, QR atau guratan penekanan (M-10, V-11).
+
+#### Prompt final
+
+```text
+3D cartoon object illustration, glossy toy-like render, soft studio lighting, saturated colors. Object-only still life using the style and materials of the references. ZERO characters. Only three objects in the final art. Use the attached room and doorway ONLY as material and lighting references and the folders from the third image as a shape and color guide. No mascot, no light bulb, no person, no hands, no furniture, no room, no portal.
+Scene: A glossy rounded purple analog desk clock upright in the center in front of two flanking office file folders. The left folder is pale lavender, slightly open with a little blank white paper showing. The right folder is sunny yellow and closed. Each has an offset raised tab like the third reference. Their heights differ slightly, inclined towards the clock, both are easily recognizable. The clock is the hero object, with a smooth wide royal purple rim, simple tiny feet, a white dial with twelve evenly spaced embossed dots instead of numbers. Exactly two dark violet hands from the center showing 4 o'clock: LONG hand straight up, SHORT hand pointing diagonally to the LOWER RIGHT at 4. No second hand, no bells, no face or human features.
+Framing: horizontal landscape 16:9 with compact width-to-height silhouette 1.8:1. Neatly isolated group. Give the three objects depth and soft occlusion where they meet. All three objects fully visible, crisp edges, centered as a unit, 5% transparent margin on each side, subject at least 1350px wide.
+Background: transparent background, no floor, no shadow plate. True alpha PNG. No text, numerals, letters, logo, watermark, QR code, exclamation marks, motion lines, action/emphasis strokes, ringing symbols or decorative accents.
+```
+
+### Slide 4 · tanya-tim.png
+
+- **Acuan terlampir** — `brand/maskot/pose/pose-hp-lonceng-wink.png`, `brand/maskot/pose/pose-bingung-hp.png` dan `brand/maskot/pose/pose-pintu-bingung.png`.
+- **Percobaan** — 1. PNG RGBA 844 × 1536 px, area terlihat 786 × 1499 px pada ambang alfa di atas 24.
+- **Tokoh tunggal** — Bohlam kaca biru muda mengilap dengan kilau putih kiri atas, dua mata cokelat terbuka, alis gelap sedikit terangkat, tanpa hidung, mulut kecil tertutup. Topi biru berlencana oval M putih dengan lidah dan tepi ungu, poros bola ungu serta dua bilah biru utuh. Lengan dan kaki ungu, dua sarung tangan ungu, ulir perak, kedua sepatu putih-biru beraksen ungu lengkap (M-02, M-12).
+- **Akting** — Tokoh menghadap kanan, menunduk dan fokus mengetik. Tangan pertama menopang ponsel, telunjuk tangan kedua mengetuk layar. Prompt meminta ibu jari, tetapi gerakan telunjuk juga memperlihatkan tindakan mengetik dengan jelas. Satu kaki melangkah. Pose berbeda dari tokoh yang ragu memegang map di sampul dan yang lega memeluk map di penutup. Tidak ada tulisan lain, ikon, QR, garis gerak atau tanda seru (M-05, M-10, V-11).
+
+#### Prompt final
+
+```text
+3D cartoon mascot illustration, glossy toy-like render, soft studio lighting, saturated colors.
+Every Memoris character in the scene (1: one office worker) must match the attached
+reference images exactly, and EACH of them wears the full blue cap with the white "M" badge, purple brim
+and blue propeller (glasses or accessories may be added but never replace the cap). Each character is a light-blue glossy glass light bulb
+with big brown eyes with white highlights, thin dark-brown eyebrows, no nose, small expressive mouth;
+blue baseball cap with a dark-blue oval badge showing a white letter "M", purple cap brim and trim,
+a small purple ball and two blue propeller blades on top of the cap; slim purple tube arms and legs,
+purple cartoon gloves; a shiny silver screw base between the bulb and the legs; white-and-blue sneakers
+with purple accents.
+Scene: a single worker typing a question for the team on a smartphone. Acting: quietly focused and thoughtful, slightly furrowed brows, small closed mouth, eyes looking at the phone down to the viewer's RIGHT, body and hands facing three-quarters towards image right, head leaning down a little, one foot slightly stepped forward, knees relaxed. Both gloved hands are engaged in writing a text. One hand supports the phone upright at image right, to the right of and slightly below the mouth, the opposite hand reaches forward to tap the screen with the thumb. Show a clear silhouette of the typing gesture while keeping both eyes, mouth and silver screw base visible. Props: a single vertical smartphone with a plain deep violet back facing the viewer, subtle rear camera, no logo, no screen visible.
+Framing: full body, whole character visible with generous empty margin on all sides.
+Background: transparent background, no floor, no shadow plate.
+No text, no logo, no watermark, no QR code, no exclamation marks, no motion lines, no action/emphasis strokes around the characters. Thematic accents that support the story (e.g. music notes) are allowed: none.
+Portrait canvas 2:3, highest resolution 1536 px long side or larger. Entire character from both propeller tips through both shoes visible with about 5% clear border. Exactly two eyes, two slim arms, two purple gloves with four cartoon digits each, two legs, two sneakers. One light bulb body with no added torso. Both eyes open with the pupils looking down at the phone. No wink, thumbs up, hand on hat, doorway, furniture, folders, glasses, chat bubbles or symbols. White M on cap is the only lettering. Provide this completely new pose as a clean RGBA transparent PNG cutout.
+```

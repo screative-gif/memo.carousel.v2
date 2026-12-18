@@ -21,8 +21,8 @@ Revisi dadakan.
 Apa yang ditunda?
 ```
 
-**Visual** — Maskot ragu memilih. Satu tangan menahan map lavender yang terbuka, satu lagi menerima map kuning. Matanya melirik map yang baru datang. Satu tokoh, dua benda tanpa tulisan.
-**Alt** — Maskot Memoris tampak bimbang memegang dua map. Revisi dadakan. Apa yang ditunda?
+**Visual** — Di atas kertas terang, maskot ragu memilih. Satu tangan menahan map lavender yang terbuka, satu lagi menerima map kuning. Matanya melirik map yang baru datang. Pertahankan ilustrasi dua map dari draf ini. Uji judul tulisan tangan hitam dalam dua baris terpisah dari gambar (S-02, S-03, S-06).
+**Alt** — Maskot Memoris memegang map lavender terbuka dan melirik map kuning dengan bimbang. Revisi dadakan. Apa yang ditunda?
 
 ## Slide 2 · isi · Benturan tenggat
 
@@ -30,8 +30,8 @@ Apa yang ditunda?
 - Judul — `Dua-duanya ditunggu sore ini.`
 - Teks — `Jempolmu udah siap ngetik “siap”?`
 
-**Visual** — Tekankan waktu yang sama untuk dua pekerjaan. Tanpa maskot.
-**Alt** — Saat kamu mengecek angka laporan penjualan, tim minta revisi proposal klien. Keduanya ditunggu sore ini. Kamu hampir langsung menyanggupi.
+**Visual** — Jam meja ungu di antara map lavender dan kuning menunjukkan dua pekerjaan dengan tenggat yang sama. Ilustrasi 3D tanpa maskot.
+**Alt** — Jam meja ungu diapit dua map. Saat kamu mengecek angka laporan penjualan, tim minta revisi proposal klien. Keduanya ditunggu sore ini. Kamu hampir langsung menyanggupi.
 
 ## Slide 3 · isi · Konteks riset
 
@@ -40,7 +40,7 @@ Apa yang ditunda?
 - Teks [K1] — `Tingkat burnout juga cenderung lebih tinggi.`
 - Footer [K1] — `DeBellis dkk., 2024, Accelerate State of DevOps`
 
-**Visual** — Penekanan pada frekuensi perubahan. Gunakan aksen Playfair di tema gelap. Tanpa maskot atau grafik.
+**Visual** — Temuan survei DORA menjadi puncak informasi. Ini satu-satunya slide gelap dan satu-satunya slide yang hanya memuat teks. Aksen Playfair menekankan frekuensi perubahan.
 **Alt** — Survei DORA 2024 di bidang teknologi menemukan kaitan antara prioritas organisasi yang sering berubah, produktivitas yang sedikit lebih rendah, dan tingkat burnout yang lebih tinggi.
 
 ## Slide 4 · isi · Kalimat untuk tim
@@ -49,8 +49,8 @@ Apa yang ditunda?
 - Judul — `“Kalau aku revisi proposal dulu hari ini, boleh aku kirim laporan penjualan besok siang?”`
 - Teks — `Tunggu jawaban tim sebelum menggeser jadwal laporan.`
 
-**Visual** — Utamakan satu pertanyaan yang bisa disalin ke chat kerja. Tanpa maskot.
-**Alt** — Usulan untuk tim berbunyi, “Kalau aku revisi proposal dulu hari ini, boleh aku kirim laporan penjualan besok siang?” Tunggu persetujuan tim.
+**Visual** — Maskot menatap ponsel dengan serius sambil mengetik pertanyaan untuk tim. Pertanyaan tetap terbaca utuh di luar ilustrasi.
+**Alt** — Maskot mengetik di ponsel. Ia bertanya kepada tim, “Kalau aku revisi proposal dulu hari ini, boleh aku kirim laporan penjualan besok siang?” Tunggu persetujuan tim.
 
 ## Slide 5 · isi · Jadwal setelah tim setuju
 
@@ -65,12 +65,12 @@ Apa yang ditunda?
 
 ## Slide 6 · cta · Pengingat lewat WhatsApp
 
-- Judul — `Lanjut _besok pagi._`
+- Judul — `Lanjut besok pagi.`
 - Teks [K2] — `Minta Memoris ingetin kamu lewat WhatsApp di **memoris.id**.`
 - Pengguna — `Ingetin aku besok jam 9 pagi buat lanjut laporan penjualan.`
 - Memoris.id [K2] — `Siap, besok jam 9 pagi aku ingetin, ya.`
 
-**Visual** — Maskot tersenyum lega, memeluk map lavender yang sudah tertutup sambil menoleh ke chat. Kedua pesan terbaca utuh.
-**Alt** — Maskot tersenyum sambil memeluk map. Di WhatsApp, pengguna minta Memoris mengingatkan untuk melanjutkan laporan penjualan besok jam 9 pagi. Memoris mengiyakan. Akses lewat memoris.id.
+**Visual** — Di atas kertas terang atau lavender, pertahankan ilustrasi penutup dari draf ini. Maskot tersenyum lega, memeluk map lavender yang sudah tertutup sambil menoleh ke chat. Kedua pesan terbaca utuh.
+**Alt** — Maskot tersenyum sambil memeluk map lavender dan menoleh ke percakapan. Di WhatsApp, pengguna minta Memoris mengingatkan untuk melanjutkan laporan penjualan besok jam 9 pagi. Memoris mengiyakan. Akses lewat memoris.id.
 
 **Adaptasi A-06** — Pola pengingat bayar listrik dari memoris.id dalam brand/cta.md. Pengguna memilih sendiri waktu untuk kembali ke laporan, sebelum tenggat siang. Balasan menyebut jam yang sama. Fitur F-01, F-03, F-12. K2 berlaku juga untuk ajakan di caption. K3 tidak digunakan.

@@ -4,13 +4,15 @@
   "slides": [
     {
       "peran": "cover",
-      "tema": "gelap",
+      "tema": "terang",
       "isi": [
         {
           "blok": "judul",
           "ukuran": "l",
           "rata": "tengah",
-          "teks": "Revisi dadakan.\nApa yang ditunda?"
+          "teks": "Revisi dadakan.\nApa yang ditunda?",
+          "dekoratif": true,
+          "warna": "hitam"
         },
         {
           "blok": "gambar",
@@ -21,9 +23,15 @@
     },
     {
       "peran": "isi",
-      "tema": "gelap",
-      "rata": "tengah",
+      "tema": "lavender",
+      "rata": "atas",
       "isi": [
+        {
+          "blok": "gambar",
+          "src": "aset/jam-dua-map.png",
+          "jenis": "ilustrasi",
+          "tinggi": 520
+        },
         {
           "blok": "teks",
           "ukuran": "besar",
@@ -31,13 +39,8 @@
         },
         {
           "blok": "judul",
-          "ukuran": "xl",
-          "teks": "Dua-duanya\nditunggu"
-        },
-        {
-          "blok": "judul",
-          "ukuran": "xl",
-          "teks": "sore ini."
+          "ukuran": "l",
+          "teks": "Dua-duanya\nditunggu sore ini."
         },
         {
           "blok": "teks",
@@ -73,27 +76,64 @@
           "rata": "tengah",
           "teks": "Tingkat burnout juga cenderung lebih tinggi."
         }
-      ]
+      ],
+      "puncak": true
     },
     {
       "peran": "isi",
-      "tema": "gelap",
+      "tema": "terang",
       "rata": "tengah",
       "isi": [
         {
           "blok": "teks",
           "ukuran": "besar",
-          "teks": "Balik ke proposal tadi.\nCoba tanya tim begini."
+          "teks": "Balik ke proposal tadi. Coba tanya tim begini."
         },
         {
-          "blok": "judul",
-          "ukuran": "m",
-          "teks": "“Kalau aku revisi\nproposal dulu hari ini,"
-        },
-        {
-          "blok": "judul",
-          "ukuran": "m",
-          "teks": "boleh aku kirim\nlaporan penjualan\nbesok siang?”"
+          "blok": "baris",
+          "tinggi": 630,
+          "rasio": "1fr 1.65fr",
+          "kolom": [
+            [
+              {
+                "blok": "gambar",
+                "jenis": "maskot",
+                "src": "aset/tanya-tim.png"
+              }
+            ],
+            [
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "“Kalau aku revisi"
+              },
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "proposal dulu"
+              },
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "hari ini,"
+              },
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "boleh aku kirim"
+              },
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "laporan penjualan"
+              },
+              {
+                "blok": "judul",
+                "ukuran": "s",
+                "teks": "besok siang?”"
+              }
+            ]
+          ]
         },
         {
           "blok": "teks",
@@ -104,7 +144,7 @@
     },
     {
       "peran": "isi",
-      "tema": "gelap",
+      "tema": "terang",
       "rata": "tengah",
       "isi": [
         {
@@ -137,7 +177,7 @@
     },
     {
       "peran": "cta",
-      "tema": "gelap",
+      "tema": "lavender",
       "klaim": [
         "K2"
       ],
@@ -145,7 +185,7 @@
         {
           "blok": "judul",
           "ukuran": "l",
-          "teks": "Lanjut _besok pagi._"
+          "teks": "Lanjut besok pagi."
         },
         {
           "blok": "teks",
