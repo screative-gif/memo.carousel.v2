@@ -1024,7 +1024,7 @@
      "h": 1094,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "Biar pengingatnya\ndatang sendiri.\n\nTitip ke Memoris lewat WhatsApp, nanti dia yang ngingetin kamu pas waktunya. Mulai di memoris.id\n\n12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
+     "teks": "Biar pengingatnya\ndatang sendiri.\n\nTitip ke Memoris lewat WhatsApp, nanti dia yang ngingetin kamu pas waktunya. Mulai di memoris.id\n\n15.00\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1081,7 +1081,7 @@
      "h": 743.9375,
      "luber_v": 436,
      "luber_h": 0,
-     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
+     "teks": "15.00\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1099,7 +1099,7 @@
      "h": 1180,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
+     "teks": "15.00\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05\nUdah jam 3, nih. Waktunya cek kontrak klien, ya!\n15.00",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1305,7 +1305,7 @@
      "h": 550,
      "luber_v": 0,
      "luber_h": 0,
-     "teks": "SLOT MASKOT\naset/s6b-sandar-hp.png",
+     "teks": "",
      "warna": "rgb(34, 34, 34)",
      "font_px": 16,
      "font_fam": "\"Times New Roman\"",
@@ -1313,7 +1313,6 @@
      "tinggi_baris": "normal",
      "data": {
       "peran": "gambar",
-      "slot": "1",
       "jenis": "maskot",
       "src": "aset/s6b-sandar-hp.png",
       "pos": "50% 50%",
@@ -1327,13 +1326,13 @@
      "cermin": false,
      "boleh_tumpuk": false,
      "close_up": false,
-     "nw": null,
-     "nh": null,
+     "nw": 1280,
+     "nh": 1760,
      "terlihat": [
-      80,
-      720,
-      480,
-      1270
+      114.375,
+      742.5,
+      456.5625,
+      1269.375
      ],
      "punya_alpha": true
     }
@@ -1348,15 +1347,5 @@
    "peran_slide": "cta"
   }
  ],
- "slot": [
-  {
-   "slide": 6,
-   "file": "aset/s6b-sandar-hp.png",
-   "jenis": "maskot",
-   "lebar_px": 400,
-   "tinggi_px": 550,
-   "rasio": 0.727,
-   "close_up": false
-  }
- ]
+ "slot": []
 }

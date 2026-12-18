@@ -198,7 +198,8 @@
               "teks": "Udah jam 3, nih. Waktunya cek kontrak klien, ya!",
               "jam": "15.00"
             }
-          ]
+          ],
+          "jam_status": "15.00"
         }
       ],
       "tumpuk": [
