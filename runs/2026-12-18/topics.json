@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Residu perhatian: kenapa pindah tugas bikin kerja berikutnya lambat",
+    "weight": 87,
+    "source": "Leroy, 2009, Why is it so hard to do my work? Attention residue (Organizational Behavior and Human Decision Processes 109)",
+    "source_url": "https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html",
+    "rationale": "Relevansi 29/30 (multitasking kantor), manfaat 21/25 (tutup tugas atau parkir dulu sebelum pindah), bukti 15/20 (2 eksperimen lab), penasaran 14/15 (istilah jarang diketahui), produk 8/10 (parkir tugas lewat chat)."
+  },
+  {
+    "title": "Rapat beruntun tanpa jeda: apa yang terlihat di gelombang otak",
+    "weight": 84,
+    "source": "Microsoft Human Factors Lab (Bohan), 2021, Research Proves Your Brain Needs Breaks (Microsoft WorkLab)",
+    "source_url": "https://www.microsoft.com/en-us/worklab/work-trend-index/brain-research",
+    "rationale": "Relevansi 30/30 (rapat online beruntun), manfaat 22/25 (jeda 10 menit), bukti 10/20 (laporan lembaga, 14 peserta EEG, bukan peer-review), penasaran 14/15, produk 8/10 (menjadwalkan meeting)."
+  },
+  {
+    "title": "Kenapa estimasi waktu kita hampir selalu meleset (planning fallacy)",
+    "weight": 83,
+    "source": "Buehler, Griffin & Ross, 1994, Exploring the Planning Fallacy (Journal of Personality and Social Psychology 67)",
+    "source_url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf",
+    "rationale": "Relevansi 28/30 (tenggat proyek), manfaat 21/25 (pakai pengalaman lalu saat estimasi), bukti 18/20 (paper klasik, banyak direplikasi; peserta mahasiswa), penasaran 10/15, produk 6/10 (pengingat tenggat)."
+  },
+  {
+    "title": "Interupsi membuat kita kerja lebih cepat, tapi lebih stres",
+    "weight": 80,
+    "source": "Mark, Gudith & Klocke, 2008, The Cost of Interrupted Work: More Speed and Stress (CHI 2008)",
+    "source_url": "https://interruptions.net/literature/Mark-CHI08.pdf",
+    "rationale": "Relevansi 28/30 (notifikasi dan email), manfaat 18/25, bukti 13/20 (48 peserta lab, tugas email simulasi), penasaran 14/15 (hasil berlawanan intuisi), produk 7/10 (catat tugas masuk tanpa memutus fokus)."
+  },
+  {
+    "title": "Ponsel di meja, walau tidak disentuh, bisa menyedot kapasitas pikiran",
+    "weight": 82,
+    "source": "Ward, Duke, Gneezy & Bos, 2017, Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity (JACR 2)",
+    "source_url": "https://ideas.repec.org/a/ucp/jacres/doi10.1086-691462.html",
+    "rationale": "Relevansi 29/30 (ponsel selalu di meja kerja), manfaat 22/25 (taruh ponsel di ruangan lain saat fokus), bukti 11/20 (2 eksperimen; replikasi belum dicek, wajib dicek saat riset R-03), penasaran 14/15, produk 6/10."
+  },
+  {
+    "title": "Tenggat yang lebih panjang justru bisa bikin tugas terasa lebih berat",
+    "weight": 76,
+    "source": "Zhu, Bagchi & Hock, 2019, The Mere Deadline Effect: Why More Time Might Sabotage Goal Pursuit (Journal of Consumer Research 45)",
+    "source_url": "https://academic.oup.com/jcr/advance-article/doi/10.1093/jcr/ucy030/4962206",
+    "rationale": "Relevansi 25/30 (menerima tenggat proyek), manfaat 18/25 (pecah tenggat panjang jadi tahapan), bukti 15/20 (paper peer-review, hanya abstrak yang terbuka), penasaran 13/15 (berlawanan intuisi), produk 5/10 (pengingat bertahap)."
+  },
+  {
+    "title": "Kurva lupa Ebbinghaus diuji ulang 130 tahun kemudian",
+    "weight": 74,
+    "source": "Murre & Dros, 2015, Replication and Analysis of Ebbinghaus' Forgetting Curve (PLoS ONE 10)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928",
+    "rationale": "Relevansi 20/30 (mengingat isi rapat dan materi), manfaat 16/25, bukti 15/20 (replikasi, tapi satu subjek), penasaran 15/15 (trivia sejarah sains), produk 8/10 (simpan catatan agar tidak hilang)."
+  },
+  {
+    "title": "Benarkah susunan QWERTY dibuat agar mesin tik tidak macet?",
+    "weight": 58,
+    "source": "Smithsonian Magazine (tanpa tanggal di halaman), Fact or Fiction? The Legend of the QWERTY Keyboard, merujuk Yasuoka & Yasuoka 2011",
+    "source_url": "https://www.smithsonianmag.com/innovation/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/",
+    "rationale": "Trivia R-12. Relevansi 18/30 (alat kerja harian), manfaat 5/25, bukti 13/20 (media kurasi, merujuk paper Yasuoka 2011; cek ke paper saat riset), penasaran 15/15, produk 7/10 (mengetik pesan chat)."
+  },
+  {
+    "title": "Asal-usul kata 'deadline': garis maut di penjara Perang Saudara AS",
+    "weight": 61,
+    "source": "NPR (wawancara Scott Simon dengan Benjamin Dreyer), 2025, asal kata deadline",
+    "source_url": "https://www.npr.org/transcripts/nx-s1-5494593",
+    "rationale": "Trivia R-12. Relevansi 20/30 (kata harian di kantor), manfaat 8/25, bukti 12/20 (media kurasi npr.org; perlu cek sumber kedua saat riset), penasaran 15/15, produk 6/10 (pengingat tenggat)."
+  },
+  {
+    "title": "Post-it lahir dari lem yang gagal: kisah penemuan tak sengaja",
+    "weight": 58,
+    "source": "Scientific American (blog Observations, video NBC Learn Chemistry Now), 2011, Post-it notes were a Scotch tape scientist's lucky mistake",
+    "source_url": "https://www.scientificamerican.com/blog/observations/post-it-notes-were-a-scotch-tape-scientists-lucky-mistake-video/",
+    "rationale": "Trivia R-12. Relevansi 17/30, manfaat 8/25, bukti 11/20 (media kurasi; tahun dan nama Art Fry perlu sumber kedua), penasaran 15/15, produk 7/10 (catatan tempel ke catatan digital)."
+  }
+]
