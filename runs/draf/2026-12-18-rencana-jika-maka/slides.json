@@ -1,0 +1,199 @@
+{
+  "judul_kampanye": "Rencana jika–maka",
+  "topik": "Bilang nanti aku cek terus lupa: rencana jika-maka",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "teks": "“Nanti aku cek.”\nTerus ==lupa.=="
+        },
+        {
+          "blok": "gambar",
+          "src": "aset/s1-janji-nanti.png",
+          "jenis": "maskot"
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "gambar",
+          "src": "aset/s2-fokus-notif.png",
+          "jenis": "maskot",
+          "tinggi": 560,
+          "rata": "kiri"
+        },
+        {
+          "blok": "teks",
+          "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Sore harinya…\n_lupa total._"
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "rata": "tengah",
+      "klaim": [
+        "K1"
+      ],
+      "sumber": "Gollwitzer & Sheeran, 2006, Implementation Intentions and Goal Achievement",
+      "isi": [
+        {
+          "blok": "teks",
+          "rata": "tengah",
+          "teks": "Ternyata ada cara yang terbukti."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "teks": "Rencana\n_jika–maka_"
+        },
+        {
+          "blok": "teks",
+          "rata": "tengah",
+          "teks": "Rangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "rata": "tengah",
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Sheeran dkk., 2025, The When and How of Planning",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Bedanya cuma satu kalimat."
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Niat biasa",
+            "isi": "“Nanti aku cek kontraknya.”"
+          },
+          "kanan": {
+            "label": "Jika–maka",
+            "isi": "“Abis meeting jam 3, aku cek kontraknya.”"
+          }
+        },
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Kasih ==kapan==\ndan di mana."
+        },
+        {
+          "blok": "teks",
+          "teks": "Momen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi."
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Sheeran dkk., 2025, The When and How of Planning",
+      "isi": [
+        {
+          "blok": "baris",
+          "rasio": "1.4fr 1fr",
+          "tinggi": 380,
+          "kolom": [
+            [
+              {
+                "blok": "angka_judul",
+                "angka": "3",
+                "ukuran": "s",
+                "judul": "cara bikin _rencanamu._"
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-tunjuk-daftar.png",
+                "jenis": "maskot",
+                "rata": "kanan"
+              }
+            ]
+          ]
+        },
+        {
+          "blok": "daftar",
+          "butir": [
+            {
+              "judul": "Pilih pemicunya.",
+              "isi": "Momen yang pasti kejadian: abis meeting, jam 3, pas buka laptop."
+            },
+            {
+              "judul": "Tulis aksinya spesifik.",
+              "isi": "Bukan “urus kontrak”, tapi “cek pasal pembayaran”."
+            },
+            {
+              "judul": "Ucapin ulang sekali.",
+              "isi": "Rencana yang diulang lebih nempel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K3"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Biar pemicunya ==datang sendiri.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Titip pengingat ke Memoris lewat WhatsApp. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kiri",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.",
+              "jam": "13.05"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, jam 3 sore nanti aku ingetin kamu cek kontraknya.",
+              "jam": "13.05"
+            }
+          ]
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-lega-tunjuk-chat.png",
+          "jenis": "maskot",
+          "x": 720,
+          "y": 760,
+          "lebar": 280,
+          "tinggi": 500
+        }
+      ]
+    }
+  ]
+}

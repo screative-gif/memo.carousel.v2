@@ -1,0 +1,1324 @@
+{
+ "slides_json": "runs/draf/2026-12-18-rencana-jika-maka/slides.json",
+ "slides": [
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "“Nanti aku cek.”\nTerus lupa.\nSLOT MASKOT\naset/s1-janji-nanti.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 388.078125,
+     "luber_v": 28,
+     "luber_h": 0,
+     "teks": "“Nanti aku cek.”\nTerus lupa.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 132,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "129.36px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 604.078125,
+     "w": 920,
+     "h": 665.921875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s1-janji-nanti.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s1-janji-nanti.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s1-janji-nanti.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      604.078125,
+      1000,
+      1270.0
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 1,
+   "file": "01.jpg",
+   "peran_slide": "cover"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-fokus-notif.png\n\nLagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”\n\nSore harinya…\nlupa total.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 560,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-fokus-notif.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s2-fokus-notif.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s2-fokus-notif.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      176,
+      1000,
+      736
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 776,
+     "w": 920,
+     "h": 96.53125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Lagi fokus beresin slide, masuk chat: “Tolong cek kontrak klien, ya.” Kamu bales “Siap, nanti aku cek.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 34,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "48.28px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 912.53125,
+     "w": 920,
+     "h": 210.65625,
+     "luber_v": 9,
+     "luber_h": 0,
+     "teks": "Sore harinya…\nlupa total.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 96,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "99.84px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 2,
+   "file": "02.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "gelap",
+   "logo": "putih.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata ada cara yang terbukti.\n\nRencana\njika–maka\n\nRangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 414.609375,
+     "w": 920,
+     "h": 48.265625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata ada cara yang terbukti.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 34,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "48.28px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 502.875,
+     "w": 920,
+     "h": 273.71875,
+     "luber_v": 16,
+     "luber_h": 0,
+     "teks": "Rencana\njika–maka",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 132,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "129.36px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 816.59375,
+     "w": 920,
+     "h": 144.796875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Rangkuman 94 studi: orang yang bikin rencana jika–maka lebih sering mencapai tujuannya dibanding yang cuma berniat.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 34,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "48.28px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Gollwitzer & Sheeran, 2006, Implementation Intentions and Goal Achievement",
+     "warna": "rgba(255, 255, 255, 0.72)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 3,
+   "file": "03.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Bedanya cuma satu kalimat.\n\nNiat biasa\n“Nanti aku cek kontraknya.”\nJika–maka\n“Abis meeting jam 3, aku cek kontraknya.”\nKasih kapan\ndan di mana.\n\nMomen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 341.203125,
+     "w": 920,
+     "h": 56.796875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Bedanya cuma satu kalimat.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56.8px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "dua-kartu",
+     "x": 80,
+     "y": 438,
+     "w": 920,
+     "h": 262.1875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Niat biasa\n“Nanti aku cek kontraknya.”\nJika–maka\n“Abis meeting jam 3, aku cek kontraknya.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "dua-kartu"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 80,
+     "y": 438,
+     "w": 404,
+     "h": 262.1875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Niat biasa\n“Nanti aku cek kontraknya.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "panah",
+     "x": 504,
+     "y": 533.09375,
+     "w": 72,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "panah"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 596,
+     "y": 438,
+     "w": 404,
+     "h": 262.1875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Jika–maka\n“Abis meeting jam 3, aku cek kontraknya.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 740.1875,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Kasih kapan\ndan di mana.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 938.25,
+     "w": 920,
+     "h": 96.53125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Momen itu jadi tanda buat mulai. Kamu nggak perlu nginget-nginget lagi.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 34,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "48.28px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Sheeran dkk., 2025, The When and How of Planning",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 4,
+   "file": "04.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "3\ncara bikin rencanamu.\nSLOT MASKOT\naset/s5-tunjuk-daftar.png\nPilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.\nTulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.\nUcapin ulang sekali.\nRencana yang diulang lebih nempel.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 246,
+     "w": 169.5,
+     "h": 240,
+     "luber_v": 90,
+     "luber_h": 0,
+     "teks": "3",
+     "warna": "rgb(170, 66, 249)",
+     "font_px": 300,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "240px",
+     "data": {
+      "peran": "judul"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 293.5,
+     "y": 302.1875,
+     "w": 306.921875,
+     "h": 127.625,
+     "luber_v": 4,
+     "luber_h": 0,
+     "teks": "cara bikin rencanamu.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 58,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "60.32px",
+     "data": {
+      "peran": "judul"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 640.421875,
+     "y": 176,
+     "w": 359.5625,
+     "h": 380,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s5-tunjuk-daftar.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s5-tunjuk-daftar.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s5-tunjuk-daftar.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      640.421875,
+      176,
+      999.984375,
+      556
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 596,
+     "w": 920,
+     "h": 197.28125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Pilih pemicunya.\nMomen yang pasti kejadian: abis meeting, jam 3, pas buka laptop.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 793.28125,
+     "w": 920,
+     "h": 153.890625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Tulis aksinya spesifik.\nBukan “urus kontrak”, tapi “cek pasal pembayaran”.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 947.171875,
+     "w": 920,
+     "h": 153.890625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ucapin ulang sekali.\nRencana yang diulang lebih nempel.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Sheeran dkk., 2025, The When and How of Planning",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 5,
+   "file": "05.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Biar pemicunya datang sendiri.\n\nTitip pengingat ke Memoris lewat WhatsApp. Mulai di memoris.id\n\n12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Biar pemicunya datang sendiri.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 374.0625,
+     "w": 920,
+     "h": 96.53125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Titip pengingat ke Memoris lewat WhatsApp. Mulai di memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 34,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "48.28px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "ponsel-wrap",
+     "x": 80,
+     "y": 510.59375,
+     "w": 920,
+     "h": 759.40625,
+     "luber_v": 421,
+     "luber_h": 0,
+     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel-wrap"
+     }
+    },
+    {
+     "peran": "ponsel",
+     "x": 80,
+     "y": 510.59375,
+     "w": 558.9375,
+     "h": 1180,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "12.43\n76\nMemoris.id\nIngetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel",
+      "potong": "1"
+     }
+    },
+    {
+     "peran": "wa-head",
+     "x": 101,
+     "y": 597.59375,
+     "w": 516.9375,
+     "h": 86,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "76\nMemoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "wa-head"
+     }
+    },
+    {
+     "peran": "avatar",
+     "x": 176.453125,
+     "y": 609.09375,
+     "w": 58,
+     "h": 58,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "avatar",
+      "avatar": "asli"
+     }
+    },
+    {
+     "peran": "obrolan",
+     "x": 101,
+     "y": 683.59375,
+     "w": 516.9375,
+     "h": 878,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.\n13.05\nSiap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "obrolan"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 217.59375,
+     "y": 729.59375,
+     "w": 378.34375,
+     "h": 92.71875,
+     "luber_v": 0,
+     "luber_h": 7,
+     "teks": "Ingetin aku jam 3 sore cek kontrak klien, ya.\n13.05",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 26,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "35.36px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "user"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 506.234375,
+     "y": 786.953125,
+     "w": 71.703125,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "13.05",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "1"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 123,
+     "y": 848.3125,
+     "w": 378.34375,
+     "h": 116.71875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siap, jam 3 sore nanti aku ingetin kamu cek kontraknya.\n13.05",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 26,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "35.36px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 439.203125,
+     "y": 941.03125,
+     "w": 44.140625,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "13.05",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "ketik",
+     "x": 101,
+     "y": 1561.59375,
+     "w": 516.9375,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ketik"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 720,
+     "y": 760,
+     "w": 280,
+     "h": 500,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s6-lega-tunjuk-chat.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s6-lega-tunjuk-chat.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s6-lega-tunjuk-chat.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      720,
+      760,
+      1000,
+      1260
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 6,
+   "file": "06.jpg",
+   "peran_slide": "cta"
+  }
+ ],
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-janji-nanti.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 666,
+   "rasio": 1.382,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-fokus-notif.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 560,
+   "rasio": 1.643,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-tunjuk-daftar.png",
+   "jenis": "maskot",
+   "lebar_px": 360,
+   "tinggi_px": 380,
+   "rasio": 0.946,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-lega-tunjuk-chat.png",
+   "jenis": "maskot",
+   "lebar_px": 280,
+   "tinggi_px": 500,
+   "rasio": 0.56,
+   "close_up": false
+  }
+ ]
+}
