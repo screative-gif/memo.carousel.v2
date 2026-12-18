@@ -33,6 +33,7 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 ```
 
 - `peran`: slide pertama biasanya `cover`, terakhir **wajib** `cta` (A-01).
+- `puncak`: `true` hanya untuk satu slide puncak informasi; satu-satunya slide yang boleh `tema: gelap` (V-23).
 - `tema`: default `terang`. Logo dipilih otomatis (L-01).
 - `rata`: posisi vertikal isi. Default `atas`.
 - `sumber`: footer satu baris (C-08). Kosongkan bila slide tidak memakai riset.
@@ -59,6 +60,19 @@ Header, logo per tema, kapsul memoris.id, garis, tekstur kertas, zona aman 80 px
 | `ponsel` | `chat`: `[{dari: user|memoris, teks, jam}]` (1–4), `potong`, `tinggi_ponsel`, `tinggi`, `rata`, `jam_status`, `belum_dibaca` | iPhone + WhatsApp iOS (brand/cta.md). `potong: true` = HP parsial, bagian bawah melewati kanvas (A-08), `tinggi_ponsel` default 1180. Avatar diambil dari `brand/aset/logo/avatar.*` |
 | `baris` | `kolom`: `[[blok…], [blok…]]`, `rasio` (mis. `"1.15fr 1fr"`), `tinggi` | dua kolom berdampingan |
 | `dorong` | – | pendorong: blok setelahnya turun ke bawah |
+
+## Pola layout (pilih berbeda untuk slide berurutan, V-24)
+| Pola | Susunan blok | Cocok untuk |
+|---|---|---|
+| Ilustrasi atas | `gambar` (tinggi 480–620) → `teks` → `judul` | membuka situasi, cerita |
+| Teks atas, ilustrasi besar | `judul` → `teks` → `gambar` (sisa) | sampul format kertas, pernyataan |
+| Berdampingan | `baris` [teks/judul \| gambar] | penjelasan + maskot bereaksi |
+| Maskot mengintip | `judul` → `teks` + `tumpuk` maskot di tepi | kutipan, pertanyaan |
+| Angka / daftar | `angka_judul` → `daftar` (+ `gambar` kecil di baris) | tips, langkah |
+| Dua kartu | `teks` → `dua_kartu` → `judul` | perbandingan, sebelum–sesudah |
+| Adegan penuh | `latar` + `judul` (+ `balon`) | sampul, momen kunci |
+| Puncak (tema gelap) | `teks` → `judul` xl → `teks`, `"puncak": true` | satu temuan utama saja (V-23) |
+| CTA | `judul` → `teks` → `ponsel` (+ maskot) | slide terakhir |
 
 ## Menambah atau mengubah blok
 Bila butuh tampilan baru (grafik, kutipan besar, dsb.): tambahkan metode `b_<nama>` di `tools/render.py` dan gayanya di `slide.css`, dokumentasikan di tabel ini, render ulang `examples/doorway`, pastikan lint tetap lulus, lalu commit terpisah dengan pesan `template: …`. Jangan membuat HTML lepas di folder run.

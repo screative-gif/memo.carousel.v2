@@ -35,7 +35,7 @@ Pemilik memperbaiki, designer render + lint ulang, lalu QA memeriksa **seluruh p
 
 **naskah.md**: tiga calon pembuka dan alasan pilihan; lalu per slide: `peran`, teks persis seperti di slide (dengan markup `==…==`/`_…_`) dan tanda [K-ID] untuk setiap klaim, maksud visual dan ekspresi maskot, sumber (format C-08), alt text; chat CTA beserta pola memoris.id yang diadaptasi (A-06).
 
-**maskot.md** (ditulis designer sebelum layout): per kemunculan: nama file target, slide, apa yang terjadi, emosi, arah pandang, gestur tubuh dan tangan, properti, jumlah dan peran tokoh, framing (utuh/close-up/latar adegan penuh), perkiraan ukuran dan posisi tampil, area yang harus tenang untuk judul (sampul), acuan yang dilampirkan. Juga catatan pembanding dengan carousel terakhir.
+**maskot.md** (ditulis designer sebelum layout): diawali **tabel layout** (slide, tema, pola, elemen visual, posisi maskot/objek) yang memenuhi V-23 dan V-24; lalu per kemunculan: nama file target, slide, apa yang terjadi, emosi, arah pandang, gestur tubuh dan tangan, properti, jumlah dan peran tokoh, framing (utuh/close-up/latar adegan penuh), perkiraan ukuran dan posisi tampil, area yang harus tenang untuk judul (sampul), acuan yang dilampirkan. Juga catatan pembanding dengan carousel terakhir.
 
 **aset/prompt.md**: per gambar: prompt final, referensi yang dilampirkan, jumlah percobaan, hasil `cek_aset.py`, jumlah tokoh, catatan kecocokan character sheet per tokoh.
 
