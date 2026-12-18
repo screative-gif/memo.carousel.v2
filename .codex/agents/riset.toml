@@ -13,6 +13,7 @@ A · Topik mingguan (sebelum Senin 10.00, lihat workflow/mingguan.md)
 3. Jalankan python3 tools/cek_topik.py runs/<minggu>/topics.json sampai LULUS.
 
 B · Riset per carousel (folder run)
+0. Sudut boleh berupa fakta unik atau trivia dari media terkurasi (R-12), tidak harus penelitian.
 1. Petakan satu masalah pembaca, bandingkan tiga sudut bahasan berdasarkan relevansi dan kekuatan bukti, pilih satu. Tulis di riset.md.
 2. Untuk setiap klaim yang akan dipakai, buka sumber primernya (R-02), cari replikasi atau kritiknya (R-03), tulis batas kesimpulannya (R-04).
 3. Tulis klaim.json (format di examples/doorway/klaim.json): id K1, K2, ...; klaim; jenis (fakta/opini/internal/produk); status; sumber {penulis, tahun, judul, jenis_sumber, url, dibuka, diakses}; kutipan; batas; replikasi; pendukung (opsional).

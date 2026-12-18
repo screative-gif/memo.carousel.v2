@@ -11,6 +11,16 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-18 · V-25, V-26, V-27, V-06, C-01, C-15, A-13, A-14, M-15, R-01, R-12 · Feedback draf rencana jika–maka
+- V-25: tidak ada kata pendek yatim di judul; renderer mengecilkan judul otomatis sampai 20%, lint gagal bila masih ada.
+- V-26: teks deskripsi naik ke 40 px (min 38), daftar 38 px, chat 30 px (min 28).
+- V-27 + V-06: slide puncak lebih "wow" (pengantar di atas, judul dekoratif besar). Font dekoratif kini boleh di slide puncak, warna lime/putih untuk latar gelap.
+- C-01 + C-15: bukan lagi "kalimat pendek satu napas"; hindari kalimat patah-patah ala AI, tulis mengalir seperti menjelaskan.
+- A-13: simulasi pengingat wajib menampilkan pesan pengingat dari Memoris pada jamnya. A-14 + M-15: komposisi CTA padat, maskot tidak melayang.
+- R-01 + R-12: konten boleh berbasis trivia/fakta unik dari media terkurasi (`media_kurasi` di cek-otomatis.json).
+- Alasan / feedback: pemilik, 18 Des 2026.
+- Dicek otomatis: V-25, V-26, V-06, M-15 (peringatan), R-01 ya; C-15, A-13, A-14, V-27 lewat QA.
+
 ## 2026-12-18 · M-13, M-14 · Alur dua mesin
 - Claude menyusun draf dengan slot ilustrasi, Codex hanya mengisi gambar. Render `--izinkan-slot`, `aset/slot.json`, `tools/kunci.py`, mode ilustrasi di AGENTS.md, `workflow/dua-mesin.md`.
 - Alasan: pemilik tidak puas dengan layout buatan Codex, tetapi butuh Codex untuk menggambar tanpa biaya API.

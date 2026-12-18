@@ -17,6 +17,8 @@ Acuan visual yang disetujui: `contoh/A-benar-cta-proposal.png`. Template `ponsel
 - **A-10 WAJIB** Pesan pengguna hijau muda di kanan, selalu dengan dua centang biru di samping jam. Balasan Memoris putih di kiri tanpa centang. Teks hitam, sudut membulat, ekor gelembung. Lebar gelembung mengikuti isi; hindari dua kotak seragam selebar layar.
 - **A-11 WAJIB** Pesan pertama mulai sekitar 1–1,5 tinggi baris di bawah header kontak, jarak antarpesan sekitar 0,75 tinggi baris, ruang kosong dibiarkan di bawah percakapan. Jangan memusatkan chat secara vertikal. Jangan menumpuk pesan, jam, ikon, atau maskot.
 - **A-12 WAJIB [lint]** Maskot boleh bertumpu di atas HP atau di bagian layar yang kosong, tetapi tidak menutup kontak, avatar, atau percakapan (M-06). Akting maskot mengikuti `maskot.md`.
+- **A-13 WAJIB** Simulasi fitur pengingat memperlihatkan alurnya utuh: pesan pengguna meminta pengingat, balasan Memoris mengonfirmasi, lalu **pesan pengingat dari Memoris pada jam yang diminta** (jam di gelembung sama dengan jam pengingat). Jadi minimal 3 gelembung.
+- **A-14 WAJIB** Komposisi CTA padat dan rapi: HP dan maskot membentuk satu kelompok. Maskot berpijak di dasar area isi atau bersandar/menempel ke HP, bukan melayang di ruang kosong (M-15).
 
 ## Pola chat dari memoris.id
 **Pengingat** · Pengguna: Ingatkan aku bayar listrik tanggal 5 · Memoris: Siap, aku akan mengingatkanmu tanggal 5. Jangan sampai terlewat ya ⚡

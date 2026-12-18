@@ -84,7 +84,11 @@ def cek_klaim(d, slides, catat):
                 catat('GAGAL', 'R-08', kid, f'Klaim produk harus merujuk ID fakta di brand/produk.md (field "fakta"). Tidak ditemukan: {hilang or "kosong"}.')
             continue
         if js == 'media' and k.get('jenis') == 'fakta':
-            catat('GAGAL', 'R-01', kid, 'Fakta ilmiah tidak boleh hanya bersumber media. Cari paper atau lembaga aslinya.')
+            catat('GAGAL', 'R-01', kid, 'Fakta ilmiah tidak boleh hanya bersumber media. Cari paper/lembaga aslinya, atau tandai jenis "trivia" bila bukan klaim ilmiah.')
+        if js == 'media' and k.get('jenis') == 'trivia':
+            dom = re.sub(r'^https?://(www\.)?', '', str(sb.get('url', ''))).split('/')[0]
+            if not any(dom == m or dom.endswith('.' + m) for m in CFG.get('media_kurasi', [])):
+                catat('GAGAL', 'R-01', kid, f'Media "{dom}" belum ada di daftar media_kurasi (brand/cek-otomatis.json). Pakai media terkurasi atau minta pemilik menambahkannya.')
         if k.get('status') == 'terverifikasi':
             if not sb.get('dibuka') or not str(sb.get('url', '')).startswith('https://') or not sb.get('diakses'):
                 catat('GAGAL', 'R-02', kid, 'Klaim terverifikasi wajib: sumber.url https, sumber.dibuka true, sumber.diakses tanggal.')
@@ -164,8 +168,14 @@ def lint(slides_path, izinkan_slot=False):
                 catat('GAGAL', 'V-10', n, f'{p} terpotong/luber: "{e["teks"][:50]}"')
             if p == 'sumber' and e['luber_h'] > 0:
                 catat('GAGAL', 'C-08', n, 'Baris sumber lebih dari satu baris atau terpotong. Singkat judul penelitian.')
-            if p == 'judul' and e['data'].get('dekoratif') == '1' and s.get('peran') != 'cover':
-                catat('GAGAL', 'V-06', n, 'Font dekoratif hanya untuk judul sampul.')
+            if p == 'judul' and e['data'].get('dekoratif') == '1' and s.get('peran') != 'cover' and not s.get('puncak'):
+                catat('GAGAL', 'V-06', n, 'Font dekoratif hanya untuk judul sampul dan slide puncak.')
+            if p == 'judul' and e['data'].get('yatim'):
+                catat('GAGAL', 'V-25', n, f'Kata pendek tertinggal sendirian di satu baris: "{e["data"]["yatim"]}". Ubah pemenggalan (\\n per kalimat) atau ukuran judul.')
+            if p == 'teks' and e['font_px'] < 38:
+                catat('GAGAL', 'V-26', n, f'Teks deskripsi {e["font_px"]:.0f} px, minimal 38 px.')
+            if p == 'gelembung' and e['font_px'] < 28:
+                catat('GAGAL', 'V-26', n, f'Teks chat {e["font_px"]:.0f} px, minimal 28 px.')
             if p == 'logo' and r['logo'] != {'terang': 'ungu.svg', 'lavender': 'abu.svg', 'gelap': 'putih.svg'}[r['tema']]:
                 catat('GAGAL', 'L-01', n, 'Varian logo tidak sesuai tema.')
 
@@ -229,6 +239,11 @@ def lint(slides_path, izinkan_slot=False):
                 if not g['punya_alpha']:
                     catat('GAGAL', 'M-03', n, f'Maskot harus PNG transparan: {g["src"]}')
                 luas = (gk[2] - gk[0]) * (gk[3] - gk[1]) / (W * H) * 100
+                hp = [kotak(x) for x in el if x['peran'] in ('ponsel', 'kartu', 'dua-kartu')]
+                if not g['close_up'] and gk[3] < H - B['tepi_px'] - 90 and not any(iris(gk, h) for h in hp) and g['data'].get('closeUp') != '1':
+                    atas_isi = [kotak(x) for x in el if x['peran'] in ('judul', 'teks', 'daftar', 'butir') and x['y'] > gk[3]]
+                    if not atas_isi:
+                        catat('PERINGATAN', 'M-15', n, f'Maskot {g["src"]} tampak melayang (kaki di y={round(gk[3])}, tidak bertumpu pada dasar, objek, atau HP). Pastikan memang disengaja.')
                 if luas < B['maskot_min_persen_kanvas']:
                     catat('PERINGATAN', 'M-08', n, f'Maskot hanya {luas:.1f}% kanvas. Pastikan memang pendamping kecil yang disengaja.')
                 p = (d / g['src']) if not g['src'].startswith('brand/') else ROOT / g['src']
