@@ -39,6 +39,7 @@
     },
     {
       "tema": "gelap",
+      "puncak": true,
       "rata": "tengah",
       "sumber": "Radvansky dkk., 2011, Walking Through Doorways Causes Forgetting",
       "isi": [
@@ -144,7 +145,7 @@
     },
     {
       "peran": "cta",
-      "tema": "gelap",
+      "tema": "terang",
       "isi": [
         {
           "blok": "judul",

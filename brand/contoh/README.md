@@ -6,6 +6,7 @@ Nama file: `<ID aturan>-<benar|salah>-<ringkas>.jpg`. Tambahkan contoh setiap ad
 |---|---|---|
 | V-01-salah-ponsel-mepet-tepi.jpg | V-01 | Slide CTA v8: bingkai ponsel hanya ±42 px dari tepi kiri, harus ≥ 80 px. |
 | V-07-salah-ilustrasi-dipakai-ulang.jpg | V-07 | Ilustrasi kamar yang sama muncul lagi di slide 5 v8. |
+| V-23-salah-semua-gelap.jpg | V-23, V-24 | Draf pertama: 6 slide gelap, slide 2–5 hanya teks bertumpuk di tengah. |
 | S-01-benar-adegan-penuh-sofa.jpg | S-01 | Ilustrasi penuh, judul di dinding kosong di atas adegan. |
 | S-01-benar-adegan-penuh-rapat-dialog.jpg | S-01 | Ilustrasi penuh dengan interaksi; dialog di balon dekat pembicara. |
 | S-01-benar-adegan-penuh-papan.jpg | S-01 | Ilustrasi penuh; judul di dinding + lanjutan judul di papan yang dipegang maskot. |

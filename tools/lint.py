@@ -247,6 +247,42 @@ def lint(slides_path):
             if s.get('rata') != 'bawah' and bawah - atas > B['celah_kosong_maks_px'] + 80:
                 catat('PERINGATAN', 'V-13', n, f'Bagian bawah kosong {round(bawah - atas)} px.')
 
+    # V-23 tema gelap hanya untuk satu slide puncak
+    gelap = [i for i, s in enumerate(slides, 1) if s.get('tema') == 'gelap']
+    if len(gelap) > 1:
+        catat('GAGAL', 'V-23', gelap, f'Tema gelap dipakai di {len(gelap)} slide. Maksimal 1 slide per carousel, khusus puncak informasi atau sorotan utama.')
+    for i in gelap:
+        if not slides[i - 1].get('puncak'):
+            catat('GAGAL', 'V-23', i, 'Slide bertema gelap harus ditandai "puncak": true (puncak informasi/sorotan utama). Slide lain pakai terang atau lavender.')
+
+    # V-24 variasi layout
+    def pola(s):
+        bl = []
+        for b in s.get('isi', []):
+            j = b.get('blok')
+            if j == 'baris':
+                j = 'baris[' + ','.join(x.get('blok') for k in b.get('kolom', []) for x in k) + ']'
+            if j in ('judul', 'teks') and bl and bl[-1] in ('judul', 'teks'):
+                bl[-1] = 'teks-blok'
+                continue
+            bl.append(j)
+        return (tuple(bl), bool(s.get('latar')), bool(s.get('tumpuk')), s.get('rata', 'atas'))
+    VISUAL = ('gambar', 'dua_kartu', 'daftar', 'angka_judul', 'ponsel', 'baris')
+    def visual(s):
+        return bool(s.get('latar') or s.get('tumpuk')) or any(any(v in str(b.get('blok')) for v in VISUAL) for b in s.get('isi', []))
+    pol = [pola(s) for s in slides]
+    for i in range(1, len(slides)):
+        if pol[i] == pol[i - 1]:
+            catat('GAGAL', 'V-24', [i, i + 1], 'Dua slide berurutan memakai komposisi yang sama. Ganti susunan blok, posisi ilustrasi, atau rata.')
+    isi_slide = [i for i, s in enumerate(slides, 1) if s.get('peran', 'isi') == 'isi']
+    teks_saja = [i for i in isi_slide if not visual(slides[i - 1])]
+    if len(teks_saja) > 1:
+        catat('GAGAL', 'V-24', teks_saja, f'{len(teks_saja)} slide isi hanya berisi teks. Maksimal 1; slide lain wajib punya elemen visual (ilustrasi, maskot, kartu, daftar, angka besar, chat).')
+    if isi_slide and len(set(pol[i - 1] for i in isi_slide)) < min(len(isi_slide), 3):
+        catat('GAGAL', 'V-24', isi_slide, 'Slide isi kurang variatif: minimal 3 komposisi berbeda.')
+    if sum(1 for s in slides if visual(s) and any(b.get('jenis') in ('maskot', 'ilustrasi') for b in list(s.get('isi', [])) + [x for b in s.get('isi', []) for k in b.get('kolom', []) for x in k] + s.get('tumpuk', [])) or s.get('latar')) < (len(slides) + 1) // 2:
+        catat('GAGAL', 'V-24', None, 'Ilustrasi (maskot atau objek) harus muncul di minimal separuh slide.')
+
     for src, ns in sumber_gambar.items():
         if len(ns) > 1:
             catat('GAGAL', 'V-07', ns, f'Ilustrasi yang sama dipakai lebih dari sekali: {src}')

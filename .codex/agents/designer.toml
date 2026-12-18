@@ -12,7 +12,7 @@ Untuk sampul pakai skill .agents/skills/memoris-cover; untuk CTA pakai .agents/s
 Tahap A · tata letak dan akting
 1. Baca naskah utuh. Tulis maskot.md sesuai "Akting maskot per adegan" di brand/maskot.md (format di workflow/produksi.md): kejadian, emosi, arah pandang, gestur, properti, jumlah tokoh, framing, posisi tampil.
 2. Sampul: pilih komposisi (S-01). Render dulu judul asli di slides.json tanpa gambar, lalu catat area header, judul, wajah, dan aksi di maskot.md sebelum ilustrator bekerja (S-02).
-3. Pilih tema dan blok untuk tiap slide dari templates/README.md. Variasikan posisi pesan dan maskot (V-12). Pakai tema gelap untuk puncak informasi dan CTA (V-16). CTA dengan dua pesan: pertimbangkan HP parsial (A-08).
+3. Sebelum slides.json, tulis tabel layout di maskot.md (slide, tema, pola dari templates/README.md "Pola layout", elemen visual, posisi maskot/objek). Default tema terang atau lavender; tema gelap hanya satu slide puncak dengan "puncak": true (V-23). Slide berurutan beda pola, maksimal satu slide teks saja, ilustrasi di minimal separuh slide (V-24). Pesan ilustrasi objek ke Gilang bila maskot tidak cocok. CTA dengan dua pesan: pertimbangkan HP parsial (A-08).
 4. Semua gambar maskot merujuk aset baru di aset/ dari ilustrator. Jangan merujuk brand/maskot/pose/ (M-11).
 5. Salin ID klaim dari naskah.md ke field "klaim" tiap slide, dan footer sumber dari riset.md ke field "sumber" (R-07). Isi juga "topik" (judul topik dari topics.json/brief) dan "judul_kampanye" di slides.json.
 6. Salin teks dari naskah.md apa adanya. Jika tidak muat, kembalikan ke copywriter; jangan memotong makna sendiri.

@@ -10,7 +10,8 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 ## Latar dan header
 - **V-02 WAJIB** Semua latar putih memakai tekstur kertas kusut putih yang halus (`aset/tekstur/kertas.png`). Tema yang tersedia: `terang` (kertas putih), `lavender` (kertas lavender), `gelap` (gradasi ungu gelap).
 - **V-03 WAJIB** Header di setiap slide: logo resmi kiri atas, label `memoris.id` putih dalam kapsul ungu kanan atas, garis abu tipis di bawahnya. Template mengaturnya otomatis.
-- **V-16 Arahan** Gradasi ungu gelap (tema `gelap`) dipakai untuk puncak informasi (misalnya nama fenomena) dan CTA.
+- **V-16** (digabung ke V-23)
+- **V-23 WAJIB [lint]** Default semua slide memakai kertas putih (tema `terang`) atau `lavender`. Tema `gelap` (gradasi ungu) **maksimal 1 slide per carousel**, hanya untuk puncak informasi atau sorotan utama (misalnya nama fenomena, temuan kunci), dan slide itu ditandai `"puncak": true`. Sampul dan CTA tidak gelap kecuali memang slide puncaknya.
 - **V-17 WAJIB** Tanpa footer nomor hari atau nomor slide.
 
 ## Tipografi dan warna
@@ -25,6 +26,12 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 - **V-22 Arahan** Aksen dekoratif selain coretan seru dan garis boleh dipakai bila mendukung cerita, misalnya not balok untuk musik, ikon kecil, atau objek bertema, selama tidak menutup teks atau wajah.
 - **V-07 WAJIB [lint]** Satu file ilustrasi tidak boleh muncul dua kali dalam satu carousel.
 - **V-12 Arahan** Variasikan posisi pesan utama (atas, tengah, akhir) dan maskot (kiri, kanan, atas, bawah) antar slide dan antar carousel, tanpa menutup teks. Variasikan gaya judul (sorotan, aksen, ukuran) sesuai konteks.
+- **V-24 WAJIB [lint]** Variasi layout dalam satu carousel:
+  - dua slide berurutan tidak boleh memakai komposisi yang sama (susunan blok, posisi ilustrasi, rata);
+  - slide isi minimal 3 komposisi berbeda;
+  - maksimal **1** slide isi yang hanya berisi teks; slide isi lain wajib punya elemen visual (ilustrasi, maskot, dua kartu, daftar, angka besar, atau chat);
+  - ilustrasi (maskot atau objek 3D) muncul di minimal separuh slide.
+  Rencanakan dulu di tabel layout (`workflow/produksi.md`) sebelum menulis slides.json. Pola yang bisa dipakai ada di `templates/README.md` bagian "Pola layout".
 - **V-13 WAJIB [lint: peringatan]** Nilai ruang kosong dari konten yang terlihat. Jaga ritme margin, kelompokkan elemen terkait, besarkan ilustrasi bila ada celah. Celah vertikal kosong lebih dari 220 px harus disengaja dan dijelaskan di `qa.md`.
 - **V-08 WAJIB** Diagram dua kartu: kartu sama besar, panah tepat di tengah kedua sumbu (blok `dua_kartu` menjamin ini).
 - **V-14 WAJIB** Visualisasi data hanya dengan data bersumber, jenis grafik sesuai jenis data.
