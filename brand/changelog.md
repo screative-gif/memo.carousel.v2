@@ -11,6 +11,12 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-18 · V-19 · Kontras label memoris.id
+- Latar kapsul pada tema terang dan lavender berubah dari #AA42F9 menjadi #A53BF5. Kontras huruf putih naik dari 4,32:1 ke 4,62:1. Gradasi gelap, logo dan warna sorotan tetap.
+- Pemilik menyetujui perbaikan label dan pengujian ulang setelah audit draf prioritas proyek.
+- Renderer mencatat warna latar kapsul. Lint mengukur kontras pada kedua tema kertas.
+- Contoh di [sampul Doorway](contoh/V-19-benar-kapsul.jpg).
+
 ## 2026-12-18 · S-01, S-06 · Rapikan aturan sampul
 - S-01 format kertas tidak lagi menyebut tema gelap (ikut V-23). S-06 baru merangkum font dekoratif judul sampul (V-06) dan header tetap kapsul. Dokumen template diperbaiki: garis header tetap tampil di sampul ilustrasi penuh.
 

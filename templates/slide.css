@@ -28,7 +28,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .header { position: absolute; top: 48px; left: var(--tepi); right: var(--tepi); height: 64px;
           display: flex; align-items: center; justify-content: space-between; }
 .header .logo { height: 40px; width: auto; }
-.kapsul { font: 700 26px/1 "Poppins"; color: #fff; background: var(--ungu); padding: 11px 24px 10px; border-radius: 999px; }
+.kapsul { font: 700 26px/1 "Poppins"; color: #fff; background: #A53BF5; padding: 11px 24px 10px; border-radius: 999px; }
 .tema-gelap .kapsul { background: rgba(255,255,255,.16); }
 .garis { position: absolute; top: 136px; left: var(--tepi); right: var(--tepi); height: 2px; background: rgba(0,0,0,.10); }
 .tema-gelap .garis { background: rgba(255,255,255,.18); }

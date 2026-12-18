@@ -166,6 +166,17 @@ def lint(slides_path):
                 catat('GAGAL', 'C-08', n, 'Baris sumber lebih dari satu baris atau terpotong. Singkat judul penelitian.')
             if p == 'judul' and e['data'].get('dekoratif') == '1' and s.get('peran') != 'cover':
                 catat('GAGAL', 'V-06', n, 'Font dekoratif hanya untuk judul sampul.')
+            # V-19. Kapsul tema gelap tembus pandang di atas gradasi, diperiksa saat QA.
+            if p == 'kapsul' and r['tema'] in ('terang', 'lavender'):
+                latar = re.fullmatch(r'rgb\((\d+), (\d+), (\d+)\)', e.get('warna_latar', ''))
+                if not latar:
+                    catat('GAGAL', 'V-19', n, 'Warna latar kapsul tidak terbaca atau transparan. Periksa template dan render ulang.')
+                else:
+                    bg = luminans([int(x) for x in latar.groups()])
+                    fg = luminans([int(x) for x in re.findall(r'\d+', e['warna'])[:3]])
+                    rasio = (max(fg, bg) + 0.05) / (min(fg, bg) + 0.05)
+                    if rasio < 4.5:
+                        catat('GAGAL', 'V-19', n, f'Kontras kapsul memoris.id {rasio:.2f}:1 di bawah batas 4,5:1.')
             if p == 'logo' and r['logo'] != {'terang': 'ungu.svg', 'lavender': 'abu.svg', 'gelap': 'putih.svg'}[r['tema']]:
                 catat('GAGAL', 'L-01', n, 'Varian logo tidak sesuai tema.')
 

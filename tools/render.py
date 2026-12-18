@@ -241,6 +241,7 @@ UKUR = """async () => {
                 font_px: parseFloat(getComputedStyle(el).fontSize), font_fam: getComputedStyle(el).fontFamily,
                 font_berat: getComputedStyle(el).fontWeight, tinggi_baris: getComputedStyle(el).lineHeight,
                 data: Object.assign({}, el.dataset) };
+    if (o.peran === 'kapsul') o.warna_latar = getComputedStyle(el).backgroundColor;
     if (el.dataset.peran === 'isi') {   // luber diukur dari kotak elemen, bukan tinta huruf
       let b = r.bottom, ka = r.right;
       for (const c of el.querySelectorAll('*')) { if (getComputedStyle(c).display === 'inline' || c.tagName === 'BR' || c.closest('.potong')) continue; const q = c.getBoundingClientRect(); b = Math.max(b, q.bottom); ka = Math.max(ka, q.right); }

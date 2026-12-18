@@ -19,7 +19,7 @@ Token angka ada di `templates/slide.css`. Blok layout yang tersedia ada di `temp
 - **V-04 Arahan** Bila sesuai konteks, sorot frasa kunci dengan blok ungu #AA42F9 dan huruf putih (`==frasa==`).
 - **V-21 WAJIB** Semua label sorotan kata, di slide mana pun, berbentuk persegi panjang bersudut siku-siku. **Tidak boleh membulat** (template: `border-radius: 0`). Yang membulat hanya kapsul memoris.id di header.
 - **V-06 Arahan [lint]** Aksen Playfair Display Italic (`_frasa_`) seperlunya, maksimal satu frasa per slide. Font dekoratif (tulisan tangan Caveat Brush, `"dekoratif": true`, warna biru/ungu/hitam) boleh untuk judul **sampul**, dan untuk judul sorotan khusus seperti MemoDeals. Slide isi tetap Poppins Bold.
-- **V-19 WAJIB** Kontras teks terhadap latar minimal 4,5:1 (QA cek mata; token warna template sudah memenuhi).
+- **V-19 WAJIB [lint]** Kontras teks terhadap latar minimal 4,5:1. Lint memeriksa kapsul memoris.id pada kertas terang dan lavender serta teks pada latar adegan penuh. QA memeriksa semua teks, termasuk jam chat dan kapsul di atas gradasi.
 
 ## Ilustrasi dan ruang
 - **V-11 WAJIB** Dilarang coretan seru: tanda seru (termasuk "!!"), garis pendek menyebar, atau tiga guratan di dekat objek atau maskot, dalam warna apa pun. Berlaku untuk ilustrasi yang digenerate maupun dekorasi. QA wajib menolak.
