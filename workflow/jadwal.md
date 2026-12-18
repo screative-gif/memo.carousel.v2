@@ -1,28 +1,37 @@
 # Jadwal otomatis (alur dua mesin, Asia/Jakarta)
 
+Berlaku sejak 18 Des 2026. Jam di `workflow/mingguan.md` yang berbeda diganti oleh tabel ini.
+
 | Kapan | Siapa | Apa |
 |---|---|---|
-| Jumat 15.39 | Claude (jadwal "Memoris topik mingguan") | Laras menyusun `runs/<Senin depan>/topics.json` (10 topik, bobot), `tools/cek_topik.py` LULUS, kirim **ballot** ke Discord, commit state ke `main` |
-| Senin 08.00 | – | voting ditutup |
-| Senin/Rabu/Jumat 08.10 | Claude (jadwal "Memoris draf carousel") | Senin: **rank** dulu (tanpa suara → bobot terbesar). Lalu susun draf hari itu (MO/WE/FR dari `rank.json`) dengan slot ilustrasi, kunci, `SIAP-ILUSTRASI`, push branch `draf/<tanggal>-<slug>` |
-| Senin/Rabu/Jumat 09.30 (cadangan 10.00) | Codex (automation di Codex) | Mode ilustrasi (AGENTS.md) |
-| Senin/Rabu/Jumat 10.38 | Claude (jadwal "Memoris final dan review") | Render final, lint, QA Sari. LULUS → kirim **review** ke Discord (JPEG + caption). Ilustrasi belum ada / GAGAL → tahan dan beri tahu pemilik |
-| 14.00 dan seterusnya | alur lama (`workflow/mingguan.md`) | batas review, feedback 15.00, final, publikasi 17.00 |
+| Senin 07.52 | Claude · "Memoris topik mingguan" | Laras menyusun `runs/<Senin>/topics.json` (10 topik + bobot), `cek_topik.py` LULUS, kirim **ballot** ke Discord (batas 10.00), commit state ke `main` |
+| Senin 10.00 | tim | voting ditutup |
+| Sen/Rab/Jum 10.00 | Claude · "Memoris draf carousel" | Senin: **rank** dulu (tanpa suara atau kurang → bobot terbesar). Susun draf hari itu (MO/WE/FR dari `rank.json`) dengan slot ilustrasi, kunci, `SIAP-ILUSTRASI`, push branch `draf/<tanggal>-<slug>` |
+| Sen/Rab/Jum 10.10 | Codex · automation | Mode ilustrasi. Draf Claude butuh ±15–30 menit, jadi Codex **menunggu** sampai `SIAP-ILUSTRASI` muncul (cek tiap 2 menit, maks 45 menit) |
+| Sen/Rab/Jum 10.20 | Claude · "Memoris ilustrasi dan review" | Menunggu `ILUSTRASI-SELESAI` (cek tiap 3 menit, sampai 12.00), render final, lint, QA Sari, lalu **langsung kirim review** (JPEG + caption) ke Discord |
+| sampai 13.00 | tim | ✅ setuju · ✏️ revisi + reply · 🛑 tahan |
+| Sen/Rab/Jum 13.00 | Claude · "Memoris feedback" | Kumpulkan feedback. Revisi teks/layout → kerjakan, QA, kirim versi revisi. Feedback ilustrasi → balas di Discord bahwa belum bisa diubah otomatis dan harus lewat agent langsung. 🛑 → tahan |
+| Sen/Rab/Jum 17.00 | Claude · "Memoris posting" | Cek feedback terakhir, unggah ke Cloudinary, `post.json`, tanda QA, publikasi ke @memorisdotid, kirim permalink ke Discord |
+
+## Aturan keputusan
+- **Tayang 17.00** bila: review terkirim, QA terakhir LULUS, tidak ada 🛑 atau reply berisi tahan/stop, semua revisi teks/layout sudah dikerjakan dan versi revisinya terkirim, dan tidak ada permintaan ilustrasi yang belum dikerjakan manual (`ilustrasi-tertunda` di folder run). Tidak ada respons sama sekali = setuju.
+- **Tahan** bila salah satu syarat tidak terpenuhi, status tidak pasti, atau sudah ada postingan hari ini. Beri tahu pemilik.
+- Feedback ilustrasi dikerjakan manual lewat Codex (Mode ilustrasi dengan `aset/revisi-ilustrasi.md`). Setelah selesai, hapus file `ilustrasi-tertunda` dan minta Claude merender final + kirim versi revisi.
 
 ## State yang di-commit
-Sesi terjadwal selalu mulai dari nol, jadi state mingguan disimpan di git:
-- `runs/<Senin>/topics.json`, `ballot.id`, `rank.json` → di `main` (`git add -f`).
-- Folder carousel → di branch `draf/<tanggal>-<slug>`, termasuk `review.id` setelah review terkirim.
+Sesi terjadwal selalu mulai dari nol, jadi state disimpan di git (`git add -f`):
+- `main`: `runs/<Senin>/topics.json`, `ballot.id`, `rank.json`, `runs/riwayat-topik.json`, `runs/receipts/*.receipt`.
+- branch `draf/<tanggal>-<slug>`: folder run lengkap, `review.id`, `feedback.json`, `balas-*.id`, `final.id`, `post.json`, `qa.sha256`, `media.id`, `report.id`.
 
-## Rahasia
-- Sesi Claude butuh `DISCORD_BOT_TOKEN` sebagai environment variable di environment Claude. Tidak pernah ditulis di repo atau di prompt.
-- Tanpa token: sesi tetap menyusun file dan push, lalu memberi tahu pemilik bahwa langkah Discord tertahan.
+## Rahasia (environment variable di environment Claude, tidak pernah di repo)
+`DISCORD_BOT_TOKEN`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`, `IG_TOKEN`, `IG_VERSION`. Tanpa token yang dibutuhkan, langkah itu TERTAHAN dan pemilik diberi tahu.
 
-## Prompt automation Codex (tempel di Codex, Senin/Rabu/Jumat 09.30 dan 10.00 WIB)
+## Prompt automation Codex (Senin/Rabu/Jumat 10.10 WIB)
 ```
-Repo memo.carousel.v2. git fetch origin. Cari branch draf/* yang dibuat hari ini dan memuat file SIAP-ILUSTRASI di folder run-nya.
-Tidak ada → selesai tanpa mengubah apa pun.
-Ada → checkout branch itu dan jalankan "Mode ilustrasi" di AGENTS.md persis: hanya peran Gilang, hanya menulis aset/*.png dan aset/prompt.md,
+Repo memo.carousel.v2. Tunggu draf hari ini: ulangi tiap 2 menit selama maksimal 45 menit:
+git fetch origin, cari branch origin/draf/<tanggal hari ini WIB>-* yang folder run-nya memuat file SIAP-ILUSTRASI.
+Tidak ketemu setelah 45 menit → selesai tanpa mengubah apa pun.
+Ketemu → checkout branch itu dan jalankan "Mode ilustrasi" di AGENTS.md persis: hanya peran Gilang, hanya menulis aset/*.png dan aset/prompt.md,
 cek_aset --rapikan, kunci.py cek harus UTUH, ganti SIAP-ILUSTRASI dengan ILUSTRASI-SELESAI, commit "ilustrasi: <slug>" (git add -f), push ke branch yang sama.
 Jangan render, jangan QA, jangan kirim apa pun ke Discord atau Instagram.
 ```

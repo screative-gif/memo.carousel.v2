@@ -53,6 +53,6 @@ Berlaku bila diminta mengisi ilustrasi draf, dipanggil `@codex` di PR `draf/*`, 
 Ikuti `workflow/revisi.md`. Ringkasnya: aturan permanen diubah di **satu tempat** di `brand/`, dicatat di `brand/changelog.md`, ditambah ke lint bila bisa diukur, lalu di-commit dan di-push. Jangan menyalin aturan ke file agen atau ke file ini.
 
 ## Larangan umum
-- Jangan menyimpan kredensial, token, atau riwayat pesan di git. `runs/` tidak di-commit, kecuali state jadwal (`topics.json`, `ballot.id`, `rank.json`) dan folder draf di branch `draf/*` (lihat `workflow/jadwal.md`).
+- Jangan menyimpan kredensial, token, atau riwayat pesan di git. `runs/` tidak di-commit, kecuali state jadwal (`topics.json`, `ballot.id`, `rank.json`) dan folder draf di branch `draf/*`, serta `runs/receipts/` dan `runs/riwayat-topik.json` (lihat `workflow/jadwal.md`).
 - Jangan membuat HTML slide lepas; semua tampilan lewat `slides.json` + template.
 - Jangan menebak saat aturan bentrok; tahan dan tanyakan (prioritas di `brand/README.md`).

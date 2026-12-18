@@ -66,8 +66,8 @@ def main(cmd,folder):
     if cmd in ('ballot','rank'):
         topics=json.loads((d/'topics.json').read_text())
         select(topics,[0]*10)
-        batas=os.environ.get('BATAS_VOTING','Senin 08.00 WIB')
-        body=f'Pilih topik minggu depan lewat reaction sampai {batas}. Angka dalam kurung = bobot editorial; kalau suara kurang, bobot terbesar yang dipakai.\n'+'\n'.join(f"{k} {t['title']} ({t['weight']}/100)" for k,t in zip(KEYS,topics))
+        batas=os.environ.get('BATAS_VOTING','Senin 10.00 WIB')
+        body=f'Pilih topik minggu ini lewat reaction sampai {batas}. Angka dalam kurung = bobot editorial; kalau suara kurang, bobot terbesar yang dipakai.\n'+'\n'.join(f"{k} {t['title']} ({t['weight']}/100)" for k,t in zip(KEYS,topics))
         if d.name=='simulasi-01':
             body='🧪 SIMULASI MEMORIS · Tidak akan tayang di Instagram.\nPilih topik favorit lewat reaction. Voting ditutup saat rekap manual. Angka dalam kurung = skor editorial.\n'+body.split('\n',1)[1]
         if cmd=='ballot':
@@ -86,7 +86,7 @@ def main(cmd,folder):
         if link: assert re.fullmatch(r'https://(?:www\.)?canva\.com/(?:design/\S+|d/[A-Za-z0-9_-]+)',link)
         files=sorted(d.glob('[0-9][0-9].jpg'))
         assert 2<=len(files)<=10
-        title='Review sampai 14.00 WIB. ✅ setuju · ✏️ revisi + reply detail · 🛑 tahan' if cmd=='review' else 'Versi final'
+        title='Review sampai 13.00 WIB. ✅ setuju · ✏️ revisi + reply detail (sebut nomor slide) · 🛑 tahan' if cmd=='review' else 'Versi revisi, sudah menerapkan feedback. Tayang 17.00 WIB kecuali ada 🛑.'
         if 'simulasi-01' in d.parts:
             title='🧪 SIMULASI MEMORIS · Tanpa publikasi Instagram · '+title.replace(' sampai 14.00 WIB','')
         judul=(json.loads((d/'slides.json').read_text()).get('judul_kampanye','') if (d/'slides.json').exists() else '')
@@ -101,10 +101,21 @@ def main(cmd,folder):
             for r in rows:
                 if not r['author'].get('bot') and (r.get('message_reference') or {}).get('message_id')==m['id']:
                     if not r.get('content'):raise ValueError('Reply unreadable or attachment only. Hold.')
-                    replies.append([r['timestamp'],r['content']])
+                    replies.append([r['timestamp'],r['content'],r['id']])
             if len(rows)<100 or int(rows[-1]['id'])<=int(m['id']):break
             before=rows[-1]['id']
         return {'replies':replies,'reactions':counts}
+    if cmd=='balas':
+        # balasan teks ke pesan review; isi dari balas.txt di folder run
+        m=read('review')
+        body=(d/'balas.txt').read_text().strip()
+        assert 0<len(body)<=2000
+        n=len(list(d.glob('balas-*.id')))+1
+        receipt=d/f'balas-{n}.id'
+        with receipt.open('x') as f:f.write('PENDING')
+        msg=api(base,'POST',{'content':body,'message_reference':{'message_id':m['id']}})
+        receipt.write_text(msg['id'])
+        return msg['id']
     if cmd=='clarify':return send(cmd,'Boleh reply ke pesan review dengan nomor slide dan detail revisinya? Posting ditahan dulu sampai jelas.')
     if cmd=='report':
         from publish import api as ig

@@ -1,5 +1,7 @@
 # Jadwal mingguan Discord + Instagram (Asia/Jakarta)
 
+> Jam yang berlaku sekarang ada di `workflow/jadwal.md` (alur dua mesin). Prinsip keamanan, hosting, dan Instagram di bawah tetap berlaku.
+
 Berlaku untuk orkestrator dan publisher. Jalankan semua perintah dari akar repo.
 
 ## Prinsip keamanan (prioritas tertinggi)

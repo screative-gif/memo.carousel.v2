@@ -57,6 +57,11 @@ def run(path,live):
     receipt=Path(__file__).resolve().parent.parent/'runs'/'receipts'/(digest+'.receipt')
     receipt.parent.mkdir(parents=True,exist_ok=True)
     if receipt.exists(): raise SystemExit('Periksa bukti publikasi sebelumnya')
+    # Sesi terjadwal mulai dari nol: cek juga postingan terbaru di akun supaya tidak tayang dua kali
+    terbaru=api(uid+'/media?fields=caption,timestamp&limit=10')
+    for m in terbaru.get('data',[]):
+        if (m.get('caption') or '').strip()==caption.strip():
+            raise SystemExit('Caption yang sama sudah tayang ('+str(m.get('timestamp'))+'). Publikasi ditahan.')
     ids=[ready(api(uid+'/media',image_url=u,is_carousel_item='true')['id']) for u in urls]
     parent=ready(api(uid+'/media',media_type='CAROUSEL',children=','.join(ids),caption=caption)['id'])
     with receipt.open('x') as f: f.write('PENDING '+parent+'\n')
