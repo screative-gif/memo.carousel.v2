@@ -11,6 +11,9 @@ Catat setiap perubahan aturan permanen di sini, terbaru di atas. Format:
 - Dicek otomatis: ya (cek-otomatis.json / lint.py / slide.css) | tidak
 ```
 
+## 2026-12-18 · A-15 · Jam status bar HP
+- Jam status bar tidak boleh lebih awal dari pesan terakhir (temuan QA draf rencana jika–maka: 12.43 vs 15.00). Dicek lint.
+
 ## 2026-12-18 · V-25, V-26, V-27, V-06, C-01, C-15, A-13, A-14, M-15, R-01, R-12 · Feedback draf rencana jika–maka
 - V-25: tidak ada kata pendek yatim di judul; renderer mengecilkan judul otomatis sampai 20%, lint gagal bila masih ada.
 - V-26: teks deskripsi naik ke 40 px (min 38), daftar 38 px, chat 30 px (min 28).

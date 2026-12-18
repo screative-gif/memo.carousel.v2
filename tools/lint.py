@@ -333,6 +333,14 @@ def lint(slides_path, izinkan_slot=False):
             catat('GAGAL', 'A-09', len(slides), 'Gaya teks pesan pengguna dan balasan Memoris harus sama.')
         if any(e['data'].get('dari') == 'user' for e in gel) is False or not any(e['data'].get('dari') == 'memoris' for e in gel):
             catat('GAGAL', 'A-02', len(slides), 'Chat butuh minimal satu pesan pengguna dan satu balasan Memoris.')
+        jam = [c.get('jam', '') for b in akhir.get('isi', []) for c in (b.get('chat') or [])]
+        hp_blok = next((b for b in akhir.get('isi', []) if b.get('blok') == 'ponsel'), {})
+        if jam and max(jam) > hp_blok.get('jam_status', '12.43'):
+            catat('GAGAL', 'A-15', len(slides), f'Jam status bar HP ({hp_blok.get("jam_status", "12.43")}) lebih awal dari pesan terakhir ({max(jam)}). Isi "jam_status" sama atau setelahnya.')
+        jam = [c.get('jam', '') for b in akhir.get('isi', []) for c in (b.get('chat') or [])]
+        hp_blok = next((b for b in akhir.get('isi', []) if b.get('blok') == 'ponsel'), {})
+        if jam and max(jam) > hp_blok.get('jam_status', '12.43'):
+            catat('GAGAL', 'A-15', len(slides), f'Jam status bar HP ({hp_blok.get("jam_status", "12.43")}) lebih awal dari pesan terakhir ({max(jam)}). Isi "jam_status" sama atau setelahnya.')
         av = next((e for e in el_akhir if e['peran'] == 'avatar'), None)
         if av and av['data'].get('avatar') != 'asli':
             catat('GAGAL', 'A-07', len(slides), 'Avatar Memoris.id asli belum ada. Simpan file dari pemilik sebagai brand/aset/logo/avatar.png atau .svg. Tahan finalisasi.')
