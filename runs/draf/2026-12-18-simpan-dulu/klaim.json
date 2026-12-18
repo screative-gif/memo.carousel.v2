@@ -1,0 +1,35 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam tiga eksperimen, menyimpan satu file sebelum mempelajari file baru meningkatkan ingatan untuk isi file baru; efek ini tidak muncul bila proses penyimpanan dianggap tidak andal atau isi file pertama terlalu sedikit untuk mengganggu.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Storm, Stone",
+        "tahun": 2015,
+        "judul": "Saving-enhanced memory: The benefits of saving on the learning and remembering of new information",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1177/0956797614559285",
+        "dibuka": true,
+        "diakses": "2026-12-18"
+      },
+      "kutipan": "saving one file before studying a new file significantly improved memory for the contents of the new file",
+      "batas": "Eksperimen lab dengan mahasiswa dan daftar kata (studi pertama 20 orang). Bukan uji langsung pada pengingat kerja atau aplikasi chat. Efek bergantung pada rasa percaya bahwa penyimpanan berhasil.",
+      "replikasi": "Tsai, Sachdeva, Gilbert, & Scarampi (2023, Applied Cognitive Psychology) menemukan efek hanya bila daftar yang disimpan dites setelah daftar kedua. Studi CogSci 'Saving-enhanced memory in the real world' menemukan efek yang kuat dan serupa untuk format digital maupun fisik. Slide tidak menyebut besaran efek.",
+      "pendukung": [
+        "https://www.psychologicalscience.org/news/releases/saving-old-information-can-boost-memory-for-new-information.html",
+        "https://discovery.ucl.ac.uk/id/eprint/10169254/",
+        "https://escholarship.org/uc/item/0tk0k8zf"
+      ]
+    },
+    {
+      "id": "K2",
+      "klaim": "Memoris bisa membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}

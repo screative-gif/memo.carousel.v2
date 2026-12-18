@@ -1,0 +1,81 @@
+{
+  "judul_kampanye": "Simpan dulu, kepala lega",
+  "topik": "Kepala penuh hal yang takut dilupa: saving-enhanced memory",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "isi": [
+        {"blok": "judul", "ukuran": "l", "teks": "Kepala penuh?\n==Simpan dulu.=="},
+        {"blok": "teks", "ukuran": "besar", "teks": "Biar yang baru bisa masuk."},
+        {"blok": "gambar", "src": "aset/s1-kepala-penuh.png", "jenis": "maskot", "rata_v": "bawah"}
+      ]
+    },
+    {
+      "tema": "terang",
+      "isi": [
+        {"blok": "gambar", "src": "aset/s2-meeting-melamun.png", "jenis": "maskot", "tinggi": 470, "rata": "kiri"},
+        {"blok": "teks", "teks": "Lagi meeting, tapi di kepala kamu masih muter nomor invoice, janji telepon jam 4, dan revisi slide. Semuanya kamu tahan biar nggak lupa."},
+        {"blok": "judul", "ukuran": "l", "teks": "Pas meeting selesai…\n_isinya nggak nyangkut._"}
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": ["K1"],
+      "sumber": "Storm & Stone, 2015, Saving-Enhanced Memory",
+      "isi": [
+        {"blok": "teks", "ukuran": "besar", "teks": "Ternyata ada eksperimen soal ini."},
+        {"blok": "dorong"},
+        {"blok": "judul", "ukuran": "xl", "rata": "tengah", "dekoratif": true, "warna": "lime", "teks": "Simpan,\nlalu lega."},
+        {"blok": "dorong"},
+        {"blok": "teks", "teks": "Peneliti minta orang menghafal isi beberapa file di komputer. Yang menyimpan file pertamanya dulu ternyata lebih ingat isi file berikutnya, dibanding yang cuma menutupnya."}
+      ]
+    },
+    {
+      "tema": "terang",
+      "rata": "tengah",
+      "klaim": ["K1"],
+      "sumber": "Storm & Stone, 2015, Saving-Enhanced Memory",
+      "isi": [
+        {"blok": "teks", "ukuran": "besar", "teks": "Kenapa bisa begitu?"},
+        {"blok": "dua_kartu",
+         "kiri": {"label": "Cuma ditutup", "isi": "Info lama masih kamu jaga, jadi ganggu yang baru."},
+         "kanan": {"label": "Disimpan dulu", "isi": "Otak tahu infonya aman, jadi bisa fokus lagi."}},
+        {"blok": "judul", "ukuran": "m", "teks": "Asal tempatnya\n==bisa dipercaya.=="},
+        {"blok": "teks", "teks": "Di eksperimen yang sama, efeknya hilang waktu orang ragu file-nya beneran tersimpan."}
+      ]
+    },
+    {
+      "tema": "lavender",
+      "isi": [
+        {"blok": "baris", "rasio": "1.25fr 1fr", "tinggi": 320, "kolom": [
+          [{"blok": "angka_judul", "angka": "3", "ukuran": "s", "judul": "cara biar _kepala lega._"}],
+          [{"blok": "gambar", "src": "aset/s5-titip-catatan.png", "jenis": "maskot", "rata": "kanan"}]
+        ]},
+        {"blok": "daftar", "butir": [
+          {"judul": "Catat begitu kepikiran.", "isi": "Jangan ditahan sampai nanti, keluarkan saat itu juga."},
+          {"judul": "Pakai satu tempat.", "isi": "Biar kamu nggak bingung nyarinya di mana."},
+          {"judul": "Pastikan bakal diingetin.", "isi": "Catatan yang nggak pernah dibuka sama aja dengan lupa."}
+        ]}
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": ["K2"],
+      "isi": [
+        {"blok": "judul", "ukuran": "m", "teks": "Titip ke Memoris,\n==kepala tetap lega.=="},
+        {"blok": "teks", "teks": "Titip lewat WhatsApp, nanti Memoris yang ngingetin kamu pas waktunya. Mulai di **memoris.id**"},
+        {"blok": "ponsel", "potong": true, "rata": "kanan", "chat": [
+          {"dari": "user", "teks": "Ingetin aku jam 4 sore telepon Pak Rudi, ya.", "jam": "14.10"},
+          {"dari": "memoris", "teks": "Siap, jam 4 sore nanti aku ingetin kamu telepon Pak Rudi.", "jam": "14.10"},
+          {"dari": "memoris", "teks": "Udah jam 4, nih. Waktunya telepon Pak Rudi, ya!", "jam": "16.00"}
+        ], "jam_status": "16.00"}
+      ],
+      "tumpuk": [
+        {"src": "aset/s6-sandar-hp.png", "jenis": "maskot", "x": 80, "y": 720, "lebar": 400, "tinggi": 550}
+      ]
+    }
+  ]
+}
