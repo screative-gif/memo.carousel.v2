@@ -111,3 +111,30 @@ Background: transparent background, no floor, no shadow plate.
 No text, no logo, no watermark, no QR code, no exclamation marks, no motion lines, no action/emphasis strokes around the characters. Thematic accents that support the story (e.g. music notes) are allowed: none.
 Pose correction: place the two sneakers toward the RIGHT side of the frame and the propeller toward the LEFT side of the frame. Hips to the right, upper body gently leaning LEFT, head tilted toward the raised index finger. Show clear diagonal up-left eyeline and point. Width of the silhouette including the pointing hand should be just over half its height (56 percent).
 ```
+
+## Revisi slide 6 · `s6b-sandar-hp.png` · 18 Desember 2026
+
+Menggantikan pose menunjuk chat pada catatan sebelumnya. Aset slide 1, 2 dan 5 tetap.
+
+- Acuan terlampir `brand/maskot/pose/pose-hp-lonceng-wink.png` dan `brand/maskot/pose/pose-pintu-bingung.png`.
+- 1 percobaan, 1 tokoh. Ciri M-02 dan M-12 sesuai daftar di awal catatan, dari kedua bilah baling-baling hingga kedua sepatu. Mata melirik kanan atas, senyum lega, jempol di kiri, telapak terbuka di kanan dan kaki menyilang. HP disediakan template.
+- `cek_aset.py --rapikan` OK. Setelah penyesuaian proporsional ke kanvas RGBA 1280 × 1760 px (rasio 0,727), `cek_aset.py` kembali OK.
+- Sesuai arahan khusus A-14 dan M-15, posisi mengikuti titik tumpu. Pada ambang alfa 24, jarak bawah sol 2 px dan jarak kanan telapak 75 px. Sisa ruang di kiri 110 px dan di atas 72 px. Dalam slot 400 × 550 di (80, 720), batas sol berada di y ≈ 1269 dan telapak mencapai x ≈ 457, melewati tepi bingkai x 441 serta tetap di kiri chat x 484. Angka ini dihitung dari slot.
+
+### Prompt final
+
+```text
+3D cartoon mascot illustration, glossy toy-like render, soft studio lighting, saturated colors.
+Every Memoris character in the scene (1: a relieved assistant welcoming a reminder) must match the attached
+reference images exactly, and EACH of them wears the full blue cap with the white "M" badge, purple brim
+and blue propeller (glasses or accessories may be added but never replace the cap). Each character is a light-blue glossy glass light bulb
+with big brown eyes with white highlights, thin dark-brown eyebrows, no nose, small expressive mouth;
+blue baseball cap with a dark-blue oval badge showing a white letter "M", purple cap brim and trim,
+a small purple ball and two blue propeller blades on top of the cap; slim purple tube arms and legs,
+purple cartoon gloves; a shiny silver screw base between the bulb and the legs; white-and-blue sneakers
+with purple accents.
+Scene: A new isolated full-body pose with no objects whatsoever. The character stands firmly on the ground and leans its weight to the viewer’s RIGHT against an INVISIBLE vertical surface, bracing itself with the gloved hand at the far RIGHT of the image. The support is implicit from the gesture alone. Only the character is visible. Acting: a warm open smile of relief showing a little pink tongue, relaxed brows and BOTH eyes wide open, eyes looking at the upper RIGHT corner of the picture, both brown irises clearly gazing upward and right, head tilted slightly clockwise to the right, body and hands in three-quarter view facing viewer RIGHT, weight tilted right. At picture RIGHT, extend the arm sideways and press the open purple glove flat against an imaginary upright surface at shoulder height, fingers together pointing up, palm facing right in profile, as if leaning against a wall. Make this hand the farthest right point of the silhouette, well beyond the cap, touching empty air. At picture LEFT the other gloved hand makes a distinct cheerful thumbs-up. Legs casually crossed at the ankles, one blue sneaker planted flat carrying the weight and the other crossing lightly in front resting on the toe on the same baseline. Both shoes firmly grounded. Props: none. No phone or frame, no visible support, no wall or vertical stripe, no ledge, no bell, no room, no door, no speech bubble, no wink.
+Framing: full body, whole character visible with generous empty margin on all sides. Portrait 1280 × 1760 at width to height ratio 0.727, compact silhouette with width from thumb to bracing palm about 72% of the total height. Keep both shoes as near the bottom as possible, all of the soles intact. Full propeller and both hands in frame. Allow a slim transparent safety border. Use the two references only for identity, proportions and rendering.
+Background: transparent background, no floor, no shadow plate.
+No text, no logo, no watermark, no QR code, no exclamation marks, no motion lines, no action/emphasis strokes around the characters. Thematic accents that support the story (e.g. music notes) are allowed: none.
+```
