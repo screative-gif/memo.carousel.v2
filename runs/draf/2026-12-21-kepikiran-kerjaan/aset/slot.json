@@ -1,0 +1,49 @@
+{
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-sofa-kepikiran.png",
+   "jenis": "latar",
+   "lebar_px": 1080,
+   "tinggi_px": 1350,
+   "rasio": 0.8,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-tutup-laptop.png",
+   "jenis": "maskot",
+   "lebar_px": 409,
+   "tinggi_px": 560,
+   "rasio": 0.731,
+   "close_up": false
+  },
+  {
+   "slide": 3,
+   "file": "aset/s3-melek-kasur.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 440,
+   "rasio": 2.091,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-tunjuk-kartu.png",
+   "jenis": "maskot",
+   "lebar_px": 367,
+   "tinggi_px": 509,
+   "rasio": 0.72,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-sandar-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 360,
+   "tinggi_px": 550,
+   "rasio": 0.655,
+   "close_up": false
+  }
+ ]
+}

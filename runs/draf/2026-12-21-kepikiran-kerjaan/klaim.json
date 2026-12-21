@@ -1,0 +1,68 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Pada karyawan, tugas yang belum selesai di akhir minggu berhubungan dengan tidur akhir pekan yang lebih terganggu, dan hubungan ini dijelaskan oleh ruminasi afektif (terus kepikiran kerjaan).",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Syrek, Weigelt, Peifer, Antoni",
+        "tahun": 2017,
+        "judul": "Zeigarnik's sleepless nights: How unfinished tasks at the end of the week impair employee sleep on the weekend through rumination",
+        "jenis_sumber": "paper",
+        "url": "https://research.uni-luebeck.de/en/publications/zeigarniks-sleepless-nights-how-unfinished-tasks-at-the-end-of-th/",
+        "dibuka": true,
+        "diakses": "2026-12-21"
+      },
+      "kutipan": "the within-person relationship between unfinished tasks and sleep is mediated by affective rumination",
+      "batas": "Studi buku harian 59 karyawan Jerman, 357 pasang pengamatan Jumat dan Senin selama 12 minggu, laporan diri. Korelasional: tidak membuktikan tugas belum selesai menyebabkan gangguan tidur, dan tidak menguji cara mengatasinya (misalnya rencana).",
+      "replikasi": "Belum ditemukan replikasi langsung. Konsisten dengan meta-analisis Ghibellini & Meier (2025, doi 10.1057/s41599-025-05000-w) bahwa dorongan untuk kembali ke tugas yang terputus (Ovsiankina) bersifat umum, walau keunggulan ingatan tugas belum selesai (Zeigarnik) tidak universal. Slide memakai bahasa hubungan ('makin…, makin…'), bukan sebab-akibat.",
+      "pendukung": ["https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html"]
+    },
+    {
+      "id": "K2",
+      "klaim": "Membuat rencana spesifik untuk tujuan yang belum tercapai menghilangkan pikiran mengganggu dan gangguan kinerja yang biasanya ditimbulkan tujuan itu, walau tujuannya belum dikerjakan.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Masicampo, Baumeister",
+        "tahun": 2011,
+        "judul": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1037/a0024192",
+        "dibuka": true,
+        "diakses": "2026-12-21"
+      },
+      "kutipan": "Once a plan is made, the drive to attain a goal is suspended.",
+      "batas": "Enam studi lab dan daring, kebanyakan mahasiswa (Studi 1: 69 mahasiswa membaca kutipan novel), Studi 5A/5B orang dewasa daring. Mengukur pikiran mengganggu dan kinerja dalam sesi singkat, bukan akhir pekan atau tidur. Rencana tidak mengubah rasa cemas (Studi 5A/5B). Penulis mencatat rencana bisa membuat tujuan terlupa sehingga peluang baru terlewat.",
+      "replikasi": "Belum ditemukan replikasi langsung atau replikasi gagal yang dipublikasikan. Dirujuk sebagai temuan pendahulu oleh McVay & Kane (2013, doi 10.3389/fpsyg.2013.00570). Karena dasar Zeigarnik-nya tidak selalu muncul (Ghibellini & Meier, 2025), slide memakai bahasa hati-hati: 'dalam beberapa eksperimen', 'lebih jarang', tanpa angka efek.",
+      "pendukung": ["https://users.wfu.edu/masicaej/MasicampoBaumeister2011JPSP.pdf", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760067"]
+    },
+    {
+      "id": "K3",
+      "klaim": "Rencana harus sangat spesifik: sekadar mendaftar kemungkinan tindakan tidak menurunkan pikiran mengganggu.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Masicampo, Baumeister",
+        "tahun": 2011,
+        "judul": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1037/a0024192",
+        "dibuka": true,
+        "diakses": "2026-12-21"
+      },
+      "kutipan": "Plans must be highly specific to eliminate thoughts of unfulfilled goals.",
+      "batas": "Dari Studi 5B (77 orang dewasa daring, tugas membaca singkat). Perbandingan rencana spesifik dengan daftar kemungkinan tindakan dalam satu studi; tidak menguji format 'kapan + langkah pertama' secara khusus.",
+      "replikasi": "Lihat K2. Sejalan dengan meta-analisis rencana jika–maka (Sheeran, Listrom, & Gollwitzer, 2025) yang menemukan efek lebih besar untuk rencana berformat spesifik, walau itu menguji pencapaian tujuan, bukan pikiran mengganggu."
+    },
+    {
+      "id": "K4",
+      "klaim": "Memoris bisa membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}
