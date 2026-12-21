@@ -1,0 +1,207 @@
+{
+  "judul_kampanye": "Weekend masih kepikiran kerjaan",
+  "topik": "Tugas belum selesai terus mengganggu pikiran? Cukup buat rencananya",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "latar": "aset/s1-sofa-kepikiran.png",
+      "latar_posisi": "50% 50%",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Udah weekend,\ntapi otak masih\n==di kantor.=="
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "rata": "tengah",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Laptop ditutup,\nlaporannya ikut pulang."
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.15fr 1fr",
+          "tinggi": 560,
+          "kolom": [
+            [
+              {
+                "blok": "teks",
+                "teks": "Jumat sore laporan klien baru setengah jadi. Kamu bilang “lanjut Senin aja”, tapi sepanjang Sabtu laporan itu terus muncul di kepala, bahkan pas lagi makan bareng keluarga."
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s2-tutup-laptop.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "klaim": [
+        "K1"
+      ],
+      "sumber": "Syrek dkk., 2017, Zeigarnik's Sleepless Nights",
+      "isi": [
+        {
+          "blok": "gambar",
+          "src": "aset/s3-melek-kasur.png",
+          "jenis": "maskot",
+          "tinggi": 440
+        },
+        {
+          "blok": "angka_judul",
+          "angka": "59",
+          "ukuran": "s",
+          "judul": "karyawan dicatat tiap Jumat dan Senin."
+        },
+        {
+          "blok": "teks",
+          "teks": "Selama 12 minggu, peneliti melihat bahwa makin banyak tugas yang belum beres di akhir minggu, makin mereka kepikiran kerjaan, dan tidur akhir pekannya ikut terganggu."
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Masicampo & Baumeister, 2011, Consider It Done!",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Kabar baiknya, kamu nggak harus nyelesain tugasnya dulu biar kepala tenang."
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "Cukup bikin\nrencananya."
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "teks",
+          "teks": "Dalam beberapa eksperimen, peserta yang menulis rencana buat tugas yang belum beres jadi lebih jarang terganggu pikiran soal tugas itu, padahal tugasnya sendiri belum dikerjakan."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "klaim": [
+        "K3"
+      ],
+      "sumber": "Masicampo & Baumeister, 2011, Consider It Done!",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Tulis ==kapan== dan\nlangkah pertamanya."
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Rencana kabur",
+            "isi": "“Senin beresin laporan.”"
+          },
+          "kanan": {
+            "label": "Rencana spesifik",
+            "isi": "“Senin jam 9, tulis bagian anggaran.”"
+          }
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.4fr 1fr",
+          "kolom": [
+            [
+              {
+                "blok": "teks",
+                "teks": "Soalnya di studi yang sama, sekadar mendaftar hal yang mungkin dikerjakan nggak bikin pikiran lebih tenang, jadi rencananya memang harus jelas."
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-tunjuk-kartu.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K4"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Jumat sore,\n==tulis dulu rencananya.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Biar nggak lupa, minta Memoris ngingetin kamu lewat WhatsApp sebelum tutup laptop. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kiri",
+          "jam_status": "16.30",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Ingetin aku jam 16.30 bikin rencana buat Senin, ya.",
+              "jam": "13.10"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, jam 16.30 nanti aku ingetin kamu bikin rencana Senin.",
+              "jam": "13.10"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah jam 16.30. Yuk tulis rencana Senin dulu.",
+              "jam": "16.30"
+            }
+          ]
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-sandar-hp.png",
+          "jenis": "maskot",
+          "x": 640,
+          "y": 720,
+          "lebar": 360,
+          "tinggi": 550
+        }
+      ]
+    }
+  ]
+}

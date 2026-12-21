@@ -1,0 +1,37 @@
+{
+ "lulus": true,
+ "gagal": 0,
+ "peringatan": 5,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 2,
+   "pesan": "Slot ilustrasi belum terisi: aset/s2-tutup-laptop.png (409x560 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 3,
+   "pesan": "Slot ilustrasi belum terisi: aset/s3-melek-kasur.png (920x440 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 5,
+   "pesan": "Slot ilustrasi belum terisi: aset/s5-tunjuk-kartu.png (367x509 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 6,
+   "pesan": "Slot ilustrasi belum terisi: aset/s6-sandar-hp.png (360x550 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 1,
+   "pesan": "Slot latar adegan belum terisi: aset/s1-sofa-kepikiran.png."
+  }
+ ]
+}
