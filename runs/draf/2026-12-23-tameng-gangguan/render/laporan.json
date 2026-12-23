@@ -1,0 +1,1374 @@
+{
+ "slides_json": "runs/draf/2026-12-23-tameng-gangguan/slides.json",
+ "slides": [
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Rencana udah rapi,\nterus ada aja\ngangguannya.\nSLOT MASKOT\naset/s1-minta-tolong.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 290.53125,
+     "luber_v": 16,
+     "luber_h": 0,
+     "teks": "Rencana udah rapi,\nterus ada aja\ngangguannya.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 93.12,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "96.8448px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "0.97",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 506.53125,
+     "w": 920,
+     "h": 763.46875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s1-minta-tolong.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s1-minta-tolong.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "1",
+      "closeUp": "0"
+     },
+     "src": "aset/s1-minta-tolong.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": true,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      506.53125,
+      1000,
+      1270.0
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "balon",
+     "x": 600,
+     "y": 640,
+     "w": 380,
+     "h": 129,
+     "luber_v": 32,
+     "luber_h": 0,
+     "teks": "Bisa bantuin bentar, nggak?",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 34,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "42.5px",
+     "data": {
+      "peran": "balon"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 1,
+   "file": "01.jpg",
+   "peran_slide": "cover"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Jam 6 sore,\nrevisinya belum kekirim.\n\nAbis rapat jam 2, kamu janji kirim revisi deck ke Bu Rina jam 4. Tapi jam setengah 4 ada rekan minta tolong bentar, grup chat juga lagi ramai, jadi tahu-tahu udah jam 6.\n\nSLOT MASKOT\naset/s2-lirik-jam.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 299.96875,
+     "w": 920,
+     "h": 166.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Jam 6 sore,\nrevisinya belum kekirim.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 630.03125,
+     "w": 460.9375,
+     "h": 392,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Abis rapat jam 2, kamu janji kirim revisi deck ke Bu Rina jam 4. Tapi jam setengah 4 ada rekan minta tolong bentar, grup chat juga lagi ramai, jadi tahu-tahu udah jam 6.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 580.9375,
+     "y": 506.03125,
+     "w": 419.0625,
+     "h": 640,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-lirik-jam.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s2-lirik-jam.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s2-lirik-jam.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      580.9375,
+      506.03125,
+      1000.0,
+      1146.03125
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 2,
+   "file": "02.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "gelap",
+   "logo": "putih.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata rencana jika–maka bukan cuma buat mulai kerja.\n\nJuga buat\nnangkis gangguan\n\nPeneliti merangkum 94 studi dan nemuin bahwa rencana jika–maka juga bantu tujuan yang lagi kamu kejar tetap aman dari gangguan, bukan cuma bikin kamu mulai.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 128.78125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata rencana jika–maka bukan cuma buat mulai kerja.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 497.59375,
+     "w": 920,
+     "h": 285.59375,
+     "luber_v": 18,
+     "luber_h": 0,
+     "teks": "Juga buat\nnangkis gangguan",
+     "warna": "rgb(218, 255, 149)",
+     "font_px": 142.8,
+     "font_fam": "Dekoratif",
+     "font_berat": "400",
+     "tinggi_baris": "142.8px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "1",
+      "skala": "0.85",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 976,
+     "w": 920,
+     "h": 224,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti merangkum 94 studi dan nemuin bahwa rencana jika–maka juga bantu tujuan yang lagi kamu kejar tetap aman dari gangguan, bukan cuma bikin kamu mulai.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Gollwitzer & Sheeran, 2006, Implementation Intentions and Goal Achievement",
+     "warna": "rgba(255, 255, 255, 0.72)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 3,
+   "file": "03.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siapin jawabannya\nduluan.\nRencana biasa\n“Jam 4 aku kirim revisi.”\nPlus jika–maka\n“Kalau diminta tolong, aku jawab: abis jam 4, ya.”\n\nCaranya, tebak dulu gangguan yang paling mungkin muncul, terus pasangin jawabannya. Rangkuman 21 studi soal cara ini nemuin efek positif, walau ukurannya kecil sampai sedang.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 294.71875,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Siapin jawabannya\nduluan.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "dua-kartu",
+     "x": 80,
+     "y": 492.78125,
+     "w": 920,
+     "h": 324.5,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Rencana biasa\n“Jam 4 aku kirim revisi.”\nPlus jika–maka\n“Kalau diminta tolong, aku jawab: abis jam 4, ya.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "dua-kartu"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 80,
+     "y": 492.78125,
+     "w": 404,
+     "h": 324.5,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Rencana biasa\n“Jam 4 aku kirim revisi.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "panah",
+     "x": 504,
+     "y": 619.03125,
+     "w": 72,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "panah"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 596,
+     "y": 492.78125,
+     "w": 404,
+     "h": 324.5,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Plus jika–maka\n“Kalau diminta tolong, aku jawab: abis jam 4, ya.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 857.28125,
+     "w": 920,
+     "h": 224,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Caranya, tebak dulu gangguan yang paling mungkin muncul, terus pasangin jawabannya. Rangkuman 21 studi soal cara ini nemuin efek positif, walau ukurannya kecil sampai sedang.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Wang dkk., 2021, Meta-Analysis of Mental Contrasting With Implementation Intentions",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 4,
+   "file": "04.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "3\nlangkah bikin\nrencana tameng.\nSLOT MASKOT\naset/s5-pegang-tameng.png\nTebak gangguannya.\nApa yang paling sering bikin rencanamu bubar, misalnya chat grup atau rapat dadakan?\nSiapin satu jawaban.\nContohnya “kalau grup ramai, aku mute sampai revisinya kekirim.”\nGangguan dari dalam juga.\nDalam dua studi lapangan, cara ini juga bantu ngadepin rasa pengen dan pikiran yang ganggu.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 213,
+     "w": 169.5,
+     "h": 240,
+     "luber_v": 90,
+     "luber_h": 0,
+     "teks": "3",
+     "warna": "rgb(170, 66, 249)",
+     "font_px": 300,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "240px",
+     "data": {
+      "peran": "judul"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 293.5,
+     "y": 282.359375,
+     "w": 346.5,
+     "h": 101.28125,
+     "luber_v": 4,
+     "luber_h": 0,
+     "teks": "langkah bikin\nrencana tameng.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 45.82,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "47.6528px",
+     "data": {
+      "peran": "judul",
+      "skala": "0.79",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 680,
+     "y": 176,
+     "w": 320,
+     "h": 314,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s5-pegang-tameng.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s5-pegang-tameng.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s5-pegang-tameng.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      680,
+      176,
+      1000,
+      490
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 530,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Tebak gangguannya.\nApa yang paling sering bikin rencanamu bubar, misalnya chat grup atau rapat dadakan?",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 752.875,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siapin satu jawaban.\nContohnya “kalau grup ramai, aku mute sampai revisinya kekirim.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 975.75,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Gangguan dari dalam juga.\nDalam dua studi lapangan, cara ini juga bantu ngadepin rasa pengen dan pikiran yang ganggu.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Achtziger dkk., 2008, Implementation Intentions and Shielding Goal Striving",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 5,
+   "file": "05.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Biar ada yang nyolek\nsebelum jam 4.\n\nTitip pengingatnya ke Memoris di WhatsApp, biar balik ke revisi tepat waktu. Mulai di memoris.id\n\n15.30\n76\nMemoris.id\nIngetin aku jam 15.30 kirim revisi ke Bu Rina, ya.\n14.10\nSiap, jam 15.30 nanti aku ingetin.\n14.10\nUdah 15.30, waktunya kirim revisi ke Bu Rina.\n15.30",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Biar ada yang nyolek\nsebelum jam 4.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 374.0625,
+     "w": 920,
+     "h": 112,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Titip pengingatnya ke Memoris di WhatsApp, biar balik ke revisi tepat waktu. Mulai di memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "ponsel-wrap",
+     "x": 80,
+     "y": 526.0625,
+     "w": 920,
+     "h": 743.9375,
+     "luber_v": 436,
+     "luber_h": 0,
+     "teks": "15.30\n76\nMemoris.id\nIngetin aku jam 15.30 kirim revisi ke Bu Rina, ya.\n14.10\nSiap, jam 15.30 nanti aku ingetin.\n14.10\nUdah 15.30, waktunya kirim revisi ke Bu Rina.\n15.30",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel-wrap"
+     }
+    },
+    {
+     "peran": "ponsel",
+     "x": 441.0625,
+     "y": 526.0625,
+     "w": 558.9375,
+     "h": 1180,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "15.30\n76\nMemoris.id\nIngetin aku jam 15.30 kirim revisi ke Bu Rina, ya.\n14.10\nSiap, jam 15.30 nanti aku ingetin.\n14.10\nUdah 15.30, waktunya kirim revisi ke Bu Rina.\n15.30",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel",
+      "potong": "1"
+     }
+    },
+    {
+     "peran": "wa-head",
+     "x": 462.0625,
+     "y": 613.0625,
+     "w": 516.9375,
+     "h": 86,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "76\nMemoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "wa-head"
+     }
+    },
+    {
+     "peran": "avatar",
+     "x": 537.515625,
+     "y": 624.5625,
+     "w": 58,
+     "h": 58,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "avatar",
+      "avatar": "asli"
+     }
+    },
+    {
+     "peran": "obrolan",
+     "x": 462.0625,
+     "y": 699.0625,
+     "w": 516.9375,
+     "h": 878,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ingetin aku jam 15.30 kirim revisi ke Bu Rina, ya.\n14.10\nSiap, jam 15.30 nanti aku ingetin.\n14.10\nUdah 15.30, waktunya kirim revisi ke Bu Rina.\n15.30",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "obrolan"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 578.65625,
+     "y": 745.0625,
+     "w": 378.34375,
+     "h": 127.59375,
+     "luber_v": 0,
+     "luber_h": 7,
+     "teks": "Ingetin aku jam 15.30 kirim revisi ke Bu Rina, ya.\n14.10",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "user"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 871.640625,
+     "y": 848.65625,
+     "w": 67.359375,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "14.10",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "1"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 484.0625,
+     "y": 898.65625,
+     "w": 378.34375,
+     "h": 103.59375,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siap, jam 15.30 nanti aku ingetin.\n14.10",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 804.609375,
+     "y": 961.453125,
+     "w": 39.796875,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "14.10",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 484.0625,
+     "y": 1028.25,
+     "w": 378.34375,
+     "h": 127.59375,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Udah 15.30, waktunya kirim revisi ke Bu Rina.\n15.30",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 800.3125,
+     "y": 1131.84375,
+     "w": 44.09375,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "15.30",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "ketik",
+     "x": 462.0625,
+     "y": 1577.0625,
+     "w": 516.9375,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ketik"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 760,
+     "w": 380,
+     "h": 510,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s6-tunjuk-hp.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s6-tunjuk-hp.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s6-tunjuk-hp.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      760,
+      460,
+      1270
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 6,
+   "file": "06.jpg",
+   "peran_slide": "cta"
+  }
+ ],
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-minta-tolong.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 763,
+   "rasio": 1.205,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-lirik-jam.png",
+   "jenis": "maskot",
+   "lebar_px": 419,
+   "tinggi_px": 640,
+   "rasio": 0.655,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-pegang-tameng.png",
+   "jenis": "maskot",
+   "lebar_px": 320,
+   "tinggi_px": 314,
+   "rasio": 1.019,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-tunjuk-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 380,
+   "tinggi_px": 510,
+   "rasio": 0.745,
+   "close_up": false
+  }
+ ]
+}

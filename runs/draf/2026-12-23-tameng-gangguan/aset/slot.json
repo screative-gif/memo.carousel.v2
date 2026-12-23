@@ -1,0 +1,40 @@
+{
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-minta-tolong.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 763,
+   "rasio": 1.205,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-lirik-jam.png",
+   "jenis": "maskot",
+   "lebar_px": 419,
+   "tinggi_px": 640,
+   "rasio": 0.655,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-pegang-tameng.png",
+   "jenis": "maskot",
+   "lebar_px": 320,
+   "tinggi_px": 314,
+   "rasio": 1.019,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-tunjuk-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 380,
+   "tinggi_px": 510,
+   "rasio": 0.745,
+   "close_up": false
+  }
+ ]
+}

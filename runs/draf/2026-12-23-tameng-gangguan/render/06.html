@@ -1,0 +1,167 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><style>/* Token desain Memoris. Ubah nilai di sini, jangan di slides.json.
+   Setiap angka di bawah berkaitan dengan aturan di brand/visual.md (ID aturan di komentar). */
+@font-face { font-family: "Poppins"; font-weight: 700; src: url("file:///home/claude/memo.carousel.v2/brand/aset/font/Poppins-Bold.ttf"); }
+@font-face { font-family: "Inter"; font-weight: 100 900; src: url("file:///home/claude/memo.carousel.v2/brand/aset/font/Inter.ttf"); }
+@font-face { font-family: "Dekoratif"; src: url("file:///home/claude/memo.carousel.v2/brand/aset/font/CaveatBrush.woff2"); }   /* V-06: hanya judul sampul */
+@font-face { font-family: "Playfair"; font-style: italic; src: url("file:///home/claude/memo.carousel.v2/brand/aset/font/PlayfairDisplay-Italic.ttf"); }
+
+:root {
+  --ungu: #AA42F9;          /* V-04 warna sorotan */
+  --ungu-tua: #2D0867;
+  --lavender: #EFE7FF;
+  --lime: #DAFF95;          /* aksen di latar gelap */
+  --hitam: #111111;
+  --teks: #222222;
+  --tepi: 80px;             /* V-01 zona aman kiri, kanan, bawah */
+  --atas-isi: 176px;        /* konten mulai di bawah garis header */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #fff; }
+body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--teks); }
+.tema-terang   { background: url("file:///home/claude/memo.carousel.v2/brand/aset/tekstur/kertas.png") center / cover, #ffffff; }                       /* V-02 */
+.tema-lavender { background: url("file:///home/claude/memo.carousel.v2/brand/aset/tekstur/kertas.png") center / cover, var(--lavender); background-blend-mode: multiply; }
+.tema-gelap    { background: linear-gradient(172deg, #6A1EBF 0%, #4A12A0 48%, var(--ungu-tua) 100%); color: #EDE6FF; }
+
+/* Header: logo kiri atas, kapsul memoris.id kanan atas, garis tipis (V-03, L-01) */
+.header { position: absolute; top: 48px; left: var(--tepi); right: var(--tepi); height: 64px;
+          display: flex; align-items: center; justify-content: space-between; }
+.header .logo { height: 40px; width: auto; }
+.kapsul { font: 700 26px/1 "Poppins"; color: #fff; background: var(--ungu); padding: 11px 24px 10px; border-radius: 999px; }
+.tema-gelap .kapsul { background: rgba(255,255,255,.16); }
+.garis { position: absolute; top: 136px; left: var(--tepi); right: var(--tepi); height: 2px; background: rgba(0,0,0,.10); }
+.tema-gelap .garis { background: rgba(255,255,255,.18); }
+
+/* Area konten */
+.isi { position: absolute; top: var(--atas-isi); left: var(--tepi); right: var(--tepi); bottom: var(--tepi);
+       display: flex; flex-direction: column; gap: 40px; }
+.ada-sumber .isi { bottom: 150px; }
+.rata-tengah .isi { justify-content: center; }
+.rata-bawah .isi { justify-content: flex-end; }
+.dorong { flex: 1 1 0; min-height: 0; }
+
+/* Footer sumber: satu baris kecil, tidak boleh terpotong (C-08, V-10) */
+.sumber { position: absolute; left: var(--tepi); right: var(--tepi); bottom: var(--tepi);
+          border-top: 2px solid rgba(0,0,0,.10); padding-top: 16px;
+          font: 400 21px/1.3 "Inter"; letter-spacing: .005em; color: #555; white-space: nowrap; overflow: hidden; }
+.tema-gelap .sumber { color: rgba(255,255,255,.72); border-color: rgba(255,255,255,.18); }
+
+/* Tipografi (V-05, V-06) */
+.judul { font-family: "Poppins"; font-weight: 700; line-height: 1.04; letter-spacing: -0.025em; color: var(--hitam); }
+.tema-gelap .judul { color: #fff; }
+.judul.xl { font-size: 132px; line-height: .98; } .judul.l { font-size: 96px; } .judul.m { font-size: 76px; } .judul.s { font-size: 58px; }
+.teks { font-family: "Inter"; font-weight: 400; font-size: 40px; line-height: 1.4; letter-spacing: .005em; }   /* V-26: minimal 38 px */
+.teks.besar { font-size: 46px; } .teks.kecil { font-size: 38px; }
+.teks.tengah, .judul.tengah { text-align: center; }
+.teks b, .teks strong { font-weight: 700; }
+.sorot { color: #fff; padding: 0 .14em; border-radius: 0;   /* V-04: siku-siku, tidak membulat */
+         -webkit-box-decoration-break: clone; box-decoration-break: clone;
+         /* blok hanya setinggi huruf supaya tidak menimpa baris di atasnya */
+         background: linear-gradient(var(--ungu), var(--ungu)) 0 62% / 100% 1.02em no-repeat; }
+.aksen { font-family: "Playfair"; font-style: italic; font-weight: 400; color: var(--ungu); letter-spacing: -0.01em; }
+.tema-gelap .aksen { color: var(--lime); }
+.judul .aksen { font-size: 1.06em; }
+.judul.dekoratif { font-family: "Dekoratif"; font-weight: 400; letter-spacing: 0; line-height: 1.0; font-size: 1.3em; }
+.judul.xl.dekoratif { font-size: 168px; } .judul.l.dekoratif { font-size: 128px; } .judul.m.dekoratif { font-size: 100px; } .judul.s.dekoratif { font-size: 76px; }
+.judul.warna-biru { color: #1F6FEB; } .judul.warna-lime { color: var(--lime); } .judul.warna-putih { color: #fff; } .judul.warna-ungu { color: var(--ungu); } .judul.warna-hitam { color: var(--hitam); }
+
+/* Gambar dan ilustrasi (M-*, V-07) */
+.gambar { display: flex; min-height: 0; }
+.gambar.isi-sisa { flex: 1 1 0; }
+.gambar img { width: 100%; height: 100%; object-fit: contain; }
+.tumpuk { position: absolute; }
+.tumpuk img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Baris dua kolom */
+.baris { display: grid; gap: 40px; align-items: center; min-height: 0; }
+.baris.isi-sisa { flex: 1 1 0; }
+.baris > .kolom { display: flex; flex-direction: column; gap: 32px; min-height: 0; height: 100%; justify-content: center; }
+
+/* Dua kartu + panah: kartu sama besar, panah di tengah kedua sumbu (V-08) */
+.dua-kartu { display: grid; grid-template-columns: 1fr 72px 1fr; gap: 20px; align-items: stretch; }
+.kartu { border-radius: 28px; padding: 40px 36px; background: #F0E9F9; display: flex; flex-direction: column; gap: 14px; justify-content: center; }
+.kartu.kanan { background: #E2D1FE; }
+.kartu .label { font: 400 30px/1.3 "Inter"; color: #333; }
+.kartu .isi-kartu { font: 700 42px/1.14 "Poppins"; letter-spacing: -0.02em; color: var(--hitam); }
+.panah { align-self: center; justify-self: center; width: 72px; height: 72px; border-radius: 50%; background: #6A1EBF;
+         display: flex; align-items: center; justify-content: center; }
+.panah svg { width: 36px; height: 36px; }
+
+/* Daftar checklist */
+.angka-judul { display: grid; grid-template-columns: auto 1fr; gap: 44px; align-items: center; }
+.angka-judul .angka { font: 700 300px/.8 "Poppins"; color: var(--ungu); letter-spacing: -0.04em; }
+.daftar { display: flex; flex-direction: column; }
+.butir { display: grid; grid-template-columns: 44px 1fr; gap: 24px; padding: 30px 0; border-top: 2px solid rgba(0,0,0,.10); }
+.butir .cek { width: 40px; height: 40px; border-radius: 8px; background: #1E9E6A; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.butir .cek svg { width: 26px; height: 26px; }
+.butir .j { font: 700 40px/1.25 "Inter"; color: var(--hitam); }
+.butir .d { font: 400 38px/1.38 "Inter"; letter-spacing: .005em; margin-top: 6px; }
+.tema-gelap .butir .j { color: #fff; }
+.tema-gelap .butir { border-color: rgba(255,255,255,.18); }
+
+/* Ponsel WhatsApp iOS (brand/cta.md). Acuan: brand/contoh/A-benar-cta-proposal.png */
+.ponsel-wrap { display: flex; min-height: 0; }
+.ponsel-wrap.potong { overflow: visible; align-items: flex-start; }
+.ponsel { flex: none; aspect-ratio: 9 / 19; height: 100%; max-width: 100%; border-radius: 76px; padding: 9px;
+          background: linear-gradient(135deg, #f7f7f9 0%, #b9b9bf 22%, #ececef 48%, #a9a9b0 78%, #e6e6ea 100%);
+          box-shadow: 0 26px 60px rgba(20,0,60,.32); }
+.potong .ponsel { height: var(--tinggi-ponsel, 1180px); }
+.bezel { width: 100%; height: 100%; border-radius: 67px; background: #0d0d0f; padding: 12px; }
+.layar { width: 100%; height: 100%; border-radius: 56px; overflow: hidden; display: flex; flex-direction: column; background: #F4F1EC; position: relative; }
+.status { height: 66px; flex: none; background: #F7F6F4; display: flex; align-items: center; justify-content: space-between; padding: 6px 40px 0 52px;
+          font: 600 25px/1 "Inter"; color: #111; }
+.status .pulau { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); width: 128px; height: 38px; border-radius: 20px; background: #0d0d0f; }
+.status .ikon { display: flex; gap: 8px; align-items: center; }
+.status svg { height: 20px; }
+.wa-head { flex: none; height: 86px; background: #F7F6F4; display: flex; align-items: center; gap: 12px; padding: 0 20px 4px 16px; border-bottom: 1px solid #e2e0dc; }
+.wa-head .kembali { display: flex; align-items: center; gap: 2px; font: 400 25px/1 "Inter"; color: #111; }
+.wa-head .kembali svg { height: 30px; }
+.wa-head .avatar { width: 58px; height: 58px; border-radius: 50%; background: #fff; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; overflow: hidden; flex: none; }
+.wa-head .avatar img { width: 74%; height: 74%; object-fit: contain; }
+.wa-head .avatar.hilang { background: #E2D1FE; border: 2px dashed #AA42F9; }
+.wa-head .nama { font: 600 27px/1.1 "Inter"; color: #111; flex: 1; }
+.wa-head .telp { width: 78px; height: 50px; border-radius: 25px; border: 1.5px solid #cfcdc8; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.wa-head .telp svg { height: 24px; }
+.obrolan { flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;
+           gap: 26px;                 /* ±0,75 tinggi baris antarpesan */
+           padding: 46px 22px 22px;   /* pesan pertama ±1,25 baris di bawah header */
+           background: url("file:///home/claude/memo.carousel.v2/brand/aset/tekstur/wa-doodle.png") center top / cover, #F4F1EC; }
+.gelembung { position: relative; max-width: 80%; padding: 12px 18px 10px; border-radius: 20px; font: 400 30px/1.36 "Inter"; color: #111;
+             box-shadow: 0 1px 1.5px rgba(0,0,0,.10); }
+.gelembung.user { align-self: flex-end; background: #D9FDD3; border-bottom-right-radius: 6px; }
+.gelembung.memoris { align-self: flex-start; background: #fff; border-bottom-left-radius: 6px; }
+.gelembung.user::after, .gelembung.memoris::after { content: ""; position: absolute; bottom: 0; width: 14px; height: 16px; }
+.gelembung.user::after { right: -7px; background: radial-gradient(circle at 100% 0, transparent 13px, #D9FDD3 14px); }
+.gelembung.memoris::after { left: -7px; background: radial-gradient(circle at 0 0, transparent 13px, #fff 14px); }
+.gelembung .meta { float: right; margin: 10px 0 -4px 14px; display: inline-flex; align-items: center; gap: 4px; font-size: 18px; color: #5f5f5f;   /* V-19 ≥4,5:1 di hijau & putih */ line-height: 1; }
+.gelembung .meta svg { height: 15px; }
+.ketik { flex: none; display: flex; align-items: center; gap: 18px; padding: 14px 22px 8px; background: #F7F6F4; }
+.ketik svg { height: 34px; flex: none; }
+.ketik .kolom-ketik { flex: 1; height: 50px; border-radius: 25px; background: #fff; border: 1.5px solid #dcdad6; display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; }
+.ketik .kolom-ketik svg { height: 28px; }
+.indikator { flex: none; height: 36px; background: #F7F6F4; display: flex; justify-content: center; align-items: center; }
+.indikator span { width: 160px; height: 6px; border-radius: 3px; background: #111; }
+
+/* Sampul adegan penuh dan balon dialog (brand/sampul.md) */
+.latar-penuh { position: absolute; inset: 0; z-index: 0; }
+.latar-penuh img { width: 100%; height: 100%; object-fit: cover; }
+.slide > .header, .slide > .garis, .slide > .isi, .slide > .sumber, .slide > .tumpuk, .slide > .balon { z-index: 1; }
+.ada-latar .garis { background: rgba(0,0,0,.14); }
+.balon { position: absolute; background: #fff; color: var(--hitam); border-radius: 30px; padding: 22px 28px; font: 700 34px/1.25 "Poppins";
+         letter-spacing: -0.01em; box-shadow: 0 8px 24px rgba(30,0,60,.18); }
+.balon::after { content: ""; position: absolute; width: 0; height: 0; border: 18px solid transparent; }
+.balon.ekor-bawah-kiri::after { left: 48px; bottom: -32px; border-top-color: #fff; border-left-color: #fff; }
+.balon.ekor-bawah-kanan::after { right: 48px; bottom: -32px; border-top-color: #fff; border-right-color: #fff; }
+.balon.ekor-kiri::after { left: -32px; top: 30px; border-right-color: #fff; border-top-color: #fff; }
+.balon.ekor-kanan::after { right: -32px; top: 30px; border-left-color: #fff; border-top-color: #fff; }
+/* Papan yang dipegang maskot (judul dalam adegan): putih, garis ungu, teks ungu tebal, boleh sedikit miring */
+.balon.papan { border-radius: 26px; border: 5px solid var(--ungu); color: var(--ungu); font-size: 64px; line-height: 1.08; text-align: center; padding: 36px 40px; box-shadow: 0 10px 26px rgba(30,0,60,.16); }
+.balon.papan::after { display: none; }
+
+/* Slot ilustrasi (draf sebelum Codex mengisi gambar, workflow/dua-mesin.md) */
+.slot { width: 100%; height: 100%; border: 4px dashed #AA42F9; border-radius: 24px; background: rgba(170,66,249,.08);
+        display: flex; align-items: center; justify-content: center; text-align: center; }
+.slot span { font: 600 26px/1.4 "Inter"; color: #6A1EBF; padding: 16px; }
+.latar-penuh .slot { border-radius: 0; border-width: 8px; background: #E9DDFB; }
+</style></head><body><div class="slide tema-terang" data-tema="terang" data-logo="ungu.svg"><div class="header" data-peran="header"><img class="logo" src="file:///home/claude/memo.carousel.v2/brand/aset/logo/ungu.svg" data-peran="logo"><span class="kapsul" data-peran="kapsul">memoris.id</span></div><div class="garis"></div><div class="isi" data-peran="isi"><h1 class="judul m" data-peran="judul" data-dekoratif="0">Biar ada yang <span class="sorot">nyolek</span><br>sebelum jam 4.</h1><p class="teks " data-peran="teks">Titip pengingatnya ke Memoris di WhatsApp, biar balik ke revisi tepat waktu. Mulai di <b>memoris.id</b></p><div class="ponsel-wrap isi-sisa potong" data-peran="ponsel-wrap" style="--tinggi-ponsel:1180px;justify-content:flex-end"><div class="ponsel" data-peran="ponsel" data-potong="1"><div class="bezel"><div class="layar"><div class="status"><span>15.30</span><span class="pulau"></span><span class="ikon"><svg viewBox="0 0 22 14"><rect x="0" y="9" width="4" height="5" rx="1"/><rect x="6" y="6" width="4" height="8" rx="1"/><rect x="12" y="3" width="4" height="11" rx="1"/><rect x="18" y="0" width="4" height="14" rx="1"/></svg><svg viewBox="0 0 20 14"><path d="M10 13l3-3.5a4.5 4.5 0 00-6 0zM3.5 6.5a9 9 0 0113 0l-2 2a6 6 0 00-9 0zM0.5 3.5a13.5 13.5 0 0119 0l-1.6 1.7a11 11 0 00-15.8 0z"/></svg><svg viewBox="0 0 30 14"><rect x="0.8" y="0.8" width="25" height="12.4" rx="3.5" fill="none" stroke="#111" stroke-width="1.3"/><rect x="3" y="3" width="20.5" height="8" rx="2"/><rect x="27.3" y="4.5" width="2" height="5" rx="1"/></svg></span></div><div class="wa-head" data-peran="wa-head"><span class="kembali"><svg viewBox="0 0 14 24"><path d="M12 2L2 12l10 10" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/></svg>76</span><div class="avatar" data-peran="avatar" data-avatar="asli"><img src="file:///home/claude/memo.carousel.v2/brand/aset/logo/avatar.png"></div><div class="nama">Memoris.id</div><div class="telp"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 8" style="height:9px"><path d="M1 1l5 5 5-5" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="obrolan" data-peran="obrolan"><div class="gelembung user" data-peran="gelembung" data-dari="user">Ingetin aku jam 15.30 kirim revisi ke Bu Rina, ya.<span class="meta" data-peran="meta" data-centang="1">14.10<svg viewBox="0 0 22 14"><path d="M1 7.5l4 4L13 2.5M8 11.5L17 2.5" fill="none" stroke="#3FA9F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="gelembung memoris" data-peran="gelembung" data-dari="memoris">Siap, jam 15.30 nanti aku ingetin.<span class="meta" data-peran="meta" data-centang="0">14.10</span></div><div class="gelembung memoris" data-peran="gelembung" data-dari="memoris">Udah 15.30, waktunya kirim revisi ke Bu Rina.<span class="meta" data-peran="meta" data-centang="0">15.30</span></div></div><div class="ketik" data-peran="ketik"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><div class="kolom-ketik"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-8-8h8v8zM20 12c-5 0-8 3-8 8" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><svg viewBox="0 0 26 22"><path d="M3 6h5l2-3h6l2 3h5v13H3z" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="12" r="4" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 20 26"><rect x="6" y="2" width="8" height="14" rx="4" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 12a8 8 0 0016 0M10 20v4" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="indikator"><span></span></div></div></div></div></div></div><div class="tumpuk" style="left:80px;top:760px;width:380px;height:510px"><div class="slot" data-peran="gambar" data-slot="1" data-jenis="maskot" data-src="aset/s6-tunjuk-hp.png" data-pos="50% 50%" data-cermin="0" data-boleh-tumpuk="0" data-close-up="0"><span>SLOT MASKOT<br>aset/s6-tunjuk-hp.png</span></div></div></div></body></html>

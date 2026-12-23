@@ -1,0 +1,229 @@
+{
+  "judul_kampanye": "Rencana jika–maka buat gangguan",
+  "topik": "Rumus kalau-maka buat menangkis gangguan saat rencana kerja sudah jalan",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "lavender",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Rencana udah rapi,\nterus ==ada aja==\ngangguannya."
+        },
+        {
+          "blok": "gambar",
+          "src": "aset/s1-minta-tolong.png",
+          "jenis": "maskot",
+          "rata_v": "bawah",
+          "boleh_tumpuk": true
+        }
+      ],
+      "balon": [
+        {
+          "teks": "Bisa bantuin bentar, nggak?",
+          "x": 600,
+          "y": 640,
+          "lebar": 380,
+          "ekor": "bawah-kanan"
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "rata": "tengah",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Jam 6 sore,\nrevisinya _belum kekirim._"
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.1fr 1fr",
+          "tinggi": 640,
+          "kolom": [
+            [
+              {
+                "blok": "teks",
+                "teks": "Abis rapat jam 2, kamu janji kirim revisi deck ke Bu Rina jam 4. Tapi jam setengah 4 ada rekan minta tolong bentar, grup chat juga lagi ramai, jadi tahu-tahu udah jam 6."
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s2-lirik-jam.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": [
+        "K1"
+      ],
+      "sumber": "Gollwitzer & Sheeran, 2006, Implementation Intentions and Goal Achievement",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Ternyata rencana jika–maka bukan cuma buat mulai kerja."
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "Juga buat\nnangkis gangguan"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "teks",
+          "teks": "Peneliti merangkum 94 studi dan nemuin bahwa rencana jika–maka juga bantu tujuan yang lagi kamu kejar tetap aman dari gangguan, bukan cuma bikin kamu mulai."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "klaim": [
+        "K3"
+      ],
+      "sumber": "Wang dkk., 2021, Meta-Analysis of Mental Contrasting With Implementation Intentions",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Siapin ==jawabannya==\nduluan."
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Rencana biasa",
+            "isi": "“Jam 4 aku kirim revisi.”"
+          },
+          "kanan": {
+            "label": "Plus jika–maka",
+            "isi": "“Kalau diminta tolong, aku jawab: abis jam 4, ya.”"
+          }
+        },
+        {
+          "blok": "teks",
+          "teks": "Caranya, tebak dulu gangguan yang paling mungkin muncul, terus pasangin jawabannya. Rangkuman 21 studi soal cara ini nemuin efek positif, walau ukurannya kecil sampai sedang."
+        }
+      ],
+      "rata": "tengah"
+    },
+    {
+      "tema": "lavender",
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Achtziger dkk., 2008, Implementation Intentions and Shielding Goal Striving",
+      "isi": [
+        {
+          "blok": "baris",
+          "rasio": "1.75fr 1fr",
+          "tinggi": 314,
+          "kolom": [
+            [
+              {
+                "blok": "angka_judul",
+                "angka": "3",
+                "ukuran": "s",
+                "judul": "langkah bikin\n_rencana tameng._"
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-pegang-tameng.png",
+                "jenis": "maskot",
+                "rata": "kanan"
+              }
+            ]
+          ]
+        },
+        {
+          "blok": "daftar",
+          "butir": [
+            {
+              "judul": "Tebak gangguannya.",
+              "isi": "Apa yang paling sering bikin rencanamu bubar, misalnya chat grup atau rapat dadakan?"
+            },
+            {
+              "judul": "Siapin satu jawaban.",
+              "isi": "Contohnya “kalau grup ramai, aku mute sampai revisinya kekirim.”"
+            },
+            {
+              "judul": "Gangguan dari dalam juga.",
+              "isi": "Dalam dua studi lapangan, cara ini juga bantu ngadepin rasa pengen dan pikiran yang ganggu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K4"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Biar ada yang ==nyolek==\nsebelum jam 4."
+        },
+        {
+          "blok": "teks",
+          "teks": "Titip pengingatnya ke Memoris di WhatsApp, biar balik ke revisi tepat waktu. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kanan",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Ingetin aku jam 15.30 kirim revisi ke Bu Rina, ya.",
+              "jam": "14.10"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, jam 15.30 nanti aku ingetin.",
+              "jam": "14.10"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah 15.30, waktunya kirim revisi ke Bu Rina.",
+              "jam": "15.30"
+            }
+          ],
+          "jam_status": "15.30"
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-tunjuk-hp.png",
+          "jenis": "maskot",
+          "x": 80,
+          "y": 760,
+          "lebar": 380,
+          "tinggi": 510
+        }
+      ]
+    }
+  ]
+}
