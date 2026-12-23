@@ -1,0 +1,31 @@
+{
+ "lulus": true,
+ "gagal": 0,
+ "peringatan": 4,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 1,
+   "pesan": "Slot ilustrasi belum terisi: aset/s1-minta-tolong.png (920x763 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 2,
+   "pesan": "Slot ilustrasi belum terisi: aset/s2-lirik-jam.png (419x640 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 5,
+   "pesan": "Slot ilustrasi belum terisi: aset/s5-pegang-tameng.png (320x314 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 6,
+   "pesan": "Slot ilustrasi belum terisi: aset/s6-tunjuk-hp.png (380x510 px)."
+  }
+ ]
+}

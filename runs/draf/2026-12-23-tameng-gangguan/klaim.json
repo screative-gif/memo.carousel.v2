@@ -1,0 +1,69 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam meta-analisis 94 uji independen, implementation intention (rencana jika–maka) berpengaruh positif sedang-ke-besar pada pencapaian tujuan dan efektif untuk beberapa masalah pengaturan diri, termasuk melindungi tujuan yang sedang dikejar dari pengaruh yang tidak diinginkan.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Gollwitzer, Sheeran",
+        "tahun": 2006,
+        "judul": "Implementation intentions and goal achievement: A meta-analysis of effects and processes",
+        "jenis_sumber": "meta-analisis",
+        "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+        "dibuka": true,
+        "diakses": "2026-12-23"
+      },
+      "kutipan": "the shielding of ongoing goal pursuit from unwanted influences",
+      "batas": "Gabungan 94 uji lab dan lapangan di berbagai bidang (akademik, kesehatan, dll.), bukan khusus kantor. Ukuran efek rata-rata (d = .65) untuk pencapaian tujuan secara umum, bukan jaminan untuk setiap orang atau setiap jenis gangguan. Abstrak tidak merinci besar efek khusus untuk perlindungan dari gangguan, jadi slide tidak menyebut angka.",
+      "replikasi": "Diperbarui meta-analisis yang lebih besar, Sheeran, Listrom & Gollwitzer (2025, 642 uji, doi 10.1080/10463283.2024.2334563; dibuka di draf 18 Des, tidak dibuka ulang di sesi ini) dengan efek positif. Meta-analisis MCII (Wang dkk., 2021, dibuka sesi ini) mencatat bias publikasi sehingga efek sebenarnya bisa lebih kecil. Slide memakai 'bantu', tanpa angka.",
+      "pendukung": ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f"]
+    },
+    {
+      "id": "K2",
+      "klaim": "Dalam dua eksperimen lapangan, rencana jika–maka yang diarahkan untuk mengendalikan keadaan batin yang mengganggu (keinginan, pikiran, dan perasaan yang mengganggu) membantu melindungi pengejaran tujuan.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Achtziger, Gollwitzer, Sheeran",
+        "tahun": 2008,
+        "judul": "Implementation intentions and shielding goal striving from unwanted thoughts and feelings",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1177/0146167207311201",
+        "dibuka": true,
+        "diakses": "2026-12-23"
+      },
+      "kutipan": "goal shielding was supported by implementation intentions geared at controlling potentially interfering inner states",
+      "batas": "Dua eksperimen lapangan saja: diet (keinginan ngemil) dan target olahraga (pikiran, perasaan, kondisi fisik yang mengganggu). Bukan di kantor dan bukan tentang gangguan dari orang lain. Tidak membuktikan efek untuk semua jenis gangguan batin.",
+      "replikasi": "Kategori 'shielding' didukung secara umum oleh meta-analisis Gollwitzer & Sheeran (2006, K1). Replikasi langsung dua studi ini tidak dicari mendalam di sesi ini, jadi slide memakai bahasa hati-hati 'dalam dua studi lapangan' dan 'bisa bantu'.",
+      "pendukung": ["https://kops.uni-konstanz.de/entities/publication/d0fc1e46-88ea-4c26-a413-2d435d02964f/full"]
+    },
+    {
+      "id": "K3",
+      "klaim": "Meta-analisis 21 studi (24 ukuran efek, 15.907 peserta) menemukan mental contrasting with implementation intentions (MCII: kenali hambatan, lalu rencana 'kalau hambatan muncul, maka aku…') efektif untuk pencapaian tujuan dengan efek kecil-ke-sedang.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Wang, Wang, Gai",
+        "tahun": 2021,
+        "judul": "A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment",
+        "jenis_sumber": "meta-analisis",
+        "url": "https://doi.org/10.3389/fpsyg.2021.565202",
+        "dibuka": true,
+        "diakses": "2026-12-23"
+      },
+      "kutipan": "MCII to be effective for goal attainment with a small to medium effect size (g = 0.336)",
+      "batas": "Efek kecil-ke-sedang (g = 0,336), dan penulis menyebut ada bias publikasi sehingga efek sebenarnya bisa lebih kecil. Peserta anak, mahasiswa, dan orang dewasa; tidak ada studi khusus tempat kerja. Moderator hanya dari sedikit studi.",
+      "replikasi": "Ini sendiri meta-analisis. Bias publikasi tercatat oleh penulisnya, jadi slide menulis 'kecil sampai sedang' tanpa angka dan tanpa kata 'terbukti'.",
+      "pendukung": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892"]
+    },
+    {
+      "id": "K4",
+      "klaim": "Memoris bisa membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}
