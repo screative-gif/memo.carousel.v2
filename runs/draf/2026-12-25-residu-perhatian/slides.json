@@ -1,0 +1,215 @@
+{
+  "judul_kampanye": "Residu perhatian",
+  "topik": "Residu perhatian: kenapa pindah tugas bikin kerja berikutnya lambat",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "latar": "aset/s1-rapat-ketinggalan.png",
+      "latar_posisi": "50% 50%",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Udah pindah tugas,\ntapi fokusnya\n==ketinggalan.=="
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Ditanya pendapat,\nmalah ==blank.=="
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.1fr 1fr",
+          "tinggi": 840,
+          "kolom": [
+            [
+              {
+                "blok": "teks",
+                "teks": "Jam 10.55 kamu masih revisi anggaran Q1 yang baru setengah jadi, terus jam 11 harus masuk rapat evaluasi proyek. Sepanjang rapat kepalamu masih ngitung baris yang belum beres, makanya pas ditanya kamu cuma bisa senyum."
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s2-ditanya-blank.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": [
+        "K1"
+      ],
+      "sumber": "Leroy, 2009, Why Is It So Hard to Do My Work?",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Kejadian ini ada namanya, lho."
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "Residu\nperhatian"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "teks",
+          "teks": "Dalam dua eksperimennya, Sophie Leroy menemukan bahwa waktu kita pindah dari tugas yang belum selesai, sebagian perhatian masih nyangkut di tugas lama, jadi kerja di tugas berikutnya bisa kurang maksimal."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "rata": "tengah",
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Leroy & Glomb, 2018, Tasks Interrupted",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Sebelum pindah,\ntulis ==catatan balik.=="
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Langsung cabut",
+            "isi": "Laptop ditutup, kepala masih ngitung anggaran."
+          },
+          "kanan": {
+            "label": "Catat 1 menit",
+            "isi": "“Lanjut baris 14, tinggal cek ongkos vendor.”"
+          }
+        },
+        {
+          "blok": "teks",
+          "teks": "Leroy dan Glomb menyebutnya ready-to-resume plan. Dalam studi mereka, catatan singkat ini bikin residu perhatian berkurang, dan kerja di tugas yang baru nggak ikut turun."
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "klaim": [
+        "K2"
+      ],
+      "sumber": "Leroy & Glomb, 2018, Tasks Interrupted",
+      "isi": [
+        {
+          "blok": "angka_judul",
+          "angka": "3",
+          "ukuran": "m",
+          "judul": "yang perlu _dicatat._"
+        },
+        {
+          "blok": "baris",
+          "rasio": "1.2fr 1fr",
+          "tinggi": 700,
+          "kolom": [
+            [
+              {
+                "blok": "daftar",
+                "butir": [
+                  {
+                    "judul": "Sampai mana.",
+                    "isi": "Baris atau langkah terakhir yang kamu kerjain."
+                  },
+                  {
+                    "judul": "Yang masih ganjel.",
+                    "isi": "Bagian yang belum beres, kayak ongkos vendor."
+                  },
+                  {
+                    "judul": "Yang ditunda.",
+                    "isi": "Hal yang sengaja kamu tinggal buat nanti."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-tulis-catatan.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K3"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Titip catatannya,\n==fokus ke rapat.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Kirim ke Memoris lewat WhatsApp, nanti dia ingetin pas waktunya balik. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kiri",
+          "jam_status": "13.00",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Catat: anggaran Q1 lanjut baris 14. Ingetin jam 13.00, ya.",
+              "jam": "10.56"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, udah aku catat. Nanti jam 13.00 aku ingetin.",
+              "jam": "10.56"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah jam 13.00. Lanjut anggaran Q1 dari baris 14.",
+              "jam": "13.00"
+            }
+          ]
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-tunjuk-hp.png",
+          "jenis": "maskot",
+          "x": 640,
+          "y": 720,
+          "lebar": 360,
+          "tinggi": 550
+        }
+      ]
+    }
+  ]
+}

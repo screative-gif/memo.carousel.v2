@@ -1,0 +1,40 @@
+{
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-rapat-ketinggalan.png",
+   "jenis": "latar",
+   "lebar_px": 1080,
+   "tinggi_px": 1350,
+   "rasio": 0.8,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-ditanya-blank.png",
+   "jenis": "maskot",
+   "lebar_px": 419,
+   "tinggi_px": 840,
+   "rasio": 0.499,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-tulis-catatan.png",
+   "jenis": "maskot",
+   "lebar_px": 400,
+   "tinggi_px": 700,
+   "rasio": 0.571,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-tunjuk-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 360,
+   "tinggi_px": 550,
+   "rasio": 0.655,
+   "close_up": false
+  }
+ ]
+}
