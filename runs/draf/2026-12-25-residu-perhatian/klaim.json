@@ -1,0 +1,68 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Orang perlu berhenti memikirkan satu tugas untuk memindahkan perhatian sepenuhnya ke tugas berikutnya; pindah dari tugas yang belum selesai menyisakan residu perhatian dan menurunkan kinerja di tugas berikutnya.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Leroy",
+        "tahun": 2009,
+        "judul": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks (Organizational Behavior and Human Decision Processes 109(2), 168–181)",
+        "jenis_sumber": "paper",
+        "url": "https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html",
+        "dibuka": true,
+        "diakses": "2026-12-25"
+      },
+      "kutipan": "it is difficult for people to transition their attention away from an unfinished task",
+      "batas": "Dua eksperimen (abstrak tidak merinci peserta di halaman yang dibuka). Mengukur kinerja tugas berikutnya dalam situasi eksperimen, bukan produktivitas harian di kantor. Tidak membuktikan besaran penurunan kinerja; slide tidak menyebut angka.",
+      "replikasi": "Belum ditemukan replikasi langsung (berhasil atau gagal). Dilanjutkan oleh Leroy & Glomb (2018, empat studi, survei 202 profesional + tiga studi lab) dan oleh tim lain: van Zoonen & Scharp (2025, International Journal of Stress Management 32(4)), studi harian 50 karyawan, hari dengan lebih banyak gangguan kerja diikuti residu perhatian lebih tinggi. Hirsch dkk. (2023, Memory & Cognition) menemukan subtugas terakhir sebelum interupsi tetap aktif saat pindah. Karena bukti masih terbatas, slide memakai bahasa hati-hati.",
+      "pendukung": [
+        "https://econpapers.repec.org/RePEc:eee:jobhdp:v:109:y:2009:i:2:p:168-181",
+        "https://www.uwb.edu/business/faculty/sleroy/attention-residue",
+        "https://jyx.jyu.fi/jyx/Record/jyx_123456789_108818",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10896823"
+      ]
+    },
+    {
+      "id": "K2",
+      "klaim": "Menulis ready-to-resume plan singkat (sekitar satu menit: di mana melanjutkan, tantangan yang tersisa, tindakan yang ditunda) sebelum pindah ke tugas penyela mengurangi residu perhatian, dan kinerja di tugas penyela tidak turun.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Leroy, Glomb",
+        "tahun": 2018,
+        "judul": "Tasks Interrupted: How Anticipating Time Pressure on Resumption of an Interrupted Task Causes Attention Residue and Low Performance on Interrupting Tasks and How a \"Ready-to-Resume\" Plan Mitigates the Effects (Organization Science 29(3), 380–397) DOI 10.1287/orsc.2017.1184",
+        "jenis_sumber": "paper",
+        "url": "https://ideas.repec.org/a/inm/ororsc/v29y2018i3p380-397.html",
+        "dibuka": true,
+        "diakses": "2026-12-25"
+      },
+      "kutipan": "attention residue is reduced and performance on the interrupting task does not suffer",
+      "batas": "Empat studi: survei 202 profesional dan tiga studi lab; studi intervensi (3 dan 4) dengan 66 dan 44 mahasiswa yang menilai CV pelamar. Tidak menguji apakah rencana ini membantu tugas yang ditinggalkan. Hasil lab, bukan jaminan untuk semua jenis kerja.",
+      "replikasi": "Didukung studi lapangan tim lain: van Zoonen & Scharp (2025), eksperimen lapangan harian 50 karyawan selama 4 hari; intervensi menulis ready-to-resume plan mengurangi residu perhatian dan melemahkan kaitan residu dengan kelelahan. Belum ada meta-analisis.",
+      "pendukung": [
+        "https://www.washington.edu/news/2018/01/16/task-interrupted-a-plan-for-returning-helps-you-move-on/",
+        "https://jyx.jyu.fi/jyx/Record/jyx_123456789_108818"
+      ]
+    },
+    {
+      "id": "K3",
+      "klaim": "Memoris bisa menyimpan catatan dan membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {
+        "jenis_sumber": "produk",
+        "url": "https://memoris.id/",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "fakta": [
+        "F-01",
+        "F-03",
+        "F-06",
+        "F-12"
+      ]
+    }
+  ]
+}
