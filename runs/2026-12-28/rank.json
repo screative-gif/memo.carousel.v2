@@ -1,0 +1,27 @@
+{
+ "votes": null,
+ "days": {
+  "MO": {
+   "title": "Efek awal baru: kenapa Senin dan 1 Januari bikin kita semangat mulai lagi",
+   "weight": 89,
+   "source": "Dai, Milkman & Riis, 2014, The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior (Management Science 60)",
+   "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
+   "rationale": "Relevansi 27/30 (pas minggu pergantian tahun, rencana kerja baru), manfaat 22/25 (pakai tanggal penanda untuk memulai target), bukti 17/20 (3 studi data lapangan: pencarian 'diet', kunjungan gym, kontrak komitmen; korelasional, mekanisme belum diuji langsung), penasaran 14/15, produk 9/10 (pengingat mulai di tanggal penanda)."
+  },
+  "WE": {
+   "title": "Tugas mendesak sering menang, padahal yang penting lebih bernilai",
+   "weight": 88,
+   "source": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect (Journal of Consumer Research 45)",
+   "source_url": "https://www.ckgsb.edu.cn/uploads/professor/202207/21/1658385977996939.pdf",
+   "rationale": "Relevansi 29/30 (memilih prioritas kerja harian), manfaat 22/25 (cek nilai tugas, bukan hanya tenggatnya), bukti 16/20 (5 eksperimen, sebagian situasi pilihan buatan), penasaran 13/15 (melanggar logika pilihan terbaik), produk 8/10 (to-do dan pengingat berprioritas)."
+  },
+  "FR": {
+   "title": "Tulis daftar tugas besok sebelum tidur, bisa lebih cepat terlelap",
+   "weight": 87,
+   "source": "Scullin, Krueger, Ballard, Pruett & Bliwise, 2018, The Effects of Bedtime Writing on Difficulty Falling Asleep (Journal of Experimental Psychology: General 147)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411",
+   "rationale": "Relevansi 26/30 (kepikiran kerjaan saat mau tidur), manfaat 24/25 (5 menit menulis daftar to-do), bukti 13/20 (57 dewasa muda, satu malam di lab tidur, polisomnografi), penasaran 14/15, produk 10/10 (catat to-do besok lewat chat)."
+  }
+ },
+ "catatan": "Ditulis jadwal draf Senin 28 Des 2026 10.08 WIB tanpa voting: runs/2026-12-28/ballot.id tidak ada (ballot belum terkirim ke Discord) dan DISCORD_BOT_TOKEN tidak tersedia di sesi ini, jadi suara tidak bisa dibaca. Sesuai workflow/jadwal.md, urutan memakai 3 bobot terbesar di topics.json (89, 88, 87). votes=null berarti tidak terbaca, bukan nol suara."
+}
