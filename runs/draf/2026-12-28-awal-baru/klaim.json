@@ -1,0 +1,88 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam tiga data lapangan (pencarian 'diet' di Google AS, kunjungan gym mahasiswa, kontrak komitmen stickK), perilaku mengejar target meningkat di awal minggu, bulan, tahun, dan setelah hari libur.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Dai, Milkman, Riis",
+        "tahun": 2014,
+        "judul": "The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior",
+        "jenis_sumber": "paper",
+        "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
+        "doi": "10.1287/mnsc.2014.1901",
+        "dibuka": true,
+        "diakses": "2026-12-28"
+      },
+      "kutipan": "searches for the term “diet” are most frequent at the start of each new calendar cycle",
+      "batas": "Data arsip korelasional di AS: pencarian Google 2004–2012 (3.104 hari), 11.912 mahasiswa satu pusat kebugaran kampus (442 hari), 66.062 kontrak stickK dari 43.012 pengguna. Penulis menyatakan studi ini tidak menguji mekanisme secara langsung. Tidak membuktikan target tercapai, tidak meneliti target kerja, dan tidak berlaku untuk semua orang.",
+      "replikasi": "Tidak ditemukan meta-analisis atau replikasi gagal dalam sesi ini. Bukti kausal lanjutan dari tim yang sama: eksperimen online Dai dkk. (2015, Psychological Science) dan eksperimen lapangan 6.082 karyawan (Beshears dkk., 2021, OBHDP). Tinjauan Dai & Li (2019) mencatat penjelasan alternatif dan efek balik. Slide memakai bahasa 'ramai', tanpa persen.",
+      "pendukung": ["https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Dai-Li_2018_TemporalLandmarks_CurrentOpinioninPsychology.pdf"]
+    },
+    {
+      "id": "K2",
+      "klaim": "Dalam eksperimen online, peserta lebih sering memilih diingatkan memulai target pada 20 Maret saat tanggal itu disebut 'hari pertama musim semi' dibanding 'Kamis ketiga di bulan Maret'.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Dai, Milkman, Riis",
+        "tahun": 2015,
+        "judul": "Put Your Imperfections Behind You: Temporal Landmarks Spur Goal Initiation When They Signal New Beginnings",
+        "jenis_sumber": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839284",
+        "doi": "10.1177/0956797615605818",
+        "dibuka": true,
+        "diakses": "2026-12-28"
+      },
+      "kutipan": "were significantly more likely to choose to receive a goal reminder on March 20, 2014",
+      "batas": "Studi 1A: 165 pekerja Amazon Mechanical Turk, online. Yang diukur pilihan tanggal pengingat (niat), bukan pencapaian target atau perubahan perilaku jangka panjang.",
+      "replikasi": "Pola sama di Studi 1B (278 mahasiswa) dalam paper yang sama. Versi lapangan: Beshears dkk. (2021) menemukan framing awal baru menaikkan kontribusi tabungan pensiun 6.082 karyawan universitas. Tidak ditemukan replikasi independen gagal dalam sesi ini.",
+      "pendukung": ["https://pubmed.ncbi.nlm.nih.gov/34366557/"]
+    },
+    {
+      "id": "K3",
+      "klaim": "Peneliti mengusulkan tanggal penanda memotivasi karena membuat orang merasa terpisah dari diri masa lalunya yang tidak sempurna.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Dai, Milkman, Riis",
+        "tahun": 2015,
+        "judul": "Put Your Imperfections Behind You: Temporal Landmarks Spur Goal Initiation When They Signal New Beginnings",
+        "jenis_sumber": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839284",
+        "dibuka": true,
+        "diakses": "2026-12-28"
+      },
+      "kutipan": "the psychological disassociation these landmarks induce from a person's past, imperfect self",
+      "batas": "Mekanisme diuji lewat mediasi jarak psikologis yang dilaporkan sendiri, sebagian dengan skenario hipotetis. Ditulis di slide sebagai dugaan peneliti, bukan fakta pasti.",
+      "replikasi": "Tinjauan Dai & Li (2019) menyebut penjelasan lain yang mungkin (pola pikir gambaran besar, segar setelah jeda, lingkungan berubah). Karena itu slide memakai 'dugaannya'."
+    },
+    {
+      "id": "K4",
+      "klaim": "Tanggal penanda juga bisa berefek buruk pada motivasi, misalnya bagi yang sedang berprestasi baik atau dengan mengganggu kebiasaan yang sedang terbentuk.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Dai, Li",
+        "tahun": 2019,
+        "judul": "How experiencing and anticipating temporal landmarks influence motivation",
+        "jenis_sumber": "paper",
+        "url": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Dai-Li_2018_TemporalLandmarks_CurrentOpinioninPsychology.pdf",
+        "dibuka": true,
+        "diakses": "2026-12-28"
+      },
+      "kutipan": "Despite its motivating effects, experiencing a temporal landmark can also produce adverse effects on motivation.",
+      "batas": "Tinjauan naratif singkat (Current Opinion in Psychology 26), bukan meta-analisis; sebagian studi yang dirujuk masih working paper. Dipakai hanya di caption.",
+      "replikasi": "Tinjauan ini sendiri merangkum studi lanjutan; menyatakan perlu riset lanjutan tentang kapan dan untuk siapa efeknya bekerja."
+    },
+    {
+      "id": "K5",
+      "klaim": "Memoris bisa membuat pengingat sekali atau berulang lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+ "judul_kampanye": "Efek awal baru",
+ "topik": "Efek awal baru: kenapa Senin dan 1 Januari bikin kita semangat mulai lagi",
+ "slides": [
+  {
+   "peran": "cover",
+   "tema": "terang",
+   "isi": [
+    {
+     "blok": "gambar",
+     "src": "aset/s1-balik-kalender.png",
+     "jenis": "maskot",
+     "tinggi": 640
+    },
+    {
+     "blok": "judul",
+     "ukuran": "l",
+     "teks": "Niat baru kok\nnunggu ==1 Januari?=="
+    },
+    {
+     "blok": "teks",
+     "ukuran": "besar",
+     "teks": "Ternyata ada polanya, dan kamu bisa pakai trik yang sama di hari biasa."
+    }
+   ]
+  },
+  {
+   "tema": "lavender",
+   "isi": [
+    {
+     "blok": "judul",
+     "ukuran": "l",
+     "teks": "Udah dicatat,\n_mulainya nanti._"
+    },
+    {
+     "blok": "teks",
+     "teks": "Di rapat evaluasi akhir tahun, tim sepakat kamu kirim update proyek tiap minggu. Kamu langsung nulis di catatan rapat, tapi dalam hati mikir, “Mulai tahun depan aja, biar rapi.”"
+    }
+   ],
+   "tumpuk": [
+    {
+     "src": "aset/s2-intip-catatan.png",
+     "jenis": "maskot",
+     "x": 470,
+     "y": 680,
+     "lebar": 610,
+     "tinggi": 670,
+     "close_up": true
+    }
+   ]
+  },
+  {
+   "tema": "terang",
+   "klaim": [
+    "K1"
+   ],
+   "sumber": "Dai dkk., 2014, The Fresh Start Effect",
+   "isi": [
+    {
+     "blok": "judul",
+     "ukuran": "m",
+     "teks": "Ternyata\n==bukan cuma kamu.=="
+    },
+    {
+     "blok": "teks",
+     "teks": "Peneliti melihat data pencarian “diet” di Google, kunjungan gym kampus, dan kontrak target online. Ketiganya sama-sama ramai di awal minggu, awal bulan, awal tahun, dan setelah hari libur."
+    },
+    {
+     "blok": "gambar",
+     "src": "aset/s3-tiga-data.png",
+     "jenis": "maskot",
+     "tinggi": "sisa"
+    }
+   ]
+  },
+  {
+   "tema": "gelap",
+   "puncak": true,
+   "klaim": [
+    "K3"
+   ],
+   "sumber": "Dai dkk., 2015, Put Your Imperfections Behind You",
+   "isi": [
+    {
+     "blok": "teks",
+     "ukuran": "besar",
+     "teks": "Peneliti menyebut pola ini"
+    },
+    {
+     "blok": "dorong"
+    },
+    {
+     "blok": "judul",
+     "ukuran": "xl",
+     "rata": "tengah",
+     "dekoratif": true,
+     "warna": "lime",
+     "teks": "Efek\nawal baru"
+    },
+    {
+     "blok": "dorong"
+    },
+    {
+     "blok": "teks",
+     "teks": "Dugaannya, tanggal penanda bikin kita merasa berjarak dari kesalahan “diri yang lama”, makanya kita jadi lebih semangat mulai lagi."
+    }
+   ]
+  },
+  {
+   "tema": "terang",
+   "rata": "tengah",
+   "klaim": [
+    "K2"
+   ],
+   "sumber": "Dai dkk., 2015, Put Your Imperfections Behind You",
+   "isi": [
+    {
+     "blok": "teks",
+     "ukuran": "besar",
+     "teks": "Hebatnya, efek ini bisa dipancing cuma lewat nama tanggalnya."
+    },
+    {
+     "blok": "dua_kartu",
+     "kiri": {
+      "label": "Versi biasa",
+      "isi": "“Kamis ketiga di bulan Maret”"
+     },
+     "kanan": {
+      "label": "Versi awal baru",
+      "isi": "“Hari pertama musim semi”"
+     }
+    },
+    {
+     "blok": "judul",
+     "ukuran": "m",
+     "teks": "Tanggalnya sama,\nyang mau mulai ==lebih banyak.=="
+    },
+    {
+     "blok": "teks",
+     "teks": "Di eksperimen online, lebih banyak peserta minta diingatkan mulai targetnya di tanggal yang disebut hari pertama musim semi."
+    }
+   ]
+  },
+  {
+   "tema": "lavender",
+   "klaim": [
+    "K1",
+    "K2"
+   ],
+   "sumber": "Dai, Milkman & Riis, 2014 & 2015, The Fresh Start Effect",
+   "isi": [
+    {
+     "blok": "baris",
+     "rasio": "1fr 1.3fr",
+     "tinggi": 300,
+     "kolom": [
+      [
+       {
+        "blok": "gambar",
+        "src": "aset/s6-pegang-kalender.png",
+        "jenis": "maskot",
+        "rata": "kiri"
+       }
+      ],
+      [
+       {
+        "blok": "angka_judul",
+        "angka": "3",
+        "ukuran": "s",
+        "judul": "cara bikin _awal barumu._"
+       }
+      ]
+     ]
+    },
+    {
+     "blok": "daftar",
+     "butir": [
+      {
+       "judul": "Pilih tanggal penanda terdekat.",
+       "isi": "Nggak harus 1 Januari, Senin depan atau awal bulan juga termasuk awal baru."
+      },
+      {
+       "judul": "Kasih nama yang terasa baru.",
+       "isi": "Misalnya “minggu pertama update rutin”, bukan sekadar “Senin”."
+      },
+      {
+       "judul": "Pasang pengingat di tanggalnya.",
+       "isi": "Biar niat dari catatan rapat nggak menguap sebelum harinya datang."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "peran": "cta",
+   "tema": "terang",
+   "klaim": [
+    "K5"
+   ],
+   "isi": [
+    {
+     "blok": "judul",
+     "ukuran": "m",
+     "teks": "Mulai dari\n==Senin terdekat.=="
+    },
+    {
+     "blok": "teks",
+     "teks": "Titip ke Memoris lewat WhatsApp, biar dia yang ngingetin kamu tiap Senin. Mulai di **memoris.id**"
+    },
+    {
+     "blok": "ponsel",
+     "potong": true,
+     "rata": "kanan",
+     "jam_status": "16.00",
+     "chat": [
+      {
+       "dari": "user",
+       "teks": "Ingetin aku tiap Senin jam 4 sore kirim update proyek, ya.",
+       "jam": "14.05"
+      },
+      {
+       "dari": "memoris",
+       "teks": "Siap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.",
+       "jam": "14.05"
+      },
+      {
+       "dari": "memoris",
+       "teks": "Udah jam 4 sore. Waktunya kirim update proyek, ya.",
+       "jam": "16.00"
+      }
+     ]
+    }
+   ],
+   "tumpuk": [
+    {
+     "src": "aset/s7-tunjuk-hp.png",
+     "jenis": "maskot",
+     "x": 80,
+     "y": 730,
+     "lebar": 380,
+     "tinggi": 540
+    }
+   ]
+  }
+ ]
+}
