@@ -1,0 +1,1584 @@
+{
+ "slides_json": "runs/draf/2026-12-28-awal-baru/slides.json",
+ "slides": [
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s1-balik-kalender.png\nNiat baru kok\nnunggu 1 Januari?\n\nTernyata ada polanya, dan kamu bisa pakai trik yang sama di hari biasa.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 640,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s1-balik-kalender.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s1-balik-kalender.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s1-balik-kalender.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      176,
+      1000,
+      816
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 856,
+     "w": 920,
+     "h": 199.65625,
+     "luber_v": 17,
+     "luber_h": 0,
+     "teks": "Niat baru kok\nnunggu 1 Januari?",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 96,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "99.84px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 1095.65625,
+     "w": 920,
+     "h": 128.78125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata ada polanya, dan kamu bisa pakai trik yang sama di hari biasa.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 1,
+   "file": "01.jpg",
+   "peran_slide": "cover"
+  },
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Udah dicatat,\nmulainya nanti.\n\nDi rapat evaluasi akhir tahun, tim sepakat kamu kirim update proyek tiap minggu. Kamu langsung nulis di catatan rapat, tapi dalam hati mikir, “Mulai tahun depan aja, biar rapi.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 210.65625,
+     "luber_v": 9,
+     "luber_h": 0,
+     "teks": "Udah dicatat,\nmulainya nanti.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 96,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "99.84px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 426.65625,
+     "w": 920,
+     "h": 224,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Di rapat evaluasi akhir tahun, tim sepakat kamu kirim update proyek tiap minggu. Kamu langsung nulis di catatan rapat, tapi dalam hati mikir, “Mulai tahun depan aja, biar rapi.”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 470,
+     "y": 680,
+     "w": 610,
+     "h": 670,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-intip-catatan.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s2-intip-catatan.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "1"
+     },
+     "src": "aset/s2-intip-catatan.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": true,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      470,
+      680,
+      1080,
+      1350
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 2,
+   "file": "02.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ternyata\nbukan cuma kamu.\n\nPeneliti melihat data pencarian “diet” di Google, kunjungan gym kampus, dan kontrak target online. Ketiganya sama-sama ramai di awal minggu, awal bulan, awal tahun, dan setelah hari libur.\n\nSLOT MASKOT\naset/s3-tiga-data.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Ternyata\nbukan cuma kamu.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 374.0625,
+     "w": 920,
+     "h": 224,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti melihat data pencarian “diet” di Google, kunjungan gym kampus, dan kontrak target online. Ketiganya sama-sama ramai di awal minggu, awal bulan, awal tahun, dan setelah hari libur.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 638.0625,
+     "w": 920,
+     "h": 561.9375,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s3-tiga-data.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s3-tiga-data.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s3-tiga-data.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      638.0625,
+      1000,
+      1200.0
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dai dkk., 2014, The Fresh Start Effect",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 3,
+   "file": "03.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "gelap",
+   "logo": "putih.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti menyebut pola ini\n\nEfek\nawal baru\n\nDugaannya, tanggal penanda bikin kita merasa berjarak dari kesalahan “diri yang lama”, makanya kita jadi lebih semangat mulai lagi.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 64.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti menyebut pola ini",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 468.1875,
+     "w": 920,
+     "h": 336,
+     "luber_v": 21,
+     "luber_h": 0,
+     "teks": "Efek\nawal baru",
+     "warna": "rgb(218, 255, 149)",
+     "font_px": 168,
+     "font_fam": "Dekoratif",
+     "font_berat": "400",
+     "tinggi_baris": "168px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "1",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 1032,
+     "w": 920,
+     "h": 168,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dugaannya, tanggal penanda bikin kita merasa berjarak dari kesalahan “diri yang lama”, makanya kita jadi lebih semangat mulai lagi.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dai dkk., 2015, Put Your Imperfections Behind You",
+     "warna": "rgba(255, 255, 255, 0.72)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 4,
+   "file": "04.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Hebatnya, efek ini bisa dipancing cuma lewat nama tanggalnya.\n\nVersi biasa\n“Kamis ketiga di bulan Maret”\nVersi awal baru\n“Hari pertama musim semi”\nTanggalnya sama,\nyang mau mulai lebih banyak.\n\nDi eksperimen online, lebih banyak peserta minta diingatkan mulai targetnya di tanggal yang disebut hari pertama musim semi.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 302.796875,
+     "w": 920,
+     "h": 128.78125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Hebatnya, efek ini bisa dipancing cuma lewat nama tanggalnya.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "dua-kartu",
+     "x": 80,
+     "y": 471.578125,
+     "w": 920,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Versi biasa\n“Kamis ketiga di bulan Maret”\nVersi awal baru\n“Hari pertama musim semi”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "dua-kartu"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 80,
+     "y": 471.578125,
+     "w": 404,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Versi biasa\n“Kamis ketiga di bulan Maret”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "panah",
+     "x": 504,
+     "y": 549.953125,
+     "w": 72,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "panah"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 596,
+     "y": 471.578125,
+     "w": 404,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Versi awal baru\n“Hari pertama musim semi”",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 740.328125,
+     "w": 920,
+     "h": 124.875,
+     "luber_v": 10,
+     "luber_h": 0,
+     "teks": "Tanggalnya sama,\nyang mau mulai lebih banyak.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 60.04,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "62.4416px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "0.79",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 905.203125,
+     "w": 920,
+     "h": 168,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Di eksperimen online, lebih banyak peserta minta diingatkan mulai targetnya di tanggal yang disebut hari pertama musim semi.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dai dkk., 2015, Put Your Imperfections Behind You",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 5,
+   "file": "05.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s6-pegang-kalender.png\n3\ncara bikin awal barumu.\nPilih tanggal penanda terdekat.\nNggak harus 1 Januari, Senin depan atau awal bulan juga termasuk awal baru.\nKasih nama yang terasa baru.\nMisalnya “minggu pertama update rutin”, bukan sekadar “Senin”.\nPasang pengingat di tanggalnya.\nBiar niat dari catatan rapat nggak menguap sebelum harinya datang.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 176,
+     "w": 382.59375,
+     "h": 300,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s6-pegang-kalender.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s6-pegang-kalender.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s6-pegang-kalender.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      176,
+      462.59375,
+      476
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "judul",
+     "x": 502.59375,
+     "y": 206,
+     "w": 169.5,
+     "h": 240,
+     "luber_v": 90,
+     "luber_h": 0,
+     "teks": "3",
+     "warna": "rgb(170, 66, 249)",
+     "font_px": 300,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "240px",
+     "data": {
+      "peran": "judul"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 716.09375,
+     "y": 275.359375,
+     "w": 283.90625,
+     "h": 101.28125,
+     "luber_v": 4,
+     "luber_h": 0,
+     "teks": "cara bikin awal barumu.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 45.82,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "47.6528px",
+     "data": {
+      "peran": "judul",
+      "skala": "0.79",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 516,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Pilih tanggal penanda terdekat.\nNggak harus 1 Januari, Senin depan atau awal bulan juga termasuk awal baru.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 738.875,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Kasih nama yang terasa baru.\nMisalnya “minggu pertama update rutin”, bukan sekadar “Senin”.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 80,
+     "y": 961.75,
+     "w": 920,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Pasang pengingat di tanggalnya.\nBiar niat dari catatan rapat nggak menguap sebelum harinya datang.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dai, Milkman & Riis, 2014 & 2015, The Fresh Start Effect",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 6,
+   "file": "06.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Mulai dari\nSenin terdekat.\n\nTitip ke Memoris lewat WhatsApp, biar dia yang ngingetin kamu tiap Senin. Mulai di memoris.id\n\n16.00\n76\nMemoris.id\nIngetin aku tiap Senin jam 4 sore kirim update proyek, ya.\n14.05\nSiap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.\n14.05\nUdah jam 4 sore. Waktunya kirim update proyek, ya.\n16.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Mulai dari\nSenin terdekat.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 374.0625,
+     "w": 920,
+     "h": 112,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Titip ke Memoris lewat WhatsApp, biar dia yang ngingetin kamu tiap Senin. Mulai di memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "ponsel-wrap",
+     "x": 80,
+     "y": 526.0625,
+     "w": 920,
+     "h": 743.9375,
+     "luber_v": 436,
+     "luber_h": 0,
+     "teks": "16.00\n76\nMemoris.id\nIngetin aku tiap Senin jam 4 sore kirim update proyek, ya.\n14.05\nSiap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.\n14.05\nUdah jam 4 sore. Waktunya kirim update proyek, ya.\n16.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel-wrap"
+     }
+    },
+    {
+     "peran": "ponsel",
+     "x": 441.0625,
+     "y": 526.0625,
+     "w": 558.9375,
+     "h": 1180,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "16.00\n76\nMemoris.id\nIngetin aku tiap Senin jam 4 sore kirim update proyek, ya.\n14.05\nSiap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.\n14.05\nUdah jam 4 sore. Waktunya kirim update proyek, ya.\n16.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel",
+      "potong": "1"
+     }
+    },
+    {
+     "peran": "wa-head",
+     "x": 462.0625,
+     "y": 613.0625,
+     "w": 516.9375,
+     "h": 86,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "76\nMemoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "wa-head"
+     }
+    },
+    {
+     "peran": "avatar",
+     "x": 537.515625,
+     "y": 624.5625,
+     "w": 58,
+     "h": 58,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "avatar",
+      "avatar": "asli"
+     }
+    },
+    {
+     "peran": "obrolan",
+     "x": 462.0625,
+     "y": 699.0625,
+     "w": 516.9375,
+     "h": 878,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ingetin aku tiap Senin jam 4 sore kirim update proyek, ya.\n14.05\nSiap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.\n14.05\nUdah jam 4 sore. Waktunya kirim update proyek, ya.\n16.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "obrolan"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 578.65625,
+     "y": 745.0625,
+     "w": 378.34375,
+     "h": 144.390625,
+     "luber_v": 0,
+     "luber_h": 7,
+     "teks": "Ingetin aku tiap Senin jam 4 sore kirim update proyek, ya.\n14.05",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "user"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 867.03125,
+     "y": 848.65625,
+     "w": 71.96875,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "14.05",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "1"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 484.0625,
+     "y": 915.453125,
+     "w": 378.34375,
+     "h": 144.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siap, mulai hari ini tiap Senin jam 4 sore aku ingetin kamu.\n14.05",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 800,
+     "y": 1019.046875,
+     "w": 44.40625,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "14.05",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 484.0625,
+     "y": 1085.84375,
+     "w": 378.34375,
+     "h": 144.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Udah jam 4 sore. Waktunya kirim update proyek, ya.\n16.00",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 799.78125,
+     "y": 1189.4375,
+     "w": 44.625,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "16.00",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "ketik",
+     "x": 462.0625,
+     "y": 1577.0625,
+     "w": 516.9375,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ketik"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 730,
+     "w": 380,
+     "h": 540,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s7-tunjuk-hp.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s7-tunjuk-hp.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s7-tunjuk-hp.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      730,
+      460,
+      1270
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 7,
+   "file": "07.jpg",
+   "peran_slide": "cta"
+  }
+ ],
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-balik-kalender.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 640,
+   "rasio": 1.438,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-intip-catatan.png",
+   "jenis": "maskot",
+   "lebar_px": 610,
+   "tinggi_px": 670,
+   "rasio": 0.91,
+   "close_up": true
+  },
+  {
+   "slide": 3,
+   "file": "aset/s3-tiga-data.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 562,
+   "rasio": 1.637,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-pegang-kalender.png",
+   "jenis": "maskot",
+   "lebar_px": 383,
+   "tinggi_px": 300,
+   "rasio": 1.275,
+   "close_up": false
+  },
+  {
+   "slide": 7,
+   "file": "aset/s7-tunjuk-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 380,
+   "tinggi_px": 540,
+   "rasio": 0.704,
+   "close_up": false
+  }
+ ]
+}

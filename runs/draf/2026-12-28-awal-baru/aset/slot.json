@@ -1,0 +1,49 @@
+{
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-balik-kalender.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 640,
+   "rasio": 1.438,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-intip-catatan.png",
+   "jenis": "maskot",
+   "lebar_px": 610,
+   "tinggi_px": 670,
+   "rasio": 0.91,
+   "close_up": true
+  },
+  {
+   "slide": 3,
+   "file": "aset/s3-tiga-data.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 562,
+   "rasio": 1.637,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-pegang-kalender.png",
+   "jenis": "maskot",
+   "lebar_px": 383,
+   "tinggi_px": 300,
+   "rasio": 1.275,
+   "close_up": false
+  },
+  {
+   "slide": 7,
+   "file": "aset/s7-tunjuk-hp.png",
+   "jenis": "maskot",
+   "lebar_px": 380,
+   "tinggi_px": 540,
+   "rasio": 0.704,
+   "close_up": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "lulus": true,
+ "gagal": 0,
+ "peringatan": 7,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 1,
+   "pesan": "Slot ilustrasi belum terisi: aset/s1-balik-kalender.png (920x640 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 2,
+   "pesan": "Slot ilustrasi belum terisi: aset/s2-intip-catatan.png (610x670 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 3,
+   "pesan": "Slot ilustrasi belum terisi: aset/s3-tiga-data.png (920x562 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "V-13",
+   "slide": 4,
+   "pesan": "Celah kosong 228 px di y=240. Rapatkan atau besarkan ilustrasi."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "V-13",
+   "slide": 4,
+   "pesan": "Celah kosong 228 px di y=804. Rapatkan atau besarkan ilustrasi."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 6,
+   "pesan": "Slot ilustrasi belum terisi: aset/s6-pegang-kalender.png (383x300 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 7,
+   "pesan": "Slot ilustrasi belum terisi: aset/s7-tunjuk-hp.png (380x540 px)."
+  }
+ ]
+}
