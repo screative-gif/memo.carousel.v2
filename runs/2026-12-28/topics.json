@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Efek awal baru: kenapa Senin dan 1 Januari bikin kita semangat mulai lagi",
+    "weight": 89,
+    "source": "Dai, Milkman & Riis, 2014, The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior (Management Science 60)",
+    "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
+    "rationale": "Relevansi 27/30 (pas minggu pergantian tahun, rencana kerja baru), manfaat 22/25 (pakai tanggal penanda untuk memulai target), bukti 17/20 (3 studi data lapangan: pencarian 'diet', kunjungan gym, kontrak komitmen; korelasional, mekanisme belum diuji langsung), penasaran 14/15, produk 9/10 (pengingat mulai di tanggal penanda)."
+  },
+  {
+    "title": "Tugas mendesak sering menang, padahal yang penting lebih bernilai",
+    "weight": 88,
+    "source": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect (Journal of Consumer Research 45)",
+    "source_url": "https://www.ckgsb.edu.cn/uploads/professor/202207/21/1658385977996939.pdf",
+    "rationale": "Relevansi 29/30 (memilih prioritas kerja harian), manfaat 22/25 (cek nilai tugas, bukan hanya tenggatnya), bukti 16/20 (5 eksperimen, sebagian situasi pilihan buatan), penasaran 13/15 (melanggar logika pilihan terbaik), produk 8/10 (to-do dan pengingat berprioritas)."
+  },
+  {
+    "title": "Tulis daftar tugas besok sebelum tidur, bisa lebih cepat terlelap",
+    "weight": 87,
+    "source": "Scullin, Krueger, Ballard, Pruett & Bliwise, 2018, The Effects of Bedtime Writing on Difficulty Falling Asleep (Journal of Experimental Psychology: General 147)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411",
+    "rationale": "Relevansi 26/30 (kepikiran kerjaan saat mau tidur), manfaat 24/25 (5 menit menulis daftar to-do), bukti 13/20 (57 dewasa muda, satu malam di lab tidur, polisomnografi), penasaran 14/15, produk 10/10 (catat to-do besok lewat chat)."
+  },
+  {
+    "title": "Jeda mikro saat kerja: bikin segar, tapi tidak selalu bikin lebih produktif",
+    "weight": 85,
+    "source": "Albulescu dkk., 2022, \"Give me a break!\" A systematic review and meta-analysis on micro-breaks (PLoS ONE 17)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
+    "rationale": "Relevansi 28/30 (kerja panjang di depan layar), manfaat 23/25 (jeda pendek, lebih lama untuk tugas berat), bukti 18/20 (meta-analisis 22 sampel, N=2.335; efek kinerja keseluruhan tidak signifikan, perlu bahasa hati-hati), penasaran 10/15, produk 6/10 (pengingat jeda)."
+  },
+  {
+    "title": "Resolusi yang bertahan: tulis 'mulai melakukan', bukan 'berhenti'",
+    "weight": 85,
+    "source": "Oscarsson, Carlbring, Andersson & Rozental, 2020, A large-scale experiment on New Year's resolutions (PLoS ONE 15)",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+    "rationale": "Relevansi 25/30 (resolusi dan target kerja tahun baru), manfaat 24/25 (ubah kalimat target jadi bentuk mendekat), bukti 16/20 (eksperimen acak 1.066 orang, keberhasilan dilaporkan sendiri), penasaran 12/15, produk 8/10 (pengingat target berkala)."
+  },
+  {
+    "title": "Kebiasaan baru tidak jadi dalam 21 hari: studi menemukan median 66 hari",
+    "weight": 83,
+    "source": "Lally, van Jaarsveld, Potts & Wardle, 2010, How are habits formed: Modelling habit formation in the real world (European Journal of Social Psychology 40)",
+    "source_url": "https://core.ac.uk/download/70653523.pdf",
+    "rationale": "Relevansi 25/30 (membangun kebiasaan kerja baru di awal tahun), manfaat 22/25 (bolos sehari tidak merusak proses), bukti 14/20 (96 relawan, kurva cocok pada 39 orang, rentang 18-254 hari, lapor diri), penasaran 14/15 (mematahkan mitos 21 hari), produk 8/10 (pengingat berulang)."
+  },
+  {
+    "title": "Kemajuan kecil setiap hari adalah pemicu motivasi kerja terbesar",
+    "weight": 79,
+    "source": "Amabile & Kramer, 2011, The Power of Small Wins (Harvard Business Review 89)",
+    "source_url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=40244",
+    "rationale": "Relevansi 28/30 (motivasi dan semangat kerja), manfaat 22/25 (catat kemajuan harian), bukti 12/20 (artikel HBR dari studi buku harian pekerja pengetahuan; paper riset lengkap perlu dicari saat riset), penasaran 10/15, produk 7/10 (catatan dan to-do selesai)."
+  },
+  {
+    "title": "Hukum Parkinson: kerja memuai mengisi waktu yang tersedia, dari esai satire 1955",
+    "weight": 66,
+    "source": "C. Northcote Parkinson, 1955, Parkinson's Law (The Economist, arsip)",
+    "source_url": "https://econ.st/46UU8xO",
+    "rationale": "Trivia R-12. Relevansi 24/30 (tenggat dan rapat), manfaat 12/25 (pasang batas waktu sendiri), bukti 10/20 (esai satire di media kurasi economist.com, bukan penelitian; tanggal terbit perlu sumber kedua), penasaran 14/15, produk 6/10 (pengingat tenggat)."
+  },
+  {
+    "title": "Asal-usul simbol @: dari satuan anggur abad ke-16 ke alamat email",
+    "weight": 55,
+    "source": "Smithsonian Magazine, 2012, The Accidental History of the @ Symbol",
+    "source_url": "https://www.smithsonianmag.com/arts-culture/the-accidental-history-of-the-symbol-18054936/",
+    "rationale": "Trivia R-12. Relevansi 18/30 (email kerja harian), manfaat 6/25, bukti 12/20 (media kurasi; asal awal simbol masih teori, cek sumber kedua), penasaran 15/15, produk 4/10."
+  },
+  {
+    "title": "Dulu tahun baru jatuh di bulan Maret: kisah lahirnya 1 Januari",
+    "weight": 54,
+    "source": "Blakemore, 2021, The new year once started in March, here's why (National Geographic)",
+    "source_url": "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "rationale": "Trivia R-12, momen pergantian tahun. Relevansi 15/30, manfaat 6/25, bukti 13/20 (media kurasi; tahun reformasi Caesar perlu sumber kedua), penasaran 15/15, produk 5/10 (pengingat tanggal penting)."
+  }
+]
