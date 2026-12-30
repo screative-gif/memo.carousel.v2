@@ -1,0 +1,227 @@
+{
+  "judul_kampanye": "Sibuk dari pagi, yang penting belum kesentuh",
+  "topik": "Tugas mendesak sering menang, padahal yang penting lebih bernilai",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "terang",
+      "latar": "aset/s1-papan-sibuk.png",
+      "latar_posisi": "50% 50%",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "dekoratif": true,
+          "warna": "hitam",
+          "teks": "Sibuk dari pagi,"
+        }
+      ],
+      "balon": [
+        {
+          "gaya": "papan",
+          "teks": "yang penting\nbelum\nkesentuh.",
+          "x": 430,
+          "y": 660,
+          "lebar": 550,
+          "miring": -3
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "gambar",
+          "src": "aset/s2-isi-form.png",
+          "jenis": "maskot",
+          "tinggi": 520,
+          "rata": "kanan"
+        },
+        {
+          "blok": "teks",
+          "teks": "Jam 9 pagi kamu niatnya nyicil proposal tender buat Jumat, tapi email “form reimburse ditutup jam 5 sore” keburu masuk. Kamu isi dulu, terus sekalian bales chat yang katanya cuma bentar, sampai nggak kerasa udah jam makan siang."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Proposalnya?\n_Belum dibuka._"
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "rata": "tengah",
+      "klaim": [
+        "K1",
+        "K2"
+      ],
+      "sumber": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+      "isi": [
+        {
+          "blok": "teks",
+          "teks": "Di satu eksperimen, peserta online disuruh pilih satu tugas, dan waktunya cukup buat ngerjain yang mana aja:"
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Tenggat pendek",
+            "isi": "12 sen,\nsisa 5 menit"
+          },
+          "kanan": {
+            "label": "Hadiah lebih besar",
+            "isi": "16 sen,\nsisa 50 menit"
+          }
+        },
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Yang milih 12 sen\n==naik dua kali lipat lebih.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Dari 13,9% jadi 35,3%, cuma karena tugas kecilnya dikasih tenggat pendek."
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": [
+        "K1",
+        "K2",
+        "K4"
+      ],
+      "sumber": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Peneliti menyebut kecenderungan ini"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "Mere\nurgency effect"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "teks",
+          "teks": "Tenggat yang pendek bikin perhatian kita tersedot ke jamnya, jadi kita lupa nimbang hasil mana yang lebih besar. Makin kita ngerasa sibuk, efeknya makin kuat."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "klaim": [
+        "K3",
+        "K1"
+      ],
+      "sumber": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Lihat ==hasilnya,==\nbukan jamnya."
+        },
+        {
+          "blok": "teks",
+          "teks": "Waktu besar hadiahnya diingetin lagi pas memilih, efek ini melemah sampai pilihan peserta nggak beda lagi."
+        },
+        {
+          "blok": "baris",
+          "rasio": "1fr 1.55fr",
+          "tinggi": 500,
+          "kolom": [
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-timbang-map.png",
+                "jenis": "maskot",
+                "rata": "kiri",
+                "rata_v": "bawah"
+              }
+            ],
+            [
+              {
+                "blok": "daftar",
+                "butir": [
+                  {
+                    "judul": "Hasilnya apa?",
+                    "isi": "Bandingin sama hasil proposal yang lagi nunggu."
+                  },
+                  {
+                    "judul": "Beneran mepet?",
+                    "isi": "Form yang tutup jam 5 sore masih aman diisi jam 3."
+                  },
+                  {
+                    "judul": "Taruh di jamnya.",
+                    "isi": "Pasang pengingat buat yang kecil, pagi buat yang penting."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K5"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Yang kecil dititip,\n==pagimu buat yang penting.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Titip tugas kecil ke Memoris lewat WhatsApp, nanti dia ngingetin di jam yang masih aman sebelum tenggat. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kiri",
+          "jam_status": "15.00",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Ingetin aku jam 3 sore isi form reimburse, ya.",
+              "jam": "09.02"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Siap, jam 3 sore nanti aku ingetin.",
+              "jam": "09.02"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah jam 3, waktunya isi form reimburse.",
+              "jam": "15.00"
+            }
+          ]
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-peluk-proposal.png",
+          "jenis": "maskot",
+          "x": 640,
+          "y": 720,
+          "lebar": 360,
+          "tinggi": 550
+        }
+      ]
+    }
+  ]
+}

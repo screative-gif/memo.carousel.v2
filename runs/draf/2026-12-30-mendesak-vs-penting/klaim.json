@@ -1,0 +1,86 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Dalam lima eksperimen, orang lebih mungkin memilih tugas yang hasilnya objektif lebih kecil bila tugas itu hanya punya urgensi semu (ilusi kedaluwarsa), walau alasan normatif dikendalikan dan waktunya cukup untuk menyelesaikan tugas mana pun.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Zhu, Yang, Hsee",
+        "tahun": 2018,
+        "judul": "The mere urgency effect",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1093/jcr/ucy008",
+        "dibuka": true,
+        "diakses": "2026-12-30"
+      },
+      "kutipan": "results from five experiments demonstrate that people are more likely to perform unimportant tasks (i.e., tasks with objectively lower payoffs) over important tasks (i.e., tasks with objectively better payoffs), when the unimportant tasks are characterized merely by spurious urgency (e.g., an illusion of expiration)",
+      "batas": "Lima eksperimen dalam satu paper: mahasiswa (Eksp. 1, 124 orang, hadiah cokelat) dan pekerja MTurk AS (Eksp. 2A–4, sekitar 200–400 orang per eksperimen). Tugas pendek dengan hadiah kecil (sen, cokelat, undian kartu hadiah) dalam situasi pilihan buatan. Tidak membuktikan besar efek di kantor, dan tidak berarti mengerjakan tugas mendesak selalu salah.",
+      "replikasi": "Pencarian 30 Des 2026 tidak menemukan replikasi independen atau meta-analisis; hasil yang muncul (Poth & Lee 2021, eLife; Cognition 2021 'Think fast!') membahas tekanan waktu pada keputusan perseptual, bukan efek ini. Bukti masih satu paper dengan lima eksperimen, jadi slide memakai bahasa hati-hati ('dalam eksperimen', 'cenderung').",
+      "pendukung": ["https://hub.jhu.edu/2018/05/31/meeting-deadlines-time-management-behaviors", "https://www.ckgsb.edu.cn/uploads/professor/202207/21/1658385977996939.pdf", "https://www.researchgate.net/publication/327103570_The_Mere_Urgency_Effect"],
+      "catatan": "Abstrak dibaca dari CV resmi Hsee (CKGSB) dan teks lengkap dari ResearchGate; halaman penerbit (DOI) tidak bisa dibuka dari sesi ini."
+    },
+    {
+      "id": "K2",
+      "klaim": "Eksperimen 2A (203 pekerja MTurk): pilihan tugas 12 sen yang kedaluwarsa 5 menit vs 16 sen yang kedaluwarsa 50 menit. Pilihan berhasil kecil 13,9% di kondisi kontrol dan 35,3% di kondisi mendesak; perhatian relatif ke waktu memediasi efek.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Zhu, Yang, Hsee",
+        "tahun": 2018,
+        "judul": "The mere urgency effect",
+        "jenis_sumber": "paper",
+        "url": "https://www.researchgate.net/publication/327103570_The_Mere_Urgency_Effect",
+        "dibuka": true,
+        "diakses": "2026-12-30"
+      },
+      "kutipan": "the time frame elicits attention, diverting focus away from the magnitudes of task outcomes",
+      "batas": "Satu eksperimen online, hadiah sen, tugas pendek. Angka 13,9% dan 35,3% hanya berlaku untuk eksperimen ini. Peserta punya cukup waktu untuk tugas mana pun.",
+      "replikasi": "Pola sama muncul di Eksp. 1, 2B, 3, dan 4 dalam paper yang sama (mis. 2B: 7,3% vs 48,1%). Belum ada replikasi independen yang ditemukan; lihat K1."
+    },
+    {
+      "id": "K3",
+      "klaim": "Eksperimen 3 (402 pekerja MTurk): saat besar hasil diingatkan pada saat memilih, efek urgensi melemah dan tidak ada perbedaan pilihan (20,6% vs 15,0%); tanpa pengingat 33,7% vs 9,8%.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Zhu, Yang, Hsee",
+        "tahun": 2018,
+        "judul": "The mere urgency effect",
+        "jenis_sumber": "paper",
+        "url": "https://www.researchgate.net/publication/327103570_The_Mere_Urgency_Effect",
+        "dibuka": true,
+        "diakses": "2026-12-30"
+      },
+      "kutipan": "the mere urgency effect was attenuated and no difference in task choice was found",
+      "batas": "Pengingat berupa tampilan besar hadiah di layar pilihan dalam eksperimen online, bukan intervensi di tempat kerja. Tidak membuktikan bahwa bertanya pada diri sendiri soal hasil akan sama efektifnya; slide menyajikan tips itu sebagai penerapan, bukan hasil studi.",
+      "replikasi": "Lihat K1: belum ada replikasi independen yang ditemukan. Penulis juga menyebut intervensi yang memindahkan perhatian dari jendela waktu ke hasil akhir sebagai arah, bukan hasil teruji di lapangan."
+    },
+    {
+      "id": "K4",
+      "klaim": "Eksperimen 4: efek urgensi lebih kuat pada orang yang merasa dirinya sibuk (interaksi B = .15, p = .026).",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Zhu, Yang, Hsee",
+        "tahun": 2018,
+        "judul": "The mere urgency effect",
+        "jenis_sumber": "paper",
+        "url": "https://www.researchgate.net/publication/327103570_The_Mere_Urgency_Effect",
+        "dibuka": true,
+        "diakses": "2026-12-30"
+      },
+      "kutipan": "busy people tend to be more tuned into the time dimension",
+      "batas": "Kesibukan diukur dengan laporan diri (skala 7 poin), korelasional di dalam eksperimen; tidak membuktikan bahwa sibuk menyebabkan efek ini.",
+      "replikasi": "Juga dilaporkan rilis Johns Hopkins (2018). Belum ada replikasi independen yang ditemukan; lihat K1."
+    },
+    {
+      "id": "K5",
+      "klaim": "Memoris bisa membuat pengingat lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {"jenis_sumber": "produk", "url": "https://memoris.id/", "dibuka": true, "diakses": "2026-12-17"},
+      "fakta": ["F-01", "F-03", "F-12"]
+    }
+  ]
+}

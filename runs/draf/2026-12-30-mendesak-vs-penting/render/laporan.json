@@ -1,0 +1,1373 @@
+{
+ "slides_json": "runs/draf/2026-12-30-mendesak-vs-penting/slides.json",
+ "slides": [
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "latar",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1350,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT LATAR ADEGAN PENUH\naset/s1-papan-sibuk.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "latar",
+      "slot": "1",
+      "src": "aset/s1-papan-sibuk.png"
+     }
+    },
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Sibuk dari pagi,",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 162.953125,
+     "luber_v": 20,
+     "luber_h": 0,
+     "teks": "Sibuk dari pagi,",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 162.96,
+     "font_fam": "Dekoratif",
+     "font_berat": "400",
+     "tinggi_baris": "162.96px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "1",
+      "skala": "0.97",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "balon",
+     "x": 422.8057556152344,
+     "y": 645.8058471679688,
+     "w": 564.3885498046875,
+     "h": 317.7164306640625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "yang penting\nbelum\nkesentuh.",
+     "warna": "rgb(170, 66, 249)",
+     "font_px": 64,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "69.12px",
+     "data": {
+      "peran": "balon"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 1,
+   "file": "01.jpg",
+   "peran_slide": "cover"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-isi-form.png\n\nJam 9 pagi kamu niatnya nyicil proposal tender buat Jumat, tapi email “form reimburse ditutup jam 5 sore” keburu masuk. Kamu isi dulu, terus sekalian bales chat yang katanya cuma bentar, sampai nggak kerasa udah jam makan siang.\n\nProposalnya?\nBelum dibuka.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 520,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s2-isi-form.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s2-isi-form.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s2-isi-form.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      176,
+      1000,
+      696
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 736,
+     "w": 920,
+     "h": 280,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Jam 9 pagi kamu niatnya nyicil proposal tender buat Jumat, tapi email “form reimburse ditutup jam 5 sore” keburu masuk. Kamu isi dulu, terus sekalian bales chat yang katanya cuma bentar, sampai nggak kerasa udah jam makan siang.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 1056,
+     "w": 920,
+     "h": 210.65625,
+     "luber_v": 9,
+     "luber_h": 0,
+     "teks": "Proposalnya?\nBelum dibuka.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 96,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "99.84px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 2,
+   "file": "02.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "lavender",
+   "logo": "abu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Di satu eksperimen, peserta online disuruh pilih satu tugas, dan waktunya cukup buat ngerjain yang mana aja:\n\nTenggat pendek\n12 sen,\nsisa 5 menit\nHadiah lebih besar\n16 sen,\nsisa 50 menit\nYang milih 12 sen\nnaik dua kali lipat lebih.\n\nDari 13,9% jadi 35,3%, cuma karena tugas kecilnya dikasih tenggat pendek.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 294.59375,
+     "w": 920,
+     "h": 168,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Di satu eksperimen, peserta online disuruh pilih satu tugas, dan waktunya cukup buat ngerjain yang mana aja:",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "dua-kartu",
+     "x": 80,
+     "y": 502.59375,
+     "w": 920,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Tenggat pendek\n12 sen,\nsisa 5 menit\nHadiah lebih besar\n16 sen,\nsisa 50 menit",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "dua-kartu"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 80,
+     "y": 502.59375,
+     "w": 404,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Tenggat pendek\n12 sen,\nsisa 5 menit",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "panah",
+     "x": 504,
+     "y": 580.96875,
+     "w": 72,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "panah"
+     }
+    },
+    {
+     "peran": "kartu",
+     "x": 596,
+     "y": 502.59375,
+     "w": 404,
+     "h": 228.75,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Hadiah lebih besar\n16 sen,\nsisa 50 menit",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "kartu"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 771.34375,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Yang milih 12 sen\nnaik dua kali lipat lebih.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 969.40625,
+     "w": 920,
+     "h": 112,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Dari 13,9% jadi 35,3%, cuma karena tugas kecilnya dikasih tenggat pendek.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 3,
+   "file": "03.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "gelap",
+   "logo": "putih.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti menyebut kecenderungan ini\n\nMere\nurgency effect\n\nTenggat yang pendek bikin perhatian kita tersedot ke jamnya, jadi kita lupa nimbang hasil mana yang lebih besar. Makin kita ngerasa sibuk, efeknya makin kuat.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 64.390625,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Peneliti menyebut kecenderungan ini",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 46,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "64.4px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 440.1875,
+     "w": 920,
+     "h": 336,
+     "luber_v": 21,
+     "luber_h": 0,
+     "teks": "Mere\nurgency effect",
+     "warna": "rgb(218, 255, 149)",
+     "font_px": 168,
+     "font_fam": "Dekoratif",
+     "font_berat": "400",
+     "tinggi_baris": "168px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "1",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 976,
+     "w": 920,
+     "h": 224,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Tenggat yang pendek bikin perhatian kita tersedot ke jamnya, jadi kita lupa nimbang hasil mana yang lebih besar. Makin kita ngerasa sibuk, efeknya makin kuat.",
+     "warna": "rgb(237, 230, 255)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+     "warna": "rgba(255, 255, 255, 0.72)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 4,
+   "file": "04.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1024,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Lihat hasilnya,\nbukan jamnya.\n\nWaktu besar hadiahnya diingetin lagi pas memilih, efek ini melemah sampai pilihan peserta nggak beda lagi.\n\nSLOT MASKOT\naset/s5-timbang-map.png\nHasilnya apa?\nBandingin sama hasil proposal yang lagi nunggu.\nBeneran mepet?\nForm yang tutup jam 5 sore masih aman diisi jam 3.\nTaruh di jamnya.\nPasang pengingat buat yang kecil, pagi buat yang penting.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 158.0625,
+     "luber_v": 14,
+     "luber_h": 0,
+     "teks": "Lihat hasilnya,\nbukan jamnya.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 76,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "79.04px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "1.00",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 374.0625,
+     "w": 920,
+     "h": 168,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Waktu besar hadiahnya diingetin lagi pas memilih, efek ini melemah sampai pilihan peserta nggak beda lagi.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 80,
+     "y": 582.0625,
+     "w": 345.09375,
+     "h": 500,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s5-timbang-map.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s5-timbang-map.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s5-timbang-map.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      80,
+      582.0625,
+      425.09375,
+      1082.0625
+     ],
+     "punya_alpha": true
+    },
+    {
+     "peran": "butir",
+     "x": 465.09375,
+     "y": 471.53125,
+     "w": 534.90625,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Hasilnya apa?\nBandingin sama hasil proposal yang lagi nunggu.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 465.09375,
+     "y": 694.40625,
+     "w": 534.90625,
+     "h": 222.875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Beneran mepet?\nForm yang tutup jam 5 sore masih aman diisi jam 3.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "butir",
+     "x": 465.09375,
+     "y": 917.28125,
+     "w": 534.90625,
+     "h": 275.3125,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Taruh di jamnya.\nPasang pengingat buat yang kecil, pagi buat yang penting.",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "butir"
+     }
+    },
+    {
+     "peran": "sumber",
+     "x": 80,
+     "y": 1224.703125,
+     "w": 920,
+     "h": 45.296875,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Zhu, Yang & Hsee, 2018, The Mere Urgency Effect",
+     "warna": "rgb(85, 85, 85)",
+     "font_px": 21,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "27.3px",
+     "data": {
+      "peran": "sumber"
+     }
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 5,
+   "file": "05.jpg",
+   "peran_slide": "isi"
+  },
+  {
+   "tema": "terang",
+   "logo": "ungu.svg",
+   "elemen": [
+    {
+     "peran": "header",
+     "x": 80,
+     "y": 48,
+     "w": 920,
+     "h": 64,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "header"
+     }
+    },
+    {
+     "peran": "logo",
+     "x": 80,
+     "y": 60,
+     "w": 166.890625,
+     "h": 40,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "logo"
+     }
+    },
+    {
+     "peran": "kapsul",
+     "x": 798.390625,
+     "y": 56.5,
+     "w": 201.609375,
+     "h": 47,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "memoris.id",
+     "warna": "rgb(255, 255, 255)",
+     "font_px": 26,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "26px",
+     "data": {
+      "peran": "kapsul"
+     }
+    },
+    {
+     "peran": "isi",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 1094,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Yang kecil dititip,\npagimu buat yang penting.\n\nTitip tugas kecil ke Memoris lewat WhatsApp, nanti dia ngingetin di jam yang masih aman sebelum tenggat. Mulai di memoris.id\n\n15.00\n76\nMemoris.id\nIngetin aku jam 3 sore isi form reimburse, ya.\n09.02\nSiap, jam 3 sore nanti aku ingetin.\n09.02\nUdah jam 3, waktunya isi form reimburse.\n15.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "isi"
+     }
+    },
+    {
+     "peran": "judul",
+     "x": 80,
+     "y": 176,
+     "w": 920,
+     "h": 134.34375,
+     "luber_v": 12,
+     "luber_h": 0,
+     "teks": "Yang kecil dititip,\npagimu buat yang penting.",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 64.6,
+     "font_fam": "Poppins",
+     "font_berat": "700",
+     "tinggi_baris": "67.184px",
+     "data": {
+      "peran": "judul",
+      "dekoratif": "0",
+      "skala": "0.85",
+      "yatim": ""
+     }
+    },
+    {
+     "peran": "teks",
+     "x": 80,
+     "y": 350.34375,
+     "w": 920,
+     "h": 168,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Titip tugas kecil ke Memoris lewat WhatsApp, nanti dia ngingetin di jam yang masih aman sebelum tenggat. Mulai di memoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 40,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "56px",
+     "data": {
+      "peran": "teks"
+     }
+    },
+    {
+     "peran": "ponsel-wrap",
+     "x": 80,
+     "y": 558.34375,
+     "w": 920,
+     "h": 711.65625,
+     "luber_v": 468,
+     "luber_h": 0,
+     "teks": "15.00\n76\nMemoris.id\nIngetin aku jam 3 sore isi form reimburse, ya.\n09.02\nSiap, jam 3 sore nanti aku ingetin.\n09.02\nUdah jam 3, waktunya isi form reimburse.\n15.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel-wrap"
+     }
+    },
+    {
+     "peran": "ponsel",
+     "x": 80,
+     "y": 558.34375,
+     "w": 558.9375,
+     "h": 1180,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "15.00\n76\nMemoris.id\nIngetin aku jam 3 sore isi form reimburse, ya.\n09.02\nSiap, jam 3 sore nanti aku ingetin.\n09.02\nUdah jam 3, waktunya isi form reimburse.\n15.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ponsel",
+      "potong": "1"
+     }
+    },
+    {
+     "peran": "wa-head",
+     "x": 101,
+     "y": 645.34375,
+     "w": 516.9375,
+     "h": 86,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "76\nMemoris.id",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "wa-head"
+     }
+    },
+    {
+     "peran": "avatar",
+     "x": 176.453125,
+     "y": 656.84375,
+     "w": 58,
+     "h": 58,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "avatar",
+      "avatar": "asli"
+     }
+    },
+    {
+     "peran": "obrolan",
+     "x": 101,
+     "y": 731.34375,
+     "w": 516.9375,
+     "h": 878,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Ingetin aku jam 3 sore isi form reimburse, ya.\n09.02\nSiap, jam 3 sore nanti aku ingetin.\n09.02\nUdah jam 3, waktunya isi form reimburse.\n15.00",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "obrolan"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 217.59375,
+     "y": 777.34375,
+     "w": 378.34375,
+     "h": 103.59375,
+     "luber_v": 0,
+     "luber_h": 7,
+     "teks": "Ingetin aku jam 3 sore isi form reimburse, ya.\n09.02",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "user"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 502,
+     "y": 840.140625,
+     "w": 75.9375,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "09.02",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "1"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 123,
+     "y": 906.9375,
+     "w": 378.34375,
+     "h": 103.59375,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Siap, jam 3 sore nanti aku ingetin.\n09.02",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 434.96875,
+     "y": 969.734375,
+     "w": 48.375,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "09.02",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "gelembung",
+     "x": 123,
+     "y": 1036.53125,
+     "w": 378.34375,
+     "h": 103.59375,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "Udah jam 3, waktunya isi form reimburse.\n15.00",
+     "warna": "rgb(17, 17, 17)",
+     "font_px": 30,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "40.8px",
+     "data": {
+      "peran": "gelembung",
+      "dari": "memoris"
+     }
+    },
+    {
+     "peran": "meta",
+     "x": 439.046875,
+     "y": 1099.328125,
+     "w": 44.296875,
+     "h": 18,
+     "luber_v": 1,
+     "luber_h": 0,
+     "teks": "15.00",
+     "warna": "rgb(95, 95, 95)",
+     "font_px": 18,
+     "font_fam": "Inter",
+     "font_berat": "400",
+     "tinggi_baris": "18px",
+     "data": {
+      "peran": "meta",
+      "centang": "0"
+     }
+    },
+    {
+     "peran": "ketik",
+     "x": 101,
+     "y": 1609.34375,
+     "w": 516.9375,
+     "h": 72,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "ketik"
+     }
+    },
+    {
+     "peran": "gambar",
+     "x": 640,
+     "y": 720,
+     "w": 360,
+     "h": 550,
+     "luber_v": 0,
+     "luber_h": 0,
+     "teks": "SLOT MASKOT\naset/s6-peluk-proposal.png",
+     "warna": "rgb(34, 34, 34)",
+     "font_px": 16,
+     "font_fam": "\"Times New Roman\"",
+     "font_berat": "400",
+     "tinggi_baris": "normal",
+     "data": {
+      "peran": "gambar",
+      "slot": "1",
+      "jenis": "maskot",
+      "src": "aset/s6-peluk-proposal.png",
+      "pos": "50% 50%",
+      "cermin": "0",
+      "bolehTumpuk": "0",
+      "closeUp": "0"
+     },
+     "src": "aset/s6-peluk-proposal.png",
+     "jenis": "maskot",
+     "pos": "50% 50%",
+     "cermin": false,
+     "boleh_tumpuk": false,
+     "close_up": false,
+     "nw": null,
+     "nh": null,
+     "terlihat": [
+      640,
+      720,
+      1000,
+      1270
+     ],
+     "punya_alpha": true
+    }
+   ],
+   "font": {
+    "poppins": true,
+    "inter": true,
+    "playfair": true
+   },
+   "nomor": 6,
+   "file": "06.jpg",
+   "peran_slide": "cta"
+  }
+ ],
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-papan-sibuk.png",
+   "jenis": "latar",
+   "lebar_px": 1080,
+   "tinggi_px": 1350,
+   "rasio": 0.8,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-isi-form.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 520,
+   "rasio": 1.769,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-timbang-map.png",
+   "jenis": "maskot",
+   "lebar_px": 345,
+   "tinggi_px": 500,
+   "rasio": 0.69,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-peluk-proposal.png",
+   "jenis": "maskot",
+   "lebar_px": 360,
+   "tinggi_px": 550,
+   "rasio": 0.655,
+   "close_up": false
+  }
+ ]
+}
