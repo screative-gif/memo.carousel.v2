@@ -1,0 +1,10 @@
+# Brief · Sibuk dari pagi, yang penting belum kesentuh (mere urgency effect)
+
+- Jenis run: draf jadwal Rabu 30 Des 2026 (alur dua mesin). Tidak dipublikasi dari sesi ini.
+- Topik: `runs/2026-12-28/rank.json` → `days.WE` = "Tugas mendesak sering menang, padahal yang penting lebih bernilai" (bobot 88, Zhu, Yang & Hsee, 2018). Rank ditulis Senin 28 Des tanpa voting (`ballot.id` tidak ada, token Discord tidak tersedia), memakai 3 bobot terbesar.
+- R-10: `runs/riwayat-topik.json` belum ada. Draf sebelumnya (18 Des rencana jika–maka, 18 Des simpan dulu, 21 Des kepikiran kerjaan, 23 Des tameng gangguan, 25 Des residu perhatian, 28 Des awal baru) tidak membahas tenggat/urgensi; sumber utama berbeda. Paling dekat: 23 Des (gangguan menggagalkan rencana), tapi di sini sudutnya **memilih tugas**: tenggat pendek menarik perhatian walau hasilnya lebih kecil.
+- Situasi kerja (P-05 #6, tenggat tagihan/klaim): jam 9 pagi kamu niat nyicil proposal tender (tenggat Jumat), tapi email "form reimburse ditutup jam 5 sore" masuk. Form diisi dulu, lanjut bales chat kecil, tahu-tahu sudah jam makan siang dan proposal belum dibuka. Situasi #2, #7, #1, #4, #5 sudah dipakai 18–28 Des.
+- Tujuan pembaca: paham kenapa tugas bertenggat pendek terasa harus dikerjakan sekarang walau hasilnya kecil, dan bisa menahan diri dengan menimbang hasil, bukan jam, lalu menaruh tugas kecil di jam yang pas.
+- Hubungan ke Memoris: pengingat lewat WhatsApp untuk tugas kecil di jam yang masih aman sebelum tenggat (F-01, F-03, F-12).
+- Larangan: tanpa angka rekaan; persentase hanya yang persis dari paper; Telegram tidak disebut; tanpa testimoni; nama dan dokumen fiktif (proposal tender, form reimburse).
+- Pembanding visual: sampul 18 Des kertas terang, 21 & 25 Des adegan penuh, 23 Des kertas lavender + balon dialog, 28 Des kertas terang ilustrasi di atas. Di sini sampul **adegan penuh varian "judul dalam adegan"** (maskot memegang papan kosong berisi baris kedua judul, `balon` gaya `papan`), belum pernah dipakai. CTA: HP di **kiri** (28 Des kanan).
