@@ -1,0 +1,40 @@
+{
+ "slot": [
+  {
+   "slide": 1,
+   "file": "aset/s1-melek-kasur.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 637,
+   "rasio": 1.444,
+   "close_up": false
+  },
+  {
+   "slide": 2,
+   "file": "aset/s2-peluk-bantal.png",
+   "jenis": "maskot",
+   "lebar_px": 920,
+   "tinggi_px": 500,
+   "rasio": 1.84,
+   "close_up": false
+  },
+  {
+   "slide": 5,
+   "file": "aset/s5-tulis-bersila.png",
+   "jenis": "maskot",
+   "lebar_px": 391,
+   "tinggi_px": 260,
+   "rasio": 1.504,
+   "close_up": false
+  },
+  {
+   "slide": 6,
+   "file": "aset/s6-kantuk-sandar.png",
+   "jenis": "maskot",
+   "lebar_px": 380,
+   "tinggi_px": 510,
+   "rasio": 0.745,
+   "close_up": false
+  }
+ ]
+}

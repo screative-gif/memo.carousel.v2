@@ -1,0 +1,213 @@
+{
+  "judul_kampanye": "Daftar tugas besok sebelum tidur",
+  "topik": "Tulis daftar tugas besok sebelum tidur, bisa lebih cepat terlelap",
+  "slides": [
+    {
+      "peran": "cover",
+      "tema": "lavender",
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "dekoratif": true,
+          "warna": "ungu",
+          "teks": "Udah di kasur,\notak masih ==ngantor.=="
+        },
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Coba kebiasaan kecil ini sebelum lampu dimatikan."
+        },
+        {
+          "blok": "gambar",
+          "src": "aset/s1-melek-kasur.png",
+          "jenis": "maskot",
+          "rata_v": "bawah"
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "isi": [
+        {
+          "blok": "gambar",
+          "src": "aset/s2-peluk-bantal.png",
+          "jenis": "maskot",
+          "tinggi": 500,
+          "rata": "kiri"
+        },
+        {
+          "blok": "teks",
+          "teks": "Jam 11 malam, kepalamu masih nyusun kerjaan besok: kirim revisi proposal, balas email vendor, siapin bahan meeting jam 10. Karena takut ada yang kelupaan, semuanya diulang terus sampai kantuknya hilang."
+        },
+        {
+          "blok": "judul",
+          "ukuran": "l",
+          "teks": "Makin dipikirin,\nmakin melek."
+        }
+      ]
+    },
+    {
+      "tema": "lavender",
+      "rata": "tengah",
+      "klaim": [
+        "K3"
+      ],
+      "sumber": "Scullin dkk., 2018, The Effects of Bedtime Writing",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Peneliti pernah ngetes ini di lab tidur. Ada 57 orang dewasa muda yang diminta nulis 5 menit sebelum lampu dimatikan, dibagi jadi dua kelompok:"
+        },
+        {
+          "blok": "dua_kartu",
+          "kiri": {
+            "label": "Daftar selesai",
+            "isi": "Kerjaan yang udah beres beberapa hari terakhir."
+          },
+          "kanan": {
+            "label": "Daftar besok",
+            "isi": "Kerjaan yang mau dikerjain beberapa hari ke depan."
+          }
+        },
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Mana yang bikin\n==lebih cepat tidur?=="
+        }
+      ]
+    },
+    {
+      "tema": "gelap",
+      "puncak": true,
+      "klaim": [
+        "K1",
+        "K3"
+      ],
+      "sumber": "Scullin dkk., 2018, The Effects of Bedtime Writing",
+      "isi": [
+        {
+          "blok": "teks",
+          "ukuran": "besar",
+          "teks": "Yang nulis daftar besok terlelap rata-rata dalam"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "judul",
+          "ukuran": "xl",
+          "rata": "tengah",
+          "dekoratif": true,
+          "warna": "lime",
+          "teks": "15,8\nmenit"
+        },
+        {
+          "blok": "dorong"
+        },
+        {
+          "blok": "teks",
+          "teks": "Kelompok daftar selesai butuh 25,1 menit. Memang baru satu malam dengan anak muda yang tidurnya normal, tapi waktunya diukur langsung dari rekaman gelombang otak."
+        }
+      ]
+    },
+    {
+      "tema": "terang",
+      "klaim": [
+        "K2",
+        "K3"
+      ],
+      "sumber": "Scullin dkk., 2018, The Effects of Bedtime Writing",
+      "isi": [
+        {
+          "blok": "baris",
+          "rasio": "1.25fr 1fr",
+          "tinggi": 260,
+          "kolom": [
+            [
+              {
+                "blok": "angka_judul",
+                "angka": "3",
+                "ukuran": "s",
+                "judul": "cara bikin\n_daftar besok._"
+              }
+            ],
+            [
+              {
+                "blok": "gambar",
+                "src": "aset/s5-tulis-bersila.png",
+                "jenis": "maskot",
+                "rata": "kanan",
+                "rata_v": "bawah"
+              }
+            ]
+          ]
+        },
+        {
+          "blok": "daftar",
+          "butir": [
+            {
+              "judul": "Tulis yang spesifik.",
+              "isi": "Bukan “urus proposal”, tapi “kirim revisi bab 3 ke Bu Rina”. Dalam studinya, makin rinci daftarnya, cenderung makin cepat tidurnya."
+            },
+            {
+              "judul": "Cukup 5 menit.",
+              "isi": "Peserta studinya juga cuma nulis 5 menit, bukan bikin rencana mingguan."
+            },
+            {
+              "judul": "Tutup, terus tidur.",
+              "isi": "Daftarnya buat dibaca besok pagi, bukan dikerjain malam itu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "peran": "cta",
+      "tema": "terang",
+      "klaim": [
+        "K4"
+      ],
+      "isi": [
+        {
+          "blok": "judul",
+          "ukuran": "m",
+          "teks": "Daftarnya cukup\n==kirim lewat chat.=="
+        },
+        {
+          "blok": "teks",
+          "teks": "Sebelum tidur, kirim daftar besok ke Memoris lewat WhatsApp. Semuanya tersimpan jadi task, jadi HP bisa langsung kamu taruh. Mulai di **memoris.id**"
+        },
+        {
+          "blok": "ponsel",
+          "potong": true,
+          "rata": "kanan",
+          "chat": [
+            {
+              "dari": "user",
+              "teks": "Tambahin task besok: kirim revisi bab 3 ke Bu Rina, balas email vendor.",
+              "jam": "22.40"
+            },
+            {
+              "dari": "memoris",
+              "teks": "Udah aku tambahin ke task kamu. Sekarang istirahat, besok tinggal lanjut 🌙",
+              "jam": "22.40"
+            }
+          ],
+          "jam_status": "22.41"
+        }
+      ],
+      "tumpuk": [
+        {
+          "src": "aset/s6-kantuk-sandar.png",
+          "jenis": "maskot",
+          "x": 80,
+          "y": 760,
+          "lebar": 380,
+          "tinggi": 510
+        }
+      ]
+    }
+  ]
+}

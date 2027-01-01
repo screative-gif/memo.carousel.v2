@@ -1,0 +1,37 @@
+{
+ "lulus": true,
+ "gagal": 0,
+ "peringatan": 5,
+ "temuan": [
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 1,
+   "pesan": "Slot ilustrasi belum terisi: aset/s1-melek-kasur.png (920x637 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 2,
+   "pesan": "Slot ilustrasi belum terisi: aset/s2-peluk-bantal.png (920x500 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 5,
+   "pesan": "Slot ilustrasi belum terisi: aset/s5-tulis-bersila.png (391x260 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "M-13",
+   "slide": 6,
+   "pesan": "Slot ilustrasi belum terisi: aset/s6-kantuk-sandar.png (380x510 px)."
+  },
+  {
+   "level": "PERINGATAN",
+   "aturan": "V-10",
+   "slide": null,
+   "pesan": "Ada emoji di teks slide. Cek di kontak.jpg bahwa emoji tampil (bukan kotak)."
+  }
+ ]
+}
