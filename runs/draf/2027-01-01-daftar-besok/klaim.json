@@ -1,0 +1,79 @@
+{
+  "klaim": [
+    {
+      "id": "K1",
+      "klaim": "Peserta yang menulis daftar tugas beberapa hari ke depan selama 5 menit sebelum tidur terlelap lebih cepat (rata-rata 15,82 menit) dibanding yang menulis daftar kegiatan yang sudah selesai (25,09 menit), diukur dengan polisomnografi.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Scullin, Krueger, Ballard, Pruett, Bliwise",
+        "tahun": 2018,
+        "judul": "The Effects of Bedtime Writing on Difficulty Falling Asleep: A Polysomnographic Study Comparing To-Do Lists and Completed Activity Lists",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1037/xge0000374",
+        "dibuka": true,
+        "diakses": "2027-01-01"
+      },
+      "kutipan": "Participants in the to-do list condition fell asleep significantly faster than those in the completed-list condition.",
+      "batas": "57 orang dewasa muda sehat (18–30 tahun), satu malam (malam pertama) di lab tidur di AS, menulis di kertas 5 menit. Tidak menguji penderita insomnia, tidak menguji banyak malam atau di rumah, mekanisme belum diuji langsung. Satu studi, bukan 'terbukti untuk semua orang'.",
+      "replikasi": "Pencarian 2027-01-01 tidak menemukan replikasi terbit maupun replikasi gagal; penulis meminta uji acak berulang malam pada orang dengan dan tanpa insomnia. Slide memakai 'dalam satu studi' dan menyebut batasnya.",
+      "pendukung": [
+        "https://www.psychologytoday.com/us/blog/brain-waves/201801/the-connection-between-writing-and-sleep",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411"
+      ]
+    },
+    {
+      "id": "K2",
+      "klaim": "Di kelompok daftar tugas, makin banyak dan spesifik tugas yang ditulis, makin cepat peserta terlelap (r = -.39, p = .04).",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Scullin, Krueger, Ballard, Pruett, Bliwise",
+        "tahun": 2018,
+        "judul": "The Effects of Bedtime Writing on Difficulty Falling Asleep: A Polysomnographic Study Comparing To-Do Lists and Completed Activity Lists",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1037/xge0000374",
+        "dibuka": true,
+        "diakses": "2027-01-01"
+      },
+      "kutipan": "writing a very specific to-do list for five minutes at bedtime",
+      "batas": "Analisis korelasional sekunder dalam 28 peserta kelompok daftar tugas; penulis menyebut sampelnya terlalu kecil untuk studi perbedaan individu. Bukan sebab-akibat. Slide memakai 'dalam studinya' dan 'cenderung'.",
+      "replikasi": "Sama dengan K1: belum ditemukan replikasi terbit. Bahasa slide hati-hati."
+    },
+    {
+      "id": "K3",
+      "klaim": "Desain studi: 57 orang dewasa muda sehat (18–30 tahun) diacak menulis daftar tugas atau daftar selesai selama 5 menit sebelum lampu dimatikan, di lab tidur, satu malam, diukur polisomnografi.",
+      "jenis": "fakta",
+      "status": "terverifikasi",
+      "sumber": {
+        "penulis": "Scullin, Krueger, Ballard, Pruett, Bliwise",
+        "tahun": 2018,
+        "judul": "The Effects of Bedtime Writing on Difficulty Falling Asleep: A Polysomnographic Study Comparing To-Do Lists and Completed Activity Lists",
+        "jenis_sumber": "paper",
+        "url": "https://doi.org/10.1037/xge0000374",
+        "dibuka": true,
+        "diakses": "2027-01-01"
+      },
+      "kutipan": "Fifty-seven healthy young adults (18–30) completed a writing assignment for five minutes.",
+      "batas": "Deskripsi metode; dipakai untuk menyebut siapa pesertanya dan berapa lama menulis.",
+      "replikasi": "Tidak berlaku (deskripsi metode). Lihat K1."
+    },
+    {
+      "id": "K4",
+      "klaim": "Memoris bisa menyimpan to-do/task lewat chat WhatsApp.",
+      "jenis": "produk",
+      "status": "terverifikasi",
+      "sumber": {
+        "jenis_sumber": "produk",
+        "url": "https://memoris.id/",
+        "dibuka": true,
+        "diakses": "2026-12-17"
+      },
+      "fakta": [
+        "F-01",
+        "F-09",
+        "F-12"
+      ]
+    }
+  ]
+}
